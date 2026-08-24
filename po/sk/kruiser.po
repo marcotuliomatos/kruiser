@@ -1,0 +1,658 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Kruiser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kruiser\n"
+"Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
+"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"PO-Revision-Date: 2026-08-08 18:37-0300\n"
+"Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
+"Language-Team: Slovak\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+"X-Generator: ChatGPT GPT-5.6 Sol\n"
+
+#: src/kruiser/app.py:158
+#, python-brace-format
+msgid "Browser {number}"
+msgstr "Prehliadač {number}"
+
+#: src/kruiser/app.py:162
+#, python-brace-format
+msgid "Profile {number}"
+msgstr "Profil {number}"
+
+#: src/kruiser/app.py:276
+msgid ""
+"A KDE-native browser and profile chooser that handles requests to open URLs"
+msgstr ""
+"Natívny nástroj KDE na výber prehliadača a profilu, ktorý spracúva "
+"požiadavky na otvorenie URL"
+
+#: src/kruiser/app.py:286
+msgid "Development"
+msgstr "Vývoj"
+
+#: src/kruiser/app.py:312
+msgid "Choose which browser profile opens an HTTP or HTTPS link."
+msgstr "Vyberte, ktorý profil prehliadača otvorí odkaz HTTP alebo HTTPS."
+
+#: src/kruiser/app.py:318
+msgid "URL to open; HTTPS is assumed when the scheme is omitted"
+msgstr "URL na otvorenie; ak schéma chýba, predpokladá sa HTTPS"
+
+#: src/kruiser/app.py:326
+msgid "always show the browser choice"
+msgstr "vždy zobraziť výber prehliadača"
+
+#: src/kruiser/app.py:775
+msgid "Could not discover compatible browsers."
+msgstr "Nepodarilo sa nájsť kompatibilné prehliadače."
+
+#: src/kruiser/application_registry.py:99
+msgid "Could not query registered web browsers."
+msgstr "Nepodarilo sa zistiť registrované webové prehliadače."
+
+#: src/kruiser/application_registry.py:136
+#: src/kruiser/application_registry.py:138
+msgid "The selected application is no longer registered."
+msgstr "Vybraná aplikácia už nie je registrovaná."
+
+#: src/kruiser/application_registry.py:143
+#: src/kruiser/application_registry.py:144 src/kruiser/launcher.py:53
+msgid "Could not start the selected browser."
+msgstr "Vybraný prehliadač sa nepodarilo spustiť."
+
+#: src/kruiser/browsers.py:33 src/kruiser/launcher.py:45
+msgid "Could not access the desktop application registry."
+msgstr "Nepodarilo sa pristúpiť k registru aplikácií pracovnej plochy."
+
+#: src/kruiser/browsers.py:54
+msgid ""
+"Could not read a browser's profiles. Its default profile is still available."
+msgstr ""
+"Nepodarilo sa prečítať profily prehliadača. Jeho predvolený profil je stále "
+"dostupný."
+
+#: src/kruiser/controller.py:288
+msgid "Could not prepare the browser command."
+msgstr "Nepodarilo sa pripraviť príkaz prehliadača."
+
+#: src/kruiser/domain.py:36
+msgid "Default"
+msgstr "Predvolené"
+
+#: src/kruiser/models/routing_rule_model.py:367
+msgid "Enter a URL pattern."
+msgstr "Zadajte vzor URL."
+
+#: src/kruiser/models/routing_rule_model.py:372
+msgid "Select an available browser."
+msgstr "Vyberte dostupný prehliadač."
+
+#: src/kruiser/models/routing_rule_model.py:379
+msgid "Select how Kruiser should choose a profile."
+msgstr "Vyberte, ako má Kruiser zvoliť profil."
+
+#: src/kruiser/models/routing_rule_model.py:385
+msgid "Select an available browser profile."
+msgstr "Vyberte dostupný profil prehliadača."
+
+#: src/kruiser/models/routing_rule_model.py:393
+msgid "This browser has no internal default profile."
+msgstr "Tento prehliadač nemá interný predvolený profil."
+
+#: src/kruiser/models/routing_rule_model.py:402
+msgid "This browser's most recently used profile is unavailable."
+msgstr "Naposledy použitý profil tohto prehliadača nie je dostupný."
+
+#: src/kruiser/models/routing_rule_model.py:420
+msgid "Kruiser settings are unavailable."
+msgstr "Nastavenia Kruiser nie sú dostupné."
+
+#: src/kruiser/preferences.py:96
+msgid "Could not save Kruiser's browser order."
+msgstr "Poradie prehliadačov Kruiseru sa nepodarilo uložiť."
+
+#: src/kruiser/preferences.py:123
+msgid "Could not read Kruiser settings."
+msgstr "Nastavenia Kruiser sa nepodarilo načítať."
+
+#: src/kruiser/preferences.py:234
+msgid "Could not save Kruiser automatic browser selection rules."
+msgstr ""
+"Pravidlá automatického výberu prehliadača Kruiser sa nepodarilo uložiť."
+
+#: src/kruiser/preferences.py:258
+msgid "Could not save Kruiser's default selection."
+msgstr "Predvolený výber Kruiser sa nepodarilo uložiť."
+
+#: src/kruiser/preferences.py:276
+msgid "Could not clear Kruiser's saved defaults."
+msgstr "Uložené predvolené hodnoty Kruiser sa nepodarilo vymazať."
+
+#: src/kruiser/validation.py:42
+msgid "Kruiser needs an HTTP or HTTPS link."
+msgstr "Kruiser potrebuje odkaz HTTP alebo HTTPS."
+
+#: src/kruiser/validation.py:51
+msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
+msgstr "Neplatný odkaz. Kruiser prijíma iba odkazy HTTP a HTTPS s hostiteľom."
+
+#: src/kruiser/qml/Main.qml:25
+msgctxt "@title"
+msgid "Open %1"
+msgstr "Otvoriť %1"
+
+#: src/kruiser/qml/Main.qml:26
+msgctxt "@title"
+msgid "Open"
+msgstr "Otvoriť"
+
+#: src/kruiser/qml/Main.qml:75
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its most recently used profile, %3.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho automaticky otvorí v prehliadači %2 s naposledy použitým profilom %3.\n\nKliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:84
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile set as default in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho automaticky otvorí v prehliadači %2 s profilom %3 nastaveným ako predvolený v Kruiseri.\n\nKliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:94
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile because no available default profile is set in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho otvorí v prehliadači %2 po výbere profilu, pretože v Kruiseri nie je nastavený žiadny dostupný predvolený profil.\n\nKliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:102
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho automaticky otvorí v %2 "
+"pomocou profilu %3.\n"
+"\n"
+"Kliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:111
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its own default profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho automaticky otvorí v prehliadači %2 s vlastným predvoleným profilom prehliadača.\n\nKliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:120
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho otvorí v %2 po výbere "
+"profilu.\n"
+"\n"
+"Kliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:127
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"Tento odkaz zodpovedá pravidlu č. %1. Kruiser ho automaticky otvorí v %2.\n"
+"\n"
+"Kliknutím pravidlo zobrazíte alebo upravíte."
+
+#: src/kruiser/qml/Main.qml:273
+msgctxt "@action:button"
+msgid "Edit link…"
+msgstr "Upraviť odkaz…"
+
+#: src/kruiser/qml/Main.qml:278
+msgctxt "@info:accessible"
+msgid "Edit the link to be opened"
+msgstr "Upraviť odkaz, ktorý sa má otvoriť"
+
+#: src/kruiser/qml/Main.qml:326
+msgctxt "@action:button"
+msgid "Main menu"
+msgstr "Hlavná ponuka"
+
+#: src/kruiser/qml/Main.qml:330
+msgctxt "@info:accessible"
+msgid "Open the application menu"
+msgstr "Otvoriť ponuku aplikácie"
+
+#: src/kruiser/qml/Main.qml:344
+msgctxt "@action:inmenu"
+msgid "Automatic browser selection…"
+msgstr "Automatický výber prehliadača…"
+
+#: src/kruiser/qml/Main.qml:355
+msgctxt "@title:menu"
+msgid "Clear defaults"
+msgstr "Vymazať predvolené hodnoty"
+
+#: src/kruiser/qml/Main.qml:362
+msgctxt "@action:inmenu"
+msgid "Default browser"
+msgstr "Predvolený prehliadač"
+
+#: src/kruiser/qml/Main.qml:372
+msgctxt "@action:inmenu"
+msgid "Default profile for selected browser"
+msgstr "Predvolený profil vybraného prehliadača"
+
+#: src/kruiser/qml/Main.qml:383
+msgctxt "@action:inmenu"
+msgid "All defaults"
+msgstr "Všetky predvolené hodnoty"
+
+#: src/kruiser/qml/Main.qml:393
+msgctxt "@action:inmenu"
+msgid "About Kruiser…"
+msgstr "O aplikácii Kruiser…"
+
+#: src/kruiser/qml/Main.qml:414
+msgctxt "@title:window"
+msgid "Edit link"
+msgstr "Upraviť odkaz"
+
+#: src/kruiser/qml/Main.qml:476
+msgctxt "@label:textbox"
+msgid "URL"
+msgstr "URL"
+
+#: src/kruiser/qml/Main.qml:597
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser profile"
+msgstr "Otvoriť odkaz s vybraným profilom prehliadača"
+
+#: src/kruiser/qml/Main.qml:601
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser"
+msgstr "Otvoriť odkaz s vybraným prehliadačom"
+
+#: src/kruiser/qml/Main.qml:610
+msgctxt "@info:accessible"
+msgid "Close Kruiser without opening the link"
+msgstr "Zavrieť Kruiser bez otvorenia odkazu"
+
+#: src/kruiser/qml/Main.qml:934
+msgctxt "@title"
+msgid "Choose a browser to open the link above"
+msgstr "Vyberte prehliadač na otvorenie odkazu vyššie"
+
+#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+msgctxt "@info:accessible"
+msgid "Error"
+msgstr "Chyba"
+
+#: src/kruiser/qml/Main.qml:1002
+msgctxt "@info:placeholder"
+msgid "Loading browsers…"
+msgstr "Načítavanie prehliadačov…"
+
+#: src/kruiser/qml/Main.qml:1138
+msgctxt "@info:placeholder"
+msgid "No compatible browsers found"
+msgstr "Nenašli sa žiadne kompatibilné prehliadače"
+
+#: src/kruiser/qml/Main.qml:1141
+msgctxt "@info:placeholder"
+msgid "No link to open"
+msgstr "Žiadny odkaz na otvorenie"
+
+#: src/kruiser/qml/Main.qml:1146
+msgctxt "@info"
+msgid "Install or register a browser that handles HTTP or HTTPS links."
+msgstr ""
+"Nainštalujte alebo zaregistrujte prehliadač, ktorý spracúva odkazy HTTP "
+"alebo HTTPS."
+
+#: src/kruiser/qml/Main.qml:1150
+msgctxt "@info"
+msgid "Start Kruiser with one HTTP or HTTPS link."
+msgstr "Spustite Kruiser s jedným odkazom HTTP alebo HTTPS."
+
+#: src/kruiser/qml/Main.qml:1170
+msgctxt "@title"
+msgid "Select a profile to open the link above with %1"
+msgstr "Vyberte profil na otvorenie odkazu vyššie pomocou %1"
+
+#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/components/BrowserDelegate.qml:144
+msgctxt "@label"
+msgid "%1 profile"
+msgid_plural "%1 profiles"
+msgstr[0] "%1 profil"
+msgstr[1] "%1 profily"
+msgstr[2] "%1 profily"
+
+#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/components/BrowserDelegate.qml:156
+msgctxt "@label:badge"
+msgid "Default browser"
+msgstr "Predvolený prehliadač"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:26
+msgctxt "@info"
+msgid "Flatpak installation"
+msgstr "Inštalácia Flatpak"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:28
+msgctxt "@info"
+msgid "Snap installation"
+msgstr "Inštalácia Snap"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:32
+msgctxt "@info:accessible"
+msgid "%1 profile."
+msgid_plural "%1 profiles."
+msgstr[0] "%1 profil."
+msgstr[1] "%1 profily."
+msgstr[2] "%1 profily."
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:57
+msgctxt "@info:accessible"
+msgid "Default profile: %1"
+msgstr "Predvolený profil: %1"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:166
+msgctxt "@label:badge"
+msgid "Default profile: %1"
+msgstr "Predvolený profil: %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+msgctxt "@title"
+msgid "Automatic browser selection"
+msgstr "Automatický výber prehliadača"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:41
+#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+msgctxt "@action:button"
+msgid "Add rule…"
+msgstr "Pridať pravidlo…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+msgctxt "@info"
+msgid "Rules for opening links automatically"
+msgstr "Pravidlá automatického otvárania odkazov"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+msgctxt "@info"
+msgid ""
+"Links that match a rule open automatically in the selected browser, "
+"optionally using the chosen profile."
+msgstr ""
+"Odkazy zodpovedajúce pravidlu sa automaticky otvoria vo vybranom "
+"prehliadači, voliteľne s vybraným profilom."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+msgctxt "@info:status"
+msgid "Loading browsers and profiles…"
+msgstr "Načítavanie prehliadačov a profilov…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+msgctxt "@info:placeholder"
+msgid "Automatic browser selection unavailable"
+msgstr "Automatický výber prehliadača nie je dostupný"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+msgctxt "@info:placeholder"
+msgid "No automatic browser selection rules"
+msgstr "Žiadne pravidlá automatického výberu prehliadača"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+msgctxt "@info"
+msgid ""
+"Kruiser settings are unavailable, so automatic browser selection rules "
+"cannot be changed."
+msgstr ""
+"Nastavenia Kruiser nie sú dostupné, preto nemožno meniť pravidlá "
+"automatického výberu prehliadača."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+msgctxt "@info"
+msgid "Add a rule to open matching links with a specific browser and profile."
+msgstr ""
+"Pridajte pravidlo na otváranie zodpovedajúcich odkazov konkrétnym "
+"prehliadačom a profilom."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+msgctxt "@info"
+msgid "Install or register a compatible browser before adding rules."
+msgstr ""
+"Pred pridaním pravidiel nainštalujte alebo zaregistrujte kompatibilný "
+"prehliadač."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+msgctxt "@info"
+msgid "Open with %1 using the %2 profile"
+msgstr "Otvoriť v %1 pomocou profilu %2"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+msgctxt "@info"
+msgid "Open with %1 and always ask which profile to use"
+msgstr "Otvoriť pomocou %1 a vždy sa opýtať, ktorý profil použiť"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+msgctxt "@info"
+msgid "Open with %1 and ask when more than one profile is available"
+msgstr "Otvoriť pomocou %1 a opýtať sa, keď je dostupný viac než jeden profil"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+msgctxt "@info"
+msgid "Open with %1 using its most recently used profile"
+msgstr "Otvoriť pomocou %1 s naposledy použitým profilom"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in the browser"
+msgstr "Otvoriť pomocou %1 s profilom nastaveným ako predvolený v prehliadači"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in Kruiser"
+msgstr "Otvoriť pomocou %1 s profilom nastaveným ako predvolený v Kruiseri"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+msgctxt "@info"
+msgid "The selected browser or profile is no longer available."
+msgstr "Vybraný prehliadač alebo profil už nie je dostupný."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+msgctxt "@info:tooltip"
+msgid "This rule matches the link being opened."
+msgstr "Toto pravidlo zodpovedá práve otváranému odkazu."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+msgctxt "@option:check"
+msgid "Enable rule %1"
+msgstr "Povoliť pravidlo %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "Upraviť…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+msgctxt "@info:accessible"
+msgid "Edit rule %1"
+msgstr "Upraviť pravidlo %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:519
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+msgctxt "@info:accessible"
+msgid "Remove rule %1"
+msgstr "Odstrániť pravidlo %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+msgctxt "@title:window"
+msgid "Add automatic browser selection rule"
+msgstr "Pridať pravidlo automatického výberu prehliadača"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+msgctxt "@title:window"
+msgid "Edit automatic browser selection rule"
+msgstr "Upraviť pravidlo automatického výberu prehliadača"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in Kruiser"
+msgstr "Profil nastavený ako predvolený v Kruiseri"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in %1"
+msgstr "Profil nastavený ako predvolený v %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+msgctxt "@item:inlistbox"
+msgid "%1's most recently used profile"
+msgstr "Naposledy použitý profil v %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+msgctxt "@item:inlistbox"
+msgid "Always ask when opening the link"
+msgstr "Pri otváraní odkazu sa vždy opýtať"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+msgctxt "@item:inlistbox"
+msgid "Ask when more than one profile is available"
+msgstr "Opýtať sa, keď je dostupný viac než jeden profil"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+msgctxt "@label:textbox"
+msgid "URL pattern"
+msgstr "Vzor URL"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+msgctxt "@info:whatsthis"
+msgid ""
+"Use * to match any text. In the host, *. matches zero or more domain levels "
+"and *.. matches one or more."
+msgstr ""
+"Použite * na zhodu s ľubovoľným textom. V hostiteľovi *. zodpovedá nule "
+"alebo viacerým úrovniam domény a *.. zodpovedá jednej alebo viacerým."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+msgctxt "@info:placeholder"
+msgid "*://*.example.com/*"
+msgstr "*://*.example.com/*"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+msgctxt "@label:listbox"
+msgid "Browser"
+msgstr "Prehliadač"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+msgctxt "@label:listbox"
+msgid "Profile"
+msgstr "Profil"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+msgctxt "@option:check"
+msgid "Enabled"
+msgstr "Povolené"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+msgctxt "@title:window"
+msgid "Remove automatic browser selection rule?"
+msgstr "Odstrániť pravidlo automatického výberu prehliadača?"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+msgctxt "@info"
+msgid "This automatic browser selection rule will be permanently removed."
+msgstr ""
+"Toto pravidlo automatického výberu prehliadača bude natrvalo odstránené."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:207
+msgctxt "@option:check"
+msgid "Always open links with %1"
+msgstr "Vždy otvárať odkazy pomocou %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:214
+msgctxt "@info:accessible"
+msgid "Always use %1 for future links"
+msgstr "Pre budúce odkazy vždy používať %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:251
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links with %2"
+msgstr "Na otváranie odkazov pomocou %2 vždy používať profil %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:259
+msgctxt "@info:accessible"
+msgid "Always open links with %2 using the %1 profile"
+msgstr "Vždy otvárať odkazy pomocou %2 s profilom %1"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:31
+msgctxt "@info:accessible"
+msgid "Last used browser profile"
+msgstr "Naposledy použitý profil prehliadača"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:33
+msgctxt "@info:accessible"
+msgid "Browser profile"
+msgstr "Profil prehliadača"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:89
+msgctxt "@label"
+msgid "Last used"
+msgstr "Naposledy použité"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:103
+msgctxt "@label:badge"
+msgid "Default profile"
+msgstr "Predvolený profil"
+
+#~ msgctxt "@info"
+#~ msgid "Open with %1"
+#~ msgstr "Otvoriť v %1"
+
+#~ msgid "KRUISER_DEMO=1 does not accept a URL"
+#~ msgstr "KRUISER_DEMO=1 neprijíma URL"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2"
+#~ msgstr "Vždy otvárať %1 pomocou %2"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2 using the %3 profile"
+#~ msgstr "Vždy otvárať %1 pomocou %2 s profilom %3"

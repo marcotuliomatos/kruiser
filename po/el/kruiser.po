@@ -1,0 +1,660 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Kruiser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kruiser\n"
+"Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
+"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"PO-Revision-Date: 2026-08-08 18:37-0300\n"
+"Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5.6 Sol\n"
+
+#: src/kruiser/app.py:158
+#, python-brace-format
+msgid "Browser {number}"
+msgstr "Περιηγητής {number}"
+
+#: src/kruiser/app.py:162
+#, python-brace-format
+msgid "Profile {number}"
+msgstr "Προφίλ {number}"
+
+#: src/kruiser/app.py:276
+msgid ""
+"A KDE-native browser and profile chooser that handles requests to open URLs"
+msgstr ""
+"Ένας εγγενής επιλογέας περιηγητή και προφίλ του KDE που χειρίζεται αιτήματα "
+"ανοίγματος URL"
+
+#: src/kruiser/app.py:286
+msgid "Development"
+msgstr "Ανάπτυξη"
+
+#: src/kruiser/app.py:312
+msgid "Choose which browser profile opens an HTTP or HTTPS link."
+msgstr "Επιλέξτε ποιο προφίλ περιηγητή ανοίγει έναν σύνδεσμο HTTP ή HTTPS."
+
+#: src/kruiser/app.py:318
+msgid "URL to open; HTTPS is assumed when the scheme is omitted"
+msgstr "URL προς άνοιγμα· θεωρείται HTTPS όταν παραλείπεται το σχήμα"
+
+#: src/kruiser/app.py:326
+msgid "always show the browser choice"
+msgstr "να εμφανίζεται πάντα η επιλογή περιηγητή"
+
+#: src/kruiser/app.py:775
+msgid "Could not discover compatible browsers."
+msgstr "Δεν ήταν δυνατός ο εντοπισμός συμβατών περιηγητών."
+
+#: src/kruiser/application_registry.py:99
+msgid "Could not query registered web browsers."
+msgstr "Δεν ήταν δυνατή η αναζήτηση των καταχωρημένων περιηγητών ιστού."
+
+#: src/kruiser/application_registry.py:136
+#: src/kruiser/application_registry.py:138
+msgid "The selected application is no longer registered."
+msgstr "Η επιλεγμένη εφαρμογή δεν είναι πλέον καταχωρημένη."
+
+#: src/kruiser/application_registry.py:143
+#: src/kruiser/application_registry.py:144 src/kruiser/launcher.py:53
+msgid "Could not start the selected browser."
+msgstr "Δεν ήταν δυνατή η εκκίνηση του επιλεγμένου περιηγητή."
+
+#: src/kruiser/browsers.py:33 src/kruiser/launcher.py:45
+msgid "Could not access the desktop application registry."
+msgstr "Δεν ήταν δυνατή η πρόσβαση στο μητρώο εφαρμογών επιφάνειας εργασίας."
+
+#: src/kruiser/browsers.py:54
+msgid ""
+"Could not read a browser's profiles. Its default profile is still available."
+msgstr ""
+"Δεν ήταν δυνατή η ανάγνωση των προφίλ ενός περιηγητή. Το προεπιλεγμένο "
+"προφίλ του παραμένει διαθέσιμο."
+
+#: src/kruiser/controller.py:288
+msgid "Could not prepare the browser command."
+msgstr "Δεν ήταν δυνατή η προετοιμασία της εντολής περιηγητή."
+
+#: src/kruiser/domain.py:36
+msgid "Default"
+msgstr "Προεπιλογή"
+
+#: src/kruiser/models/routing_rule_model.py:367
+msgid "Enter a URL pattern."
+msgstr "Εισαγάγετε ένα μοτίβο URL."
+
+#: src/kruiser/models/routing_rule_model.py:372
+msgid "Select an available browser."
+msgstr "Επιλέξτε έναν διαθέσιμο περιηγητή."
+
+#: src/kruiser/models/routing_rule_model.py:379
+msgid "Select how Kruiser should choose a profile."
+msgstr "Επιλέξτε πώς θα επιλέγει προφίλ το Kruiser."
+
+#: src/kruiser/models/routing_rule_model.py:385
+msgid "Select an available browser profile."
+msgstr "Επιλέξτε ένα διαθέσιμο προφίλ περιηγητή."
+
+#: src/kruiser/models/routing_rule_model.py:393
+msgid "This browser has no internal default profile."
+msgstr "Αυτός ο περιηγητής δεν διαθέτει εσωτερικό προεπιλεγμένο προφίλ."
+
+#: src/kruiser/models/routing_rule_model.py:402
+msgid "This browser's most recently used profile is unavailable."
+msgstr "Το προφίλ που χρησιμοποιήθηκε πιο πρόσφατα σε αυτόν τον περιηγητή δεν είναι διαθέσιμο."
+
+#: src/kruiser/models/routing_rule_model.py:420
+msgid "Kruiser settings are unavailable."
+msgstr "Οι ρυθμίσεις του Kruiser δεν είναι διαθέσιμες."
+
+#: src/kruiser/preferences.py:96
+msgid "Could not save Kruiser's browser order."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της σειράς περιηγητών του Kruiser."
+
+#: src/kruiser/preferences.py:123
+msgid "Could not read Kruiser settings."
+msgstr "Δεν ήταν δυνατή η ανάγνωση των ρυθμίσεων του Kruiser."
+
+#: src/kruiser/preferences.py:234
+msgid "Could not save Kruiser automatic browser selection rules."
+msgstr ""
+"Δεν ήταν δυνατή η αποθήκευση των κανόνων αυτόματης επιλογής περιηγητή του "
+"Kruiser."
+
+#: src/kruiser/preferences.py:258
+msgid "Could not save Kruiser's default selection."
+msgstr "Δεν ήταν δυνατή η αποθήκευση της προεπιλεγμένης επιλογής του Kruiser."
+
+#: src/kruiser/preferences.py:276
+msgid "Could not clear Kruiser's saved defaults."
+msgstr ""
+"Δεν ήταν δυνατή η εκκαθάριση των αποθηκευμένων προεπιλογών του Kruiser."
+
+#: src/kruiser/validation.py:42
+msgid "Kruiser needs an HTTP or HTTPS link."
+msgstr "Το Kruiser χρειάζεται έναν σύνδεσμο HTTP ή HTTPS."
+
+#: src/kruiser/validation.py:51
+msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
+msgstr ""
+"Μη έγκυρος σύνδεσμος. Το Kruiser δέχεται μόνο συνδέσμους HTTP και HTTPS με "
+"κεντρικό υπολογιστή."
+
+#: src/kruiser/qml/Main.qml:25
+msgctxt "@title"
+msgid "Open %1"
+msgstr "Άνοιγμα με %1"
+
+#: src/kruiser/qml/Main.qml:26
+msgctxt "@title"
+msgid "Open"
+msgstr "Άνοιγμα"
+
+#: src/kruiser/qml/Main.qml:75
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its most recently used profile, %3.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει αυτόματα στο %2 χρησιμοποιώντας το προφίλ που χρησιμοποιήθηκε πιο πρόσφατα, %3.\n\nΚάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:84
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile set as default in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει αυτόματα στο %2 χρησιμοποιώντας το προφίλ %3 που έχει οριστεί ως προεπιλεγμένο στο Kruiser.\n\nΚάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:94
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile because no available default profile is set in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει στο %2 αφού επιλέξετε προφίλ, επειδή δεν έχει οριστεί διαθέσιμο προεπιλεγμένο προφίλ στο Kruiser.\n\nΚάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:102
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει "
+"αυτόματα στο %2 χρησιμοποιώντας το προφίλ %3.\n"
+"\n"
+"Κάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:111
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its own default profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει αυτόματα στο %2 χρησιμοποιώντας το προεπιλεγμένο προφίλ του ίδιου του περιηγητή.\n\nΚάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:120
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει στο "
+"%2 αφού επιλέξετε προφίλ.\n"
+"\n"
+"Κάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:127
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"Αυτός ο σύνδεσμος αντιστοιχεί στον κανόνα #%1. Το Kruiser θα τον ανοίξει "
+"αυτόματα στο %2.\n"
+"\n"
+"Κάντε κλικ για προβολή ή επεξεργασία του κανόνα."
+
+#: src/kruiser/qml/Main.qml:273
+msgctxt "@action:button"
+msgid "Edit link…"
+msgstr "Επεξεργασία συνδέσμου…"
+
+#: src/kruiser/qml/Main.qml:278
+msgctxt "@info:accessible"
+msgid "Edit the link to be opened"
+msgstr "Επεξεργασία του συνδέσμου που θα ανοίξει"
+
+#: src/kruiser/qml/Main.qml:326
+msgctxt "@action:button"
+msgid "Main menu"
+msgstr "Κύριο μενού"
+
+#: src/kruiser/qml/Main.qml:330
+msgctxt "@info:accessible"
+msgid "Open the application menu"
+msgstr "Άνοιγμα του μενού εφαρμογής"
+
+#: src/kruiser/qml/Main.qml:344
+msgctxt "@action:inmenu"
+msgid "Automatic browser selection…"
+msgstr "Αυτόματη επιλογή περιηγητή…"
+
+#: src/kruiser/qml/Main.qml:355
+msgctxt "@title:menu"
+msgid "Clear defaults"
+msgstr "Εκκαθάριση προεπιλογών"
+
+#: src/kruiser/qml/Main.qml:362
+msgctxt "@action:inmenu"
+msgid "Default browser"
+msgstr "Προεπιλεγμένος περιηγητής"
+
+#: src/kruiser/qml/Main.qml:372
+msgctxt "@action:inmenu"
+msgid "Default profile for selected browser"
+msgstr "Προεπιλεγμένο προφίλ για τον επιλεγμένο περιηγητή"
+
+#: src/kruiser/qml/Main.qml:383
+msgctxt "@action:inmenu"
+msgid "All defaults"
+msgstr "Όλες οι προεπιλογές"
+
+#: src/kruiser/qml/Main.qml:393
+msgctxt "@action:inmenu"
+msgid "About Kruiser…"
+msgstr "Σχετικά με το Kruiser…"
+
+#: src/kruiser/qml/Main.qml:414
+msgctxt "@title:window"
+msgid "Edit link"
+msgstr "Επεξεργασία συνδέσμου"
+
+#: src/kruiser/qml/Main.qml:476
+msgctxt "@label:textbox"
+msgid "URL"
+msgstr "URL"
+
+#: src/kruiser/qml/Main.qml:597
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser profile"
+msgstr "Άνοιγμα του συνδέσμου με το επιλεγμένο προφίλ περιηγητή"
+
+#: src/kruiser/qml/Main.qml:601
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser"
+msgstr "Άνοιγμα του συνδέσμου με τον επιλεγμένο περιηγητή"
+
+#: src/kruiser/qml/Main.qml:610
+msgctxt "@info:accessible"
+msgid "Close Kruiser without opening the link"
+msgstr "Κλείσιμο του Kruiser χωρίς άνοιγμα του συνδέσμου"
+
+#: src/kruiser/qml/Main.qml:934
+msgctxt "@title"
+msgid "Choose a browser to open the link above"
+msgstr "Επιλέξτε περιηγητή για να ανοίξετε τον παραπάνω σύνδεσμο"
+
+#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+msgctxt "@info:accessible"
+msgid "Error"
+msgstr "Σφάλμα"
+
+#: src/kruiser/qml/Main.qml:1002
+msgctxt "@info:placeholder"
+msgid "Loading browsers…"
+msgstr "Φόρτωση περιηγητών…"
+
+#: src/kruiser/qml/Main.qml:1138
+msgctxt "@info:placeholder"
+msgid "No compatible browsers found"
+msgstr "Δεν βρέθηκαν συμβατοί περιηγητές"
+
+#: src/kruiser/qml/Main.qml:1141
+msgctxt "@info:placeholder"
+msgid "No link to open"
+msgstr "Δεν υπάρχει σύνδεσμος για άνοιγμα"
+
+#: src/kruiser/qml/Main.qml:1146
+msgctxt "@info"
+msgid "Install or register a browser that handles HTTP or HTTPS links."
+msgstr ""
+"Εγκαταστήστε ή καταχωρήστε έναν περιηγητή που χειρίζεται συνδέσμους HTTP ή "
+"HTTPS."
+
+#: src/kruiser/qml/Main.qml:1150
+msgctxt "@info"
+msgid "Start Kruiser with one HTTP or HTTPS link."
+msgstr "Εκκινήστε το Kruiser με έναν σύνδεσμο HTTP ή HTTPS."
+
+#: src/kruiser/qml/Main.qml:1170
+msgctxt "@title"
+msgid "Select a profile to open the link above with %1"
+msgstr "Επιλέξτε προφίλ για να ανοίξετε τον παραπάνω σύνδεσμο με %1"
+
+#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/components/BrowserDelegate.qml:144
+msgctxt "@label"
+msgid "%1 profile"
+msgid_plural "%1 profiles"
+msgstr[0] "%1 προφίλ"
+msgstr[1] "%1 προφίλ"
+
+#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/components/BrowserDelegate.qml:156
+msgctxt "@label:badge"
+msgid "Default browser"
+msgstr "Προεπιλεγμένος περιηγητής"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:26
+msgctxt "@info"
+msgid "Flatpak installation"
+msgstr "Εγκατάσταση Flatpak"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:28
+msgctxt "@info"
+msgid "Snap installation"
+msgstr "Εγκατάσταση Snap"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:32
+msgctxt "@info:accessible"
+msgid "%1 profile."
+msgid_plural "%1 profiles."
+msgstr[0] "%1 προφίλ."
+msgstr[1] "%1 προφίλ."
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:57
+msgctxt "@info:accessible"
+msgid "Default profile: %1"
+msgstr "Προεπιλεγμένο προφίλ: %1"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:166
+msgctxt "@label:badge"
+msgid "Default profile: %1"
+msgstr "Προεπιλεγμένο προφίλ: %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+msgctxt "@title"
+msgid "Automatic browser selection"
+msgstr "Αυτόματη επιλογή περιηγητή"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:41
+#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+msgctxt "@action:button"
+msgid "Add rule…"
+msgstr "Προσθήκη κανόνα…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+msgctxt "@info"
+msgid "Rules for opening links automatically"
+msgstr "Κανόνες για το αυτόματο άνοιγμα συνδέσμων"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+msgctxt "@info"
+msgid ""
+"Links that match a rule open automatically in the selected browser, "
+"optionally using the chosen profile."
+msgstr ""
+"Οι σύνδεσμοι που αντιστοιχούν σε κανόνα ανοίγουν αυτόματα στον επιλεγμένο "
+"περιηγητή, προαιρετικά με το επιλεγμένο προφίλ."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+msgctxt "@info:status"
+msgid "Loading browsers and profiles…"
+msgstr "Φόρτωση περιηγητών και προφίλ…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+msgctxt "@info:placeholder"
+msgid "Automatic browser selection unavailable"
+msgstr "Η αυτόματη επιλογή περιηγητή δεν είναι διαθέσιμη"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+msgctxt "@info:placeholder"
+msgid "No automatic browser selection rules"
+msgstr "Δεν υπάρχουν κανόνες αυτόματης επιλογής περιηγητή"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+msgctxt "@info"
+msgid ""
+"Kruiser settings are unavailable, so automatic browser selection rules "
+"cannot be changed."
+msgstr ""
+"Οι ρυθμίσεις του Kruiser δεν είναι διαθέσιμες, επομένως οι κανόνες αυτόματης "
+"επιλογής περιηγητή δεν μπορούν να αλλάξουν."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+msgctxt "@info"
+msgid "Add a rule to open matching links with a specific browser and profile."
+msgstr ""
+"Προσθέστε κανόνα για άνοιγμα αντίστοιχων συνδέσμων με συγκεκριμένο περιηγητή "
+"και προφίλ."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+msgctxt "@info"
+msgid "Install or register a compatible browser before adding rules."
+msgstr ""
+"Εγκαταστήστε ή καταχωρήστε έναν συμβατό περιηγητή πριν προσθέσετε κανόνες."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+msgctxt "@info"
+msgid "Open with %1 using the %2 profile"
+msgstr "Άνοιγμα με %1 χρησιμοποιώντας το προφίλ %2"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+msgctxt "@info"
+msgid "Open with %1 and always ask which profile to use"
+msgstr "Άνοιγμα με %1 και πάντα ερώτηση για το προφίλ που θα χρησιμοποιηθεί"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+msgctxt "@info"
+msgid "Open with %1 and ask when more than one profile is available"
+msgstr "Άνοιγμα με %1 και ερώτηση όταν είναι διαθέσιμα περισσότερα από ένα προφίλ"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+msgctxt "@info"
+msgid "Open with %1 using its most recently used profile"
+msgstr "Άνοιγμα με %1 χρησιμοποιώντας το προφίλ που χρησιμοποιήθηκε πιο πρόσφατα"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in the browser"
+msgstr "Άνοιγμα με %1 χρησιμοποιώντας το προφίλ που έχει οριστεί ως προεπιλεγμένο στον περιηγητή"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in Kruiser"
+msgstr "Άνοιγμα με %1 χρησιμοποιώντας το προφίλ που έχει οριστεί ως προεπιλεγμένο στο Kruiser"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+msgctxt "@info"
+msgid "The selected browser or profile is no longer available."
+msgstr "Ο επιλεγμένος περιηγητής ή το προφίλ δεν είναι πλέον διαθέσιμο."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+msgctxt "@info:tooltip"
+msgid "This rule matches the link being opened."
+msgstr "Αυτός ο κανόνας αντιστοιχεί στον σύνδεσμο που ανοίγεται."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+msgctxt "@option:check"
+msgid "Enable rule %1"
+msgstr "Ενεργοποίηση κανόνα %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "Επεξεργασία…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+msgctxt "@info:accessible"
+msgid "Edit rule %1"
+msgstr "Επεξεργασία κανόνα %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:519
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+msgctxt "@info:accessible"
+msgid "Remove rule %1"
+msgstr "Αφαίρεση κανόνα %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+msgctxt "@title:window"
+msgid "Add automatic browser selection rule"
+msgstr "Προσθήκη κανόνα αυτόματης επιλογής περιηγητή"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+msgctxt "@title:window"
+msgid "Edit automatic browser selection rule"
+msgstr "Επεξεργασία κανόνα αυτόματης επιλογής περιηγητή"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in Kruiser"
+msgstr "Προφίλ ορισμένο ως προεπιλεγμένο στο Kruiser"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in %1"
+msgstr "Προφίλ ορισμένο ως προεπιλεγμένο στο %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+msgctxt "@item:inlistbox"
+msgid "%1's most recently used profile"
+msgstr "Προφίλ του %1 που χρησιμοποιήθηκε πιο πρόσφατα"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+msgctxt "@item:inlistbox"
+msgid "Always ask when opening the link"
+msgstr "Να γίνεται πάντα ερώτηση κατά το άνοιγμα του συνδέσμου"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+msgctxt "@item:inlistbox"
+msgid "Ask when more than one profile is available"
+msgstr "Ερώτηση όταν είναι διαθέσιμα περισσότερα από ένα προφίλ"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+msgctxt "@label:textbox"
+msgid "URL pattern"
+msgstr "Μοτίβο URL"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+msgctxt "@info:whatsthis"
+msgid ""
+"Use * to match any text. In the host, *. matches zero or more domain levels "
+"and *.. matches one or more."
+msgstr ""
+"Χρησιμοποιήστε το * για να ταιριάξετε οποιοδήποτε κείμενο. Στον οικοδεσπότη, "
+"*. αντιστοιχεί σε μηδέν ή περισσότερα επίπεδα τομέα και *.. αντιστοιχεί σε "
+"ένα ή περισσότερα."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+msgctxt "@info:placeholder"
+msgid "*://*.example.com/*"
+msgstr "*://*.example.com/*"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+msgctxt "@label:listbox"
+msgid "Browser"
+msgstr "Περιηγητής"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+msgctxt "@label:listbox"
+msgid "Profile"
+msgstr "Προφίλ"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+msgctxt "@option:check"
+msgid "Enabled"
+msgstr "Ενεργό"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+msgctxt "@title:window"
+msgid "Remove automatic browser selection rule?"
+msgstr "Να αφαιρεθεί ο κανόνας αυτόματης επιλογής περιηγητή;"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+msgctxt "@info"
+msgid "This automatic browser selection rule will be permanently removed."
+msgstr "Αυτός ο κανόνας αυτόματης επιλογής περιηγητή θα αφαιρεθεί οριστικά."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:207
+msgctxt "@option:check"
+msgid "Always open links with %1"
+msgstr "Να ανοίγουν πάντα οι σύνδεσμοι με %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:214
+msgctxt "@info:accessible"
+msgid "Always use %1 for future links"
+msgstr "Να χρησιμοποιείται πάντα το %1 για μελλοντικούς συνδέσμους"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:251
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links with %2"
+msgstr "Να χρησιμοποιείται πάντα το προφίλ %1 για άνοιγμα συνδέσμων με %2"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:259
+msgctxt "@info:accessible"
+msgid "Always open links with %2 using the %1 profile"
+msgstr "Να ανοίγουν πάντα οι σύνδεσμοι με %2 χρησιμοποιώντας το προφίλ %1"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:31
+msgctxt "@info:accessible"
+msgid "Last used browser profile"
+msgstr "Τελευταίο χρησιμοποιημένο προφίλ περιηγητή"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:33
+msgctxt "@info:accessible"
+msgid "Browser profile"
+msgstr "Προφίλ περιηγητή"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:89
+msgctxt "@label"
+msgid "Last used"
+msgstr "Τελευταία χρήση"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:103
+msgctxt "@label:badge"
+msgid "Default profile"
+msgstr "Προεπιλεγμένο προφίλ"
+
+#~ msgctxt "@info"
+#~ msgid "Open with %1"
+#~ msgstr "Άνοιγμα με %1"
+
+#~ msgid "KRUISER_DEMO=1 does not accept a URL"
+#~ msgstr "το KRUISER_DEMO=1 δεν δέχεται URL"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2"
+#~ msgstr "Να ανοίγει πάντα το %1 με το %2"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2 using the %3 profile"
+#~ msgstr "Να ανοίγει πάντα το %1 με το %2 χρησιμοποιώντας το προφίλ %3"

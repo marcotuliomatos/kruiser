@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Kruiser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kruiser\n"
+"Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
+"POT-Creation-Date: 2026-08-09 02:54-0300\n"
+"PO-Revision-Date: 2026-08-08 18:37-0300\n"
+"Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
+"Language-Team: Sanskrit\n"
+"Language: sa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5.6 Sol\n"
+
+#: io.github.marcotuliomatos.kruiser.desktop.in:3
+msgid "Kruiser"
+msgstr "Kruiser"
+
+#: io.github.marcotuliomatos.kruiser.desktop.in:4
+msgid "Browser and Profile Chooser"
+msgstr "विचरक-रूपरेखा-चयनकम्"
+
+#: io.github.marcotuliomatos.kruiser.desktop.in:5
+msgid "Choose the browser and profile used to open a link"
+msgstr "सम्बन्धं उद्घाटयितुं प्रयुज्यमानं विचरकं रूपरेखां च चिनुत"
+
+#: io.github.marcotuliomatos.kruiser.desktop.in:15
+msgid "Choose a browser or profile"
+msgstr "विचरकं वा रूपरेखां वा चिनुत"
+
+#. (itstool) path: description/p
+#: io.github.marcotuliomatos.kruiser.metainfo.xml.in:12
+msgid ""
+"Kruiser is a compact browser and profile chooser for Linux desktops. It can "
+"handle HTTP and HTTPS links and starts the selected browser without using a "
+"shell."
+msgstr ""
+"Kruiser इति Linux कार्यपटलेभ्यः संक्षिप्तं विचरक-रूपरेखा-चयनकम् अस्ति। तत् HTTP तथा "
+"HTTPS सम्बन्धान् निर्वहति, shell विना चितं विचरकं प्रारभते।"
+
+#. (itstool) path: description/p
+#: io.github.marcotuliomatos.kruiser.metainfo.xml.in:32
+msgid "Initial release."
+msgstr "प्रथमं संस्करणम्।"

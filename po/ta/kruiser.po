@@ -1,0 +1,650 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Kruiser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kruiser\n"
+"Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
+"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"PO-Revision-Date: 2026-08-08 18:37-0300\n"
+"Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
+"Language-Team: Tamil\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5.6 Sol\n"
+
+#: src/kruiser/app.py:158
+#, python-brace-format
+msgid "Browser {number}"
+msgstr "உலாவி {number}"
+
+#: src/kruiser/app.py:162
+#, python-brace-format
+msgid "Profile {number}"
+msgstr "சுயவிவரம் {number}"
+
+#: src/kruiser/app.py:276
+msgid ""
+"A KDE-native browser and profile chooser that handles requests to open URLs"
+msgstr ""
+"URL-களைத் திறக்கும் கோரிக்கைகளை கையாளும் KDE-இயல்பான உலாவி மற்றும் சுயவிவரத் தேர்வி"
+
+#: src/kruiser/app.py:286
+msgid "Development"
+msgstr "உருவாக்கம்"
+
+#: src/kruiser/app.py:312
+msgid "Choose which browser profile opens an HTTP or HTTPS link."
+msgstr "HTTP அல்லது HTTPS இணைப்பைத் திறக்கும் உலாவி சுயவிவரத்தைத் தேர்ந்தெடுக்கவும்."
+
+#: src/kruiser/app.py:318
+msgid "URL to open; HTTPS is assumed when the scheme is omitted"
+msgstr "திறக்க வேண்டிய URL; திட்டம் விடப்பட்டால் HTTPS எனக் கருதப்படும்"
+
+#: src/kruiser/app.py:326
+msgid "always show the browser choice"
+msgstr "உலாவித் தேர்வை எப்போதும் காட்டு"
+
+#: src/kruiser/app.py:775
+msgid "Could not discover compatible browsers."
+msgstr "இணக்கமான உலாவிகளைக் கண்டறிய முடியவில்லை."
+
+#: src/kruiser/application_registry.py:99
+msgid "Could not query registered web browsers."
+msgstr "பதிவுசெய்யப்பட்ட இணைய உலாவிகளை வினவ முடியவில்லை."
+
+#: src/kruiser/application_registry.py:136
+#: src/kruiser/application_registry.py:138
+msgid "The selected application is no longer registered."
+msgstr "தேர்ந்தெடுத்த பயன்பாடு இனி பதிவுசெய்யப்படவில்லை."
+
+#: src/kruiser/application_registry.py:143
+#: src/kruiser/application_registry.py:144 src/kruiser/launcher.py:53
+msgid "Could not start the selected browser."
+msgstr "தேர்ந்தெடுத்த உலாவியைத் தொடங்க முடியவில்லை."
+
+#: src/kruiser/browsers.py:33 src/kruiser/launcher.py:45
+msgid "Could not access the desktop application registry."
+msgstr "மேசைத்தள பயன்பாட்டு பதிவகத்தை அணுக முடியவில்லை."
+
+#: src/kruiser/browsers.py:54
+msgid ""
+"Could not read a browser's profiles. Its default profile is still available."
+msgstr ""
+"உலாவியின் சுயவிவரங்களைப் படிக்க முடியவில்லை. அதன் இயல்புநிலை சுயவிவரம் இன்னும் "
+"கிடைக்கிறது."
+
+#: src/kruiser/controller.py:288
+msgid "Could not prepare the browser command."
+msgstr "உலாவி கட்டளையைத் தயாரிக்க முடியவில்லை."
+
+#: src/kruiser/domain.py:36
+msgid "Default"
+msgstr "இயல்புநிலை"
+
+#: src/kruiser/models/routing_rule_model.py:367
+msgid "Enter a URL pattern."
+msgstr "URL வடிவத்தை உள்ளிடவும்."
+
+#: src/kruiser/models/routing_rule_model.py:372
+msgid "Select an available browser."
+msgstr "கிடைக்கும் உலாவியைத் தேர்ந்தெடுக்கவும்."
+
+#: src/kruiser/models/routing_rule_model.py:379
+msgid "Select how Kruiser should choose a profile."
+msgstr "Kruiser ஒரு சுயவிவரத்தை எவ்வாறு தேர்ந்தெடுக்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்."
+
+#: src/kruiser/models/routing_rule_model.py:385
+msgid "Select an available browser profile."
+msgstr "கிடைக்கும் உலாவி சுயவிவரத்தைத் தேர்ந்தெடுக்கவும்."
+
+#: src/kruiser/models/routing_rule_model.py:393
+msgid "This browser has no internal default profile."
+msgstr "இந்த உலாவியில் உள்ளமை இயல்புநிலை சுயவிவரம் இல்லை."
+
+#: src/kruiser/models/routing_rule_model.py:402
+msgid "This browser's most recently used profile is unavailable."
+msgstr "இந்த உலாவியில் மிக அண்மையில் பயன்படுத்திய சுயவிவரம் கிடைக்கவில்லை."
+
+#: src/kruiser/models/routing_rule_model.py:420
+msgid "Kruiser settings are unavailable."
+msgstr "Kruiser அமைப்புகள் கிடைக்கவில்லை."
+
+#: src/kruiser/preferences.py:96
+msgid "Could not save Kruiser's browser order."
+msgstr "Kruiser-இன் உலாவி வரிசையைச் சேமிக்க முடியவில்லை."
+
+#: src/kruiser/preferences.py:123
+msgid "Could not read Kruiser settings."
+msgstr "Kruiser அமைப்புகளைப் படிக்க முடியவில்லை."
+
+#: src/kruiser/preferences.py:234
+msgid "Could not save Kruiser automatic browser selection rules."
+msgstr "Kruiser தானியங்கி உலாவித் தேர்வு விதிகளைச் சேமிக்க முடியவில்லை."
+
+#: src/kruiser/preferences.py:258
+msgid "Could not save Kruiser's default selection."
+msgstr "Kruiser இயல்புநிலைத் தேர்வைச் சேமிக்க முடியவில்லை."
+
+#: src/kruiser/preferences.py:276
+msgid "Could not clear Kruiser's saved defaults."
+msgstr "Kruiser சேமித்த இயல்புநிலைகளை அழிக்க முடியவில்லை."
+
+#: src/kruiser/validation.py:42
+msgid "Kruiser needs an HTTP or HTTPS link."
+msgstr "Kruiser-க்கு HTTP அல்லது HTTPS இணைப்பு தேவை."
+
+#: src/kruiser/validation.py:51
+msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
+msgstr ""
+"தவறான இணைப்பு. Kruiser புரவலன் உள்ள HTTP மற்றும் HTTPS இணைப்புகளை மட்டுமே ஏற்கிறது."
+
+#: src/kruiser/qml/Main.qml:25
+msgctxt "@title"
+msgid "Open %1"
+msgstr "%1-ஐத் திற"
+
+#: src/kruiser/qml/Main.qml:26
+msgctxt "@title"
+msgid "Open"
+msgstr "திற"
+
+#: src/kruiser/qml/Main.qml:75
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its most recently used profile, %3.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. மிக அண்மையில் பயன்படுத்திய %3 சுயவிவரத்துடன் Kruiser இதை %2 இல் தானாகத் திறக்கும்.\n\nவிதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:84
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile set as default in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. Kruiser இல் இயல்புநிலையாக அமைக்கப்பட்ட %3 சுயவிவரத்துடன் Kruiser இதை %2 இல் தானாகத் திறக்கும்.\n\nவிதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:94
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile because no available default profile is set in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. Kruiser இல் கிடைக்கக்கூடிய இயல்புநிலை சுயவிவரம் அமைக்கப்படாததால், நீங்கள் ஒரு சுயவிவரத்தைத் தேர்ந்தெடுத்த பிறகு Kruiser இதை %2 இல் திறக்கும்.\n\nவிதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:102
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. Kruiser இதை %3 சுயவிவரத்துடன் %2-இல் "
+"தானாகத் திறக்கும்.\n"
+"\n"
+"விதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:111
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its own default profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. உலாவியின் சொந்த இயல்புநிலை சுயவிவரத்துடன் Kruiser இதை %2 இல் தானாகத் திறக்கும்.\n\nவிதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:120
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. சுயவிவரத்தைத் தேர்ந்தெடுத்த பிறகு Kruiser "
+"இதை %2-இல் திறக்கும்.\n"
+"\n"
+"விதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:127
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"இந்த இணைப்பு விதி #%1 உடன் பொருந்துகிறது. Kruiser இதை %2-இல் தானாகத் திறக்கும்.\n"
+"\n"
+"விதியைப் பார்க்க அல்லது திருத்த சொடுக்கவும்."
+
+#: src/kruiser/qml/Main.qml:273
+msgctxt "@action:button"
+msgid "Edit link…"
+msgstr "இணைப்பைத் திருத்து…"
+
+#: src/kruiser/qml/Main.qml:278
+msgctxt "@info:accessible"
+msgid "Edit the link to be opened"
+msgstr "திறக்க வேண்டிய இணைப்பைத் திருத்து"
+
+#: src/kruiser/qml/Main.qml:326
+msgctxt "@action:button"
+msgid "Main menu"
+msgstr "முதன்மை பட்டி"
+
+#: src/kruiser/qml/Main.qml:330
+msgctxt "@info:accessible"
+msgid "Open the application menu"
+msgstr "பயன்பாட்டு பட்டியைத் திற"
+
+#: src/kruiser/qml/Main.qml:344
+msgctxt "@action:inmenu"
+msgid "Automatic browser selection…"
+msgstr "தானியங்கி உலாவித் தேர்வு…"
+
+#: src/kruiser/qml/Main.qml:355
+msgctxt "@title:menu"
+msgid "Clear defaults"
+msgstr "இயல்புநிலைகளை அழி"
+
+#: src/kruiser/qml/Main.qml:362
+msgctxt "@action:inmenu"
+msgid "Default browser"
+msgstr "இயல்புநிலை உலாவி"
+
+#: src/kruiser/qml/Main.qml:372
+msgctxt "@action:inmenu"
+msgid "Default profile for selected browser"
+msgstr "தேர்ந்தெடுத்த உலாவியின் இயல்புநிலை சுயவிவரம்"
+
+#: src/kruiser/qml/Main.qml:383
+msgctxt "@action:inmenu"
+msgid "All defaults"
+msgstr "அனைத்து இயல்புநிலைகளும்"
+
+#: src/kruiser/qml/Main.qml:393
+msgctxt "@action:inmenu"
+msgid "About Kruiser…"
+msgstr "Kruiser பற்றி…"
+
+#: src/kruiser/qml/Main.qml:414
+msgctxt "@title:window"
+msgid "Edit link"
+msgstr "இணைப்பைத் திருத்து"
+
+#: src/kruiser/qml/Main.qml:476
+msgctxt "@label:textbox"
+msgid "URL"
+msgstr "URL"
+
+#: src/kruiser/qml/Main.qml:597
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser profile"
+msgstr "தேர்ந்தெடுத்த உலாவி சுயவிவரத்துடன் இணைப்பைத் திற"
+
+#: src/kruiser/qml/Main.qml:601
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser"
+msgstr "தேர்ந்தெடுத்த உலாவியுடன் இணைப்பைத் திற"
+
+#: src/kruiser/qml/Main.qml:610
+msgctxt "@info:accessible"
+msgid "Close Kruiser without opening the link"
+msgstr "இணைப்பைத் திறக்காமல் Kruiser-ஐ மூடு"
+
+#: src/kruiser/qml/Main.qml:934
+msgctxt "@title"
+msgid "Choose a browser to open the link above"
+msgstr "மேலுள்ள இணைப்பைத் திறக்க ஒரு உலாவியைத் தேர்ந்தெடுக்கவும்"
+
+#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+msgctxt "@info:accessible"
+msgid "Error"
+msgstr "பிழை"
+
+#: src/kruiser/qml/Main.qml:1002
+msgctxt "@info:placeholder"
+msgid "Loading browsers…"
+msgstr "உலாவிகள் ஏற்றப்படுகின்றன…"
+
+#: src/kruiser/qml/Main.qml:1138
+msgctxt "@info:placeholder"
+msgid "No compatible browsers found"
+msgstr "இணக்கமான உலாவிகள் எதுவும் கிடைக்கவில்லை"
+
+#: src/kruiser/qml/Main.qml:1141
+msgctxt "@info:placeholder"
+msgid "No link to open"
+msgstr "திறக்க இணைப்பு இல்லை"
+
+#: src/kruiser/qml/Main.qml:1146
+msgctxt "@info"
+msgid "Install or register a browser that handles HTTP or HTTPS links."
+msgstr ""
+"HTTP அல்லது HTTPS இணைப்புகளை கையாளும் உலாவியை நிறுவவும் அல்லது பதிவு செய்யவும்."
+
+#: src/kruiser/qml/Main.qml:1150
+msgctxt "@info"
+msgid "Start Kruiser with one HTTP or HTTPS link."
+msgstr "ஒரு HTTP அல்லது HTTPS இணைப்புடன் Kruiser-ஐத் தொடங்கவும்."
+
+#: src/kruiser/qml/Main.qml:1170
+msgctxt "@title"
+msgid "Select a profile to open the link above with %1"
+msgstr "மேலுள்ள இணைப்பை %1 மூலம் திறக்க சுயவிவரத்தைத் தேர்ந்தெடுக்கவும்"
+
+#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/components/BrowserDelegate.qml:144
+msgctxt "@label"
+msgid "%1 profile"
+msgid_plural "%1 profiles"
+msgstr[0] "%1 சுயவிவரம்"
+msgstr[1] "%1 சுயவிவரங்கள்"
+
+#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/components/BrowserDelegate.qml:156
+msgctxt "@label:badge"
+msgid "Default browser"
+msgstr "இயல்புநிலை உலாவி"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:26
+msgctxt "@info"
+msgid "Flatpak installation"
+msgstr "Flatpak நிறுவல்"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:28
+msgctxt "@info"
+msgid "Snap installation"
+msgstr "Snap நிறுவல்"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:32
+msgctxt "@info:accessible"
+msgid "%1 profile."
+msgid_plural "%1 profiles."
+msgstr[0] "%1 சுயவிவரம்."
+msgstr[1] "%1 சுயவிவரங்கள்."
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:57
+msgctxt "@info:accessible"
+msgid "Default profile: %1"
+msgstr "இயல்புநிலை சுயவிவரம்: %1"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:166
+msgctxt "@label:badge"
+msgid "Default profile: %1"
+msgstr "இயல்புநிலை சுயவிவரம்: %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+msgctxt "@title"
+msgid "Automatic browser selection"
+msgstr "தானியங்கி உலாவித் தேர்வு"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:41
+#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+msgctxt "@action:button"
+msgid "Add rule…"
+msgstr "விதியைச் சேர்…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+msgctxt "@info"
+msgid "Rules for opening links automatically"
+msgstr "இணைப்புகளை தானாக திறப்பதற்கான விதிகள்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+msgctxt "@info"
+msgid ""
+"Links that match a rule open automatically in the selected browser, "
+"optionally using the chosen profile."
+msgstr ""
+"விதியுடன் பொருந்தும் இணைப்புகள் தேர்ந்தெடுத்த உலாவியில் தானாகத் திறக்கப்படும்; விருப்பமாக "
+"தேர்ந்தெடுத்த சுயவிவரம் பயன்படுத்தப்படும்."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+msgctxt "@info:status"
+msgid "Loading browsers and profiles…"
+msgstr "உலாவிகளும் சுயவிவரங்களும் ஏற்றப்படுகின்றன…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+msgctxt "@info:placeholder"
+msgid "Automatic browser selection unavailable"
+msgstr "தானியங்கி உலாவித் தேர்வு கிடைக்கவில்லை"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+msgctxt "@info:placeholder"
+msgid "No automatic browser selection rules"
+msgstr "தானியங்கி உலாவித் தேர்வு விதிகள் இல்லை"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+msgctxt "@info"
+msgid ""
+"Kruiser settings are unavailable, so automatic browser selection rules "
+"cannot be changed."
+msgstr ""
+"Kruiser அமைப்புகள் கிடைக்கவில்லை, எனவே தானியங்கி உலாவித் தேர்வு விதிகளை மாற்ற "
+"முடியாது."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+msgctxt "@info"
+msgid "Add a rule to open matching links with a specific browser and profile."
+msgstr ""
+"பொருந்தும் இணைப்புகளை குறிப்பிட்ட உலாவி மற்றும் சுயவிவரத்துடன் திறக்க விதியைச் சேர்க்கவும்."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+msgctxt "@info"
+msgid "Install or register a compatible browser before adding rules."
+msgstr "விதிகளைச் சேர்ப்பதற்கு முன் இணக்கமான உலாவியை நிறுவவும் அல்லது பதிவு செய்யவும்."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+msgctxt "@info"
+msgid "Open with %1 using the %2 profile"
+msgstr "%2 சுயவிவரத்தைப் பயன்படுத்தி %1 மூலம் திற"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+msgctxt "@info"
+msgid "Open with %1 and always ask which profile to use"
+msgstr "%1 மூலம் திறந்து எந்தச் சுயவிவரத்தைப் பயன்படுத்த வேண்டும் என்று எப்போதும் கேள்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+msgctxt "@info"
+msgid "Open with %1 and ask when more than one profile is available"
+msgstr "%1 மூலம் திறந்து ஒன்றுக்கு மேற்பட்ட சுயவிவரங்கள் கிடைக்கும்போது கேள்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+msgctxt "@info"
+msgid "Open with %1 using its most recently used profile"
+msgstr "மிக அண்மையில் பயன்படுத்திய சுயவிவரத்துடன் %1 மூலம் திற"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in the browser"
+msgstr "உலாவியில் இயல்புநிலையாக அமைக்கப்பட்ட சுயவிவரத்துடன் %1 மூலம் திற"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in Kruiser"
+msgstr "Kruiser இல் இயல்புநிலையாக அமைக்கப்பட்ட சுயவிவரத்துடன் %1 மூலம் திற"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+msgctxt "@info"
+msgid "The selected browser or profile is no longer available."
+msgstr "தேர்ந்தெடுத்த உலாவி அல்லது சுயவிவரம் இனி கிடைக்கவில்லை."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+msgctxt "@info:tooltip"
+msgid "This rule matches the link being opened."
+msgstr "இந்த விதி திறக்கப்படும் இணைப்புடன் பொருந்துகிறது."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+msgctxt "@option:check"
+msgid "Enable rule %1"
+msgstr "விதி %1-ஐ இயக்கு"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "திருத்து…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+msgctxt "@info:accessible"
+msgid "Edit rule %1"
+msgstr "விதி %1-ஐத் திருத்து"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:519
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "அகற்று"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+msgctxt "@info:accessible"
+msgid "Remove rule %1"
+msgstr "விதி %1-ஐ அகற்று"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+msgctxt "@title:window"
+msgid "Add automatic browser selection rule"
+msgstr "தானியங்கி உலாவித் தேர்வு விதியைச் சேர்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+msgctxt "@title:window"
+msgid "Edit automatic browser selection rule"
+msgstr "தானியங்கி உலாவித் தேர்வு விதியைத் திருத்து"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in Kruiser"
+msgstr "Kruiser இல் இயல்புநிலையாக அமைக்கப்பட்ட சுயவிவரம்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in %1"
+msgstr "%1 இல் இயல்புநிலையாக அமைக்கப்பட்ட சுயவிவரம்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+msgctxt "@item:inlistbox"
+msgid "%1's most recently used profile"
+msgstr "%1 இல் மிக அண்மையில் பயன்படுத்திய சுயவிவரம்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+msgctxt "@item:inlistbox"
+msgid "Always ask when opening the link"
+msgstr "இணைப்பைத் திறக்கும்போது எப்போதும் கேள்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+msgctxt "@item:inlistbox"
+msgid "Ask when more than one profile is available"
+msgstr "ஒன்றுக்கு மேற்பட்ட சுயவிவரங்கள் கிடைக்கும்போது கேள்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+msgctxt "@label:textbox"
+msgid "URL pattern"
+msgstr "URL வடிவம்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+msgctxt "@info:whatsthis"
+msgid ""
+"Use * to match any text. In the host, *. matches zero or more domain levels "
+"and *.. matches one or more."
+msgstr ""
+"எந்த உரையையும் பொருத்த * பயன்படுத்தவும். ஹோஸ்டில், *. பூஜ்ஜியம் அல்லது அதற்கு மேற்பட்ட "
+"டொமைன் நிலைகளுடன் பொருந்துகிறது மற்றும் *.. ஒன்று அல்லது அதற்கு மேற்பட்டது."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+msgctxt "@info:placeholder"
+msgid "*://*.example.com/*"
+msgstr "*://*.example.com/*"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+msgctxt "@label:listbox"
+msgid "Browser"
+msgstr "உலாவி"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+msgctxt "@label:listbox"
+msgid "Profile"
+msgstr "சுயவிவரம்"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+msgctxt "@option:check"
+msgid "Enabled"
+msgstr "இயக்கப்பட்டது"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+msgctxt "@title:window"
+msgid "Remove automatic browser selection rule?"
+msgstr "தானியங்கி உலாவித் தேர்வு விதியை அகற்றவா?"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+msgctxt "@info"
+msgid "This automatic browser selection rule will be permanently removed."
+msgstr "இந்த தானியங்கி உலாவித் தேர்வு விதி நிரந்தரமாக அகற்றப்படும்."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "ரத்து"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:207
+msgctxt "@option:check"
+msgid "Always open links with %1"
+msgstr "இணைப்புகளை எப்போதும் %1 மூலம் திற"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:214
+msgctxt "@info:accessible"
+msgid "Always use %1 for future links"
+msgstr "எதிர்கால இணைப்புகளுக்கு எப்போதும் %1 பயன்படுத்து"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:251
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links with %2"
+msgstr "%2 மூலம் இணைப்புகளைத் திறக்க எப்போதும் %1 சுயவிவரத்தைப் பயன்படுத்து"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:259
+msgctxt "@info:accessible"
+msgid "Always open links with %2 using the %1 profile"
+msgstr "இணைப்புகளை எப்போதும் %1 சுயவிவரத்துடன் %2 மூலம் திற"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:31
+msgctxt "@info:accessible"
+msgid "Last used browser profile"
+msgstr "கடைசியாகப் பயன்படுத்திய உலாவி சுயவிவரம்"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:33
+msgctxt "@info:accessible"
+msgid "Browser profile"
+msgstr "உலாவி சுயவிவரம்"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:89
+msgctxt "@label"
+msgid "Last used"
+msgstr "கடைசியாகப் பயன்படுத்தியது"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:103
+msgctxt "@label:badge"
+msgid "Default profile"
+msgstr "இயல்புநிலை சுயவிவரம்"
+
+#~ msgctxt "@info"
+#~ msgid "Open with %1"
+#~ msgstr "%1 மூலம் திற"
+
+#~ msgid "KRUISER_DEMO=1 does not accept a URL"
+#~ msgstr "KRUISER_DEMO=1 ஒரு URL-ஐ ஏற்காது"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2"
+#~ msgstr "%1 ஐ எப்போதும் %2 மூலம் திற"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2 using the %3 profile"
+#~ msgstr "%3 சுயவிவரத்தைப் பயன்படுத்தி %1 ஐ எப்போதும் %2 மூலம் திற"

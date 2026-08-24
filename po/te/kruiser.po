@@ -1,0 +1,640 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Kruiser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kruiser\n"
+"Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
+"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"PO-Revision-Date: 2026-08-08 18:37-0300\n"
+"Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
+"Language-Team: Telugu\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5.6 Sol\n"
+
+#: src/kruiser/app.py:158
+#, python-brace-format
+msgid "Browser {number}"
+msgstr "బ్రౌజర్ {number}"
+
+#: src/kruiser/app.py:162
+#, python-brace-format
+msgid "Profile {number}"
+msgstr "ప్రొఫైల్ {number}"
+
+#: src/kruiser/app.py:276
+msgid ""
+"A KDE-native browser and profile chooser that handles requests to open URLs"
+msgstr "URLలను తెరవాలన్న అభ్యర్థనలను నిర్వహించే KDE-స్థానిక బ్రౌజర్ మరియు ప్రొఫైల్ ఎంపికకారి"
+
+#: src/kruiser/app.py:286
+msgid "Development"
+msgstr "అభివృద్ధి"
+
+#: src/kruiser/app.py:312
+msgid "Choose which browser profile opens an HTTP or HTTPS link."
+msgstr "HTTP లేదా HTTPS లింకును ఏ బ్రౌజర్ ప్రొఫైల్ తెరవాలో ఎంచుకోండి."
+
+#: src/kruiser/app.py:318
+msgid "URL to open; HTTPS is assumed when the scheme is omitted"
+msgstr "తెరవాల్సిన URL; స్కీమ్ ఇవ్వకపోతే HTTPSగా పరిగణిస్తారు"
+
+#: src/kruiser/app.py:326
+msgid "always show the browser choice"
+msgstr "ఎల్లప్పుడూ బ్రౌజర్ ఎంపికను చూపించు"
+
+#: src/kruiser/app.py:775
+msgid "Could not discover compatible browsers."
+msgstr "అనుకూలమైన బ్రౌజర్‌లను కనుగొనలేకపోయాం."
+
+#: src/kruiser/application_registry.py:99
+msgid "Could not query registered web browsers."
+msgstr "నమోదైన వెబ్ బ్రౌజర్లను ప్రశ్నించలేకపోయింది."
+
+#: src/kruiser/application_registry.py:136
+#: src/kruiser/application_registry.py:138
+msgid "The selected application is no longer registered."
+msgstr "ఎంచుకున్న అనువర్తనం ఇక నమోదు కాలేదు."
+
+#: src/kruiser/application_registry.py:143
+#: src/kruiser/application_registry.py:144 src/kruiser/launcher.py:53
+msgid "Could not start the selected browser."
+msgstr "ఎంచుకున్న బ్రౌజర్‌ను ప్రారంభించలేకపోయింది."
+
+#: src/kruiser/browsers.py:33 src/kruiser/launcher.py:45
+msgid "Could not access the desktop application registry."
+msgstr "డెస్క్‌టాప్ అనువర్తన రిజిస్ట్రీని యాక్సెస్ చేయలేకపోయింది."
+
+#: src/kruiser/browsers.py:54
+msgid ""
+"Could not read a browser's profiles. Its default profile is still available."
+msgstr "బ్రౌజర్ ప్రొఫైళ్లను చదవలేకపోయింది. దాని అప్రమేయ ప్రొఫైల్ ఇంకా అందుబాటులో ఉంది."
+
+#: src/kruiser/controller.py:288
+msgid "Could not prepare the browser command."
+msgstr "బ్రౌజర్ ఆదేశాన్ని సిద్ధం చేయలేకపోయింది."
+
+#: src/kruiser/domain.py:36
+msgid "Default"
+msgstr "అప్రమేయం"
+
+#: src/kruiser/models/routing_rule_model.py:367
+msgid "Enter a URL pattern."
+msgstr "URL నమూనాను నమోదు చేయండి."
+
+#: src/kruiser/models/routing_rule_model.py:372
+msgid "Select an available browser."
+msgstr "అందుబాటులో ఉన్న బ్రౌజర్‌ను ఎంచుకోండి."
+
+#: src/kruiser/models/routing_rule_model.py:379
+msgid "Select how Kruiser should choose a profile."
+msgstr "Kruiser ప్రొఫైల్‌ను ఎలా ఎంచుకోవాలో ఎంచుకోండి."
+
+#: src/kruiser/models/routing_rule_model.py:385
+msgid "Select an available browser profile."
+msgstr "అందుబాటులో ఉన్న బ్రౌజర్ ప్రొఫైల్‌ను ఎంచుకోండి."
+
+#: src/kruiser/models/routing_rule_model.py:393
+msgid "This browser has no internal default profile."
+msgstr "ఈ బ్రౌజర్‌కు అంతర్గత అప్రమేయ ప్రొఫైల్ లేదు."
+
+#: src/kruiser/models/routing_rule_model.py:402
+msgid "This browser's most recently used profile is unavailable."
+msgstr "ఈ బ్రౌజర్‌లో ఇటీవల ఉపయోగించిన ప్రొఫైల్ అందుబాటులో లేదు."
+
+#: src/kruiser/models/routing_rule_model.py:420
+msgid "Kruiser settings are unavailable."
+msgstr "Kruiser అమరికలు అందుబాటులో లేవు."
+
+#: src/kruiser/preferences.py:96
+msgid "Could not save Kruiser's browser order."
+msgstr "Kruiser బ్రౌజర్ క్రమాన్ని భద్రపరచలేకపోయింది."
+
+#: src/kruiser/preferences.py:123
+msgid "Could not read Kruiser settings."
+msgstr "Kruiser అమరికలను చదవలేకపోయింది."
+
+#: src/kruiser/preferences.py:234
+msgid "Could not save Kruiser automatic browser selection rules."
+msgstr "Kruiser స్వయంచాలక బ్రౌజర్ ఎంపిక నియమాలను భద్రపరచలేకపోయింది."
+
+#: src/kruiser/preferences.py:258
+msgid "Could not save Kruiser's default selection."
+msgstr "Kruiser అప్రమేయ ఎంపికను భద్రపరచలేకపోయింది."
+
+#: src/kruiser/preferences.py:276
+msgid "Could not clear Kruiser's saved defaults."
+msgstr "Kruiser భద్రపరచిన అప్రమేయాలను తొలగించలేకపోయింది."
+
+#: src/kruiser/validation.py:42
+msgid "Kruiser needs an HTTP or HTTPS link."
+msgstr "Kruiserకు HTTP లేదా HTTPS లింకు అవసరం."
+
+#: src/kruiser/validation.py:51
+msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
+msgstr "చెల్లని లింకు. Kruiser హోస్ట్ ఉన్న HTTP మరియు HTTPS లింకులను మాత్రమే స్వీకరిస్తుంది."
+
+#: src/kruiser/qml/Main.qml:25
+msgctxt "@title"
+msgid "Open %1"
+msgstr "%1 తెరువు"
+
+#: src/kruiser/qml/Main.qml:26
+msgctxt "@title"
+msgid "Open"
+msgstr "తెరువు"
+
+#: src/kruiser/qml/Main.qml:75
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its most recently used profile, %3.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "ఈ లింక్ నియమం #%1తో సరిపోతుంది. ఇటీవల ఉపయోగించిన %3 ప్రొఫైల్‌తో Kruiser దీన్ని %2లో స్వయంచాలకంగా తెరుస్తుంది.\n\nనియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:84
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile set as default in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "ఈ లింక్ నియమం #%1తో సరిపోతుంది. Kruiserలో అప్రమేయంగా అమర్చిన %3 ప్రొఫైల్‌తో Kruiser దీన్ని %2లో స్వయంచాలకంగా తెరుస్తుంది.\n\nనియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:94
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile because no available default profile is set in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "ఈ లింక్ నియమం #%1తో సరిపోతుంది. Kruiserలో అందుబాటులో ఉన్న అప్రమేయ ప్రొఫైల్ అమర్చనందున, మీరు ప్రొఫైల్‌ను ఎంచుకున్న తర్వాత Kruiser దీన్ని %2లో తెరుస్తుంది.\n\nనియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:102
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"ఈ లింకు నియమం #%1తో సరిపోతుంది. Kruiser దీన్ని %3 ప్రొఫైల్‌తో %2లో స్వయంచాలకంగా తెరుస్తుంది.\n"
+"\n"
+"నియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:111
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its own default profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "ఈ లింక్ నియమం #%1తో సరిపోతుంది. బ్రౌజర్ స్వంత అప్రమేయ ప్రొఫైల్‌తో Kruiser దీన్ని %2లో స్వయంచాలకంగా తెరుస్తుంది.\n\nనియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:120
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"ఈ లింకు నియమం #%1తో సరిపోతుంది. ప్రొఫైల్‌ను ఎంచుకున్న తర్వాత Kruiser దీన్ని %2లో తెరుస్తుంది.\n"
+"\n"
+"నియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:127
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"ఈ లింకు నియమం #%1తో సరిపోతుంది. Kruiser దీన్ని %2లో స్వయంచాలకంగా తెరుస్తుంది.\n"
+"\n"
+"నియమాన్ని చూడటానికి లేదా సవరించటానికి క్లిక్ చేయండి."
+
+#: src/kruiser/qml/Main.qml:273
+msgctxt "@action:button"
+msgid "Edit link…"
+msgstr "లింకును సవరించు…"
+
+#: src/kruiser/qml/Main.qml:278
+msgctxt "@info:accessible"
+msgid "Edit the link to be opened"
+msgstr "తెరవాల్సిన లింకును సవరించు"
+
+#: src/kruiser/qml/Main.qml:326
+msgctxt "@action:button"
+msgid "Main menu"
+msgstr "ప్రధాన మెను"
+
+#: src/kruiser/qml/Main.qml:330
+msgctxt "@info:accessible"
+msgid "Open the application menu"
+msgstr "అనువర్తన మెనును తెరువు"
+
+#: src/kruiser/qml/Main.qml:344
+msgctxt "@action:inmenu"
+msgid "Automatic browser selection…"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక…"
+
+#: src/kruiser/qml/Main.qml:355
+msgctxt "@title:menu"
+msgid "Clear defaults"
+msgstr "అప్రమేయాలను తొలగించు"
+
+#: src/kruiser/qml/Main.qml:362
+msgctxt "@action:inmenu"
+msgid "Default browser"
+msgstr "అప్రమేయ బ్రౌజర్"
+
+#: src/kruiser/qml/Main.qml:372
+msgctxt "@action:inmenu"
+msgid "Default profile for selected browser"
+msgstr "ఎంచుకున్న బ్రౌజర్ యొక్క అప్రమేయ ప్రొఫైల్"
+
+#: src/kruiser/qml/Main.qml:383
+msgctxt "@action:inmenu"
+msgid "All defaults"
+msgstr "అన్ని అప్రమేయాలు"
+
+#: src/kruiser/qml/Main.qml:393
+msgctxt "@action:inmenu"
+msgid "About Kruiser…"
+msgstr "Kruiser గురించి…"
+
+#: src/kruiser/qml/Main.qml:414
+msgctxt "@title:window"
+msgid "Edit link"
+msgstr "లింకును సవరించు"
+
+#: src/kruiser/qml/Main.qml:476
+msgctxt "@label:textbox"
+msgid "URL"
+msgstr "URL"
+
+#: src/kruiser/qml/Main.qml:597
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser profile"
+msgstr "ఎంచుకున్న బ్రౌజర్ ప్రొఫైల్‌తో లింకును తెరువు"
+
+#: src/kruiser/qml/Main.qml:601
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser"
+msgstr "ఎంచుకున్న బ్రౌజర్‌తో లింకును తెరువు"
+
+#: src/kruiser/qml/Main.qml:610
+msgctxt "@info:accessible"
+msgid "Close Kruiser without opening the link"
+msgstr "లింకును తెరవకుండా Kruiserను మూసివేయి"
+
+#: src/kruiser/qml/Main.qml:934
+msgctxt "@title"
+msgid "Choose a browser to open the link above"
+msgstr "పై లింకును తెరవడానికి బ్రౌజర్‌ను ఎంచుకోండి"
+
+#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+msgctxt "@info:accessible"
+msgid "Error"
+msgstr "దోషం"
+
+#: src/kruiser/qml/Main.qml:1002
+msgctxt "@info:placeholder"
+msgid "Loading browsers…"
+msgstr "బ్రౌజర్‌లు లోడ్ అవుతున్నాయి…"
+
+#: src/kruiser/qml/Main.qml:1138
+msgctxt "@info:placeholder"
+msgid "No compatible browsers found"
+msgstr "అనుకూల బ్రౌజర్లు కనబడలేదు"
+
+#: src/kruiser/qml/Main.qml:1141
+msgctxt "@info:placeholder"
+msgid "No link to open"
+msgstr "తెరవడానికి లింకు లేదు"
+
+#: src/kruiser/qml/Main.qml:1146
+msgctxt "@info"
+msgid "Install or register a browser that handles HTTP or HTTPS links."
+msgstr "HTTP లేదా HTTPS లింకులను నిర్వహించే బ్రౌజర్‌ను ఇన్‌స్టాల్ చేయండి లేదా నమోదు చేయండి."
+
+#: src/kruiser/qml/Main.qml:1150
+msgctxt "@info"
+msgid "Start Kruiser with one HTTP or HTTPS link."
+msgstr "ఒక HTTP లేదా HTTPS లింకుతో Kruiserను ప్రారంభించండి."
+
+#: src/kruiser/qml/Main.qml:1170
+msgctxt "@title"
+msgid "Select a profile to open the link above with %1"
+msgstr "పై లింకును %1తో తెరవడానికి ప్రొఫైల్‌ను ఎంచుకోండి"
+
+#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/components/BrowserDelegate.qml:144
+msgctxt "@label"
+msgid "%1 profile"
+msgid_plural "%1 profiles"
+msgstr[0] "%1 ప్రొఫైల్"
+msgstr[1] "%1 ప్రొఫైళ్లు"
+
+#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/components/BrowserDelegate.qml:156
+msgctxt "@label:badge"
+msgid "Default browser"
+msgstr "అప్రమేయ బ్రౌజర్"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:26
+msgctxt "@info"
+msgid "Flatpak installation"
+msgstr "Flatpak ఇన్‌స్టాలేషన్"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:28
+msgctxt "@info"
+msgid "Snap installation"
+msgstr "Snap ఇన్‌స్టాలేషన్"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:32
+msgctxt "@info:accessible"
+msgid "%1 profile."
+msgid_plural "%1 profiles."
+msgstr[0] "%1 ప్రొఫైల్."
+msgstr[1] "%1 ప్రొఫైళ్లు."
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:57
+msgctxt "@info:accessible"
+msgid "Default profile: %1"
+msgstr "అప్రమేయ ప్రొఫైల్: %1"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:166
+msgctxt "@label:badge"
+msgid "Default profile: %1"
+msgstr "అప్రమేయ ప్రొఫైల్: %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+msgctxt "@title"
+msgid "Automatic browser selection"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:41
+#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+msgctxt "@action:button"
+msgid "Add rule…"
+msgstr "నియమాన్ని జోడించు…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+msgctxt "@info"
+msgid "Rules for opening links automatically"
+msgstr "లింక్‌లను స్వయంచాలకంగా తెరవడానికి నియమాలు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+msgctxt "@info"
+msgid ""
+"Links that match a rule open automatically in the selected browser, "
+"optionally using the chosen profile."
+msgstr ""
+"నియమంతో సరిపోలే లింకులు ఎంచుకున్న బ్రౌజర్‌లో స్వయంచాలకంగా తెరుచుకుంటాయి; అవసరమైతే ఎంచుకున్న ప్రొఫైల్ "
+"ఉపయోగించబడుతుంది."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+msgctxt "@info:status"
+msgid "Loading browsers and profiles…"
+msgstr "బ్రౌజర్‌లు మరియు ప్రొఫైల్‌లు లోడ్ అవుతున్నాయి…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+msgctxt "@info:placeholder"
+msgid "Automatic browser selection unavailable"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక అందుబాటులో లేదు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+msgctxt "@info:placeholder"
+msgid "No automatic browser selection rules"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక నియమాలు లేవు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+msgctxt "@info"
+msgid ""
+"Kruiser settings are unavailable, so automatic browser selection rules "
+"cannot be changed."
+msgstr "Kruiser అమరికలు అందుబాటులో లేవు, కాబట్టి స్వయంచాలక బ్రౌజర్ ఎంపిక నియమాలను మార్చలేరు."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+msgctxt "@info"
+msgid "Add a rule to open matching links with a specific browser and profile."
+msgstr "సరిపోలే లింకులను నిర్దిష్ట బ్రౌజర్ మరియు ప్రొఫైల్‌తో తెరవడానికి నియమాన్ని జోడించండి."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+msgctxt "@info"
+msgid "Install or register a compatible browser before adding rules."
+msgstr "నియమాలను జోడించే ముందు అనుకూల బ్రౌజర్‌ను ఇన్‌స్టాల్ చేయండి లేదా నమోదు చేయండి."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+msgctxt "@info"
+msgid "Open with %1 using the %2 profile"
+msgstr "%2 ప్రొఫైల్‌ను ఉపయోగించి %1తో తెరువు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+msgctxt "@info"
+msgid "Open with %1 and always ask which profile to use"
+msgstr "%1తో తెరిచి ఏ ప్రొఫైల్ ఉపయోగించాలో ఎల్లప్పుడూ అడుగు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+msgctxt "@info"
+msgid "Open with %1 and ask when more than one profile is available"
+msgstr "%1తో తెరిచి ఒకటి కంటే ఎక్కువ ప్రొఫైల్‌లు అందుబాటులో ఉన్నప్పుడు అడుగు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+msgctxt "@info"
+msgid "Open with %1 using its most recently used profile"
+msgstr "ఇటీవల ఉపయోగించిన ప్రొఫైల్‌తో %1లో తెరువు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in the browser"
+msgstr "బ్రౌజర్‌లో అప్రమేయంగా అమర్చిన ప్రొఫైల్‌తో %1లో తెరువు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in Kruiser"
+msgstr "Kruiserలో అప్రమేయంగా అమర్చిన ప్రొఫైల్‌తో %1లో తెరువు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+msgctxt "@info"
+msgid "The selected browser or profile is no longer available."
+msgstr "ఎంచుకున్న బ్రౌజర్ లేదా ప్రొఫైల్ ఇక అందుబాటులో లేదు."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+msgctxt "@info:tooltip"
+msgid "This rule matches the link being opened."
+msgstr "ఈ నియమం తెరవబడుతున్న లింకుతో సరిపోతుంది."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+msgctxt "@option:check"
+msgid "Enable rule %1"
+msgstr "నియమం %1ను ప్రారంభించు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "సవరించు…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+msgctxt "@info:accessible"
+msgid "Edit rule %1"
+msgstr "నియమం %1ను సవరించు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:519
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "తొలగించు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+msgctxt "@info:accessible"
+msgid "Remove rule %1"
+msgstr "నియమం %1ను తొలగించు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+msgctxt "@title:window"
+msgid "Add automatic browser selection rule"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక నియమాన్ని జోడించు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+msgctxt "@title:window"
+msgid "Edit automatic browser selection rule"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక నియమాన్ని సవరించు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in Kruiser"
+msgstr "Kruiserలో అప్రమేయంగా అమర్చిన ప్రొఫైల్"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in %1"
+msgstr "%1లో అప్రమేయంగా అమర్చిన ప్రొఫైల్"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+msgctxt "@item:inlistbox"
+msgid "%1's most recently used profile"
+msgstr "%1లో ఇటీవల ఉపయోగించిన ప్రొఫైల్"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+msgctxt "@item:inlistbox"
+msgid "Always ask when opening the link"
+msgstr "లింక్ తెరిచేటప్పుడు ఎల్లప్పుడూ అడుగు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+msgctxt "@item:inlistbox"
+msgid "Ask when more than one profile is available"
+msgstr "ఒకటి కంటే ఎక్కువ ప్రొఫైల్‌లు అందుబాటులో ఉన్నప్పుడు అడుగు"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+msgctxt "@label:textbox"
+msgid "URL pattern"
+msgstr "URL నమూనా"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+msgctxt "@info:whatsthis"
+msgid ""
+"Use * to match any text. In the host, *. matches zero or more domain levels "
+"and *.. matches one or more."
+msgstr ""
+"ఏదైనా వచనాన్ని సరిపోల్చడానికి * ఉపయోగించండి. హోస్ట్‌లో, *. సున్నా లేదా అంతకంటే ఎక్కువ డొమైన్ స్థాయిలతో "
+"సరిపోలుతుంది మరియు *.. ఒకటి లేదా అంతకంటే ఎక్కువ సరిపోలుతుంది."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+msgctxt "@info:placeholder"
+msgid "*://*.example.com/*"
+msgstr "*://*.example.com/*"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+msgctxt "@label:listbox"
+msgid "Browser"
+msgstr "బ్రౌజర్"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+msgctxt "@label:listbox"
+msgid "Profile"
+msgstr "ప్రొఫైల్"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+msgctxt "@option:check"
+msgid "Enabled"
+msgstr "ప్రారంభించబడింది"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+msgctxt "@title:window"
+msgid "Remove automatic browser selection rule?"
+msgstr "స్వయంచాలక బ్రౌజర్ ఎంపిక నియమాన్ని తొలగించాలా?"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+msgctxt "@info"
+msgid "This automatic browser selection rule will be permanently removed."
+msgstr "ఈ స్వయంచాలక బ్రౌజర్ ఎంపిక నియమం శాశ్వతంగా తొలగించబడుతుంది."
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "రద్దు"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:207
+msgctxt "@option:check"
+msgid "Always open links with %1"
+msgstr "లింకులను ఎల్లప్పుడూ %1తో తెరువు"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:214
+msgctxt "@info:accessible"
+msgid "Always use %1 for future links"
+msgstr "భవిష్యత్ లింకులకు ఎల్లప్పుడూ %1 ఉపయోగించు"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:251
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links with %2"
+msgstr "%2తో లింకులను తెరవడానికి ఎల్లప్పుడూ %1 ప్రొఫైల్ ఉపయోగించు"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:259
+msgctxt "@info:accessible"
+msgid "Always open links with %2 using the %1 profile"
+msgstr "లింకులను ఎల్లప్పుడూ %1 ప్రొఫైల్‌తో %2లో తెరువు"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:31
+msgctxt "@info:accessible"
+msgid "Last used browser profile"
+msgstr "చివరిగా ఉపయోగించిన బ్రౌజర్ ప్రొఫైల్"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:33
+msgctxt "@info:accessible"
+msgid "Browser profile"
+msgstr "బ్రౌజర్ ప్రొఫైల్"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:89
+msgctxt "@label"
+msgid "Last used"
+msgstr "చివరిగా ఉపయోగించినది"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:103
+msgctxt "@label:badge"
+msgid "Default profile"
+msgstr "అప్రమేయ ప్రొఫైల్"
+
+#~ msgctxt "@info"
+#~ msgid "Open with %1"
+#~ msgstr "%1తో తెరువు"
+
+#~ msgid "KRUISER_DEMO=1 does not accept a URL"
+#~ msgstr "KRUISER_DEMO=1 URLను స్వీకరించదు"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2"
+#~ msgstr "%1ను ఎల్లప్పుడూ %2తో తెరువు"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2 using the %3 profile"
+#~ msgstr "%3 ప్రొఫైల్‌ను ఉపయోగించి %1ను ఎల్లప్పుడూ %2తో తెరువు"

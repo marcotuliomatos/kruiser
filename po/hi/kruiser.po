@@ -1,0 +1,642 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Kruiser package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kruiser\n"
+"Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
+"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"PO-Revision-Date: 2026-08-08 18:37-0300\n"
+"Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
+"Language-Team: Hindi\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: ChatGPT GPT-5.6 Sol\n"
+
+#: src/kruiser/app.py:158
+#, python-brace-format
+msgid "Browser {number}"
+msgstr "ब्राउज़र {number}"
+
+#: src/kruiser/app.py:162
+#, python-brace-format
+msgid "Profile {number}"
+msgstr "प्रोफ़ाइल {number}"
+
+#: src/kruiser/app.py:276
+msgid ""
+"A KDE-native browser and profile chooser that handles requests to open URLs"
+msgstr "URL खोलने के अनुरोधों को संभालने वाला KDE-मूल ब्राउज़र और प्रोफ़ाइल चयनकर्ता"
+
+#: src/kruiser/app.py:286
+msgid "Development"
+msgstr "विकास"
+
+#: src/kruiser/app.py:312
+msgid "Choose which browser profile opens an HTTP or HTTPS link."
+msgstr "चुनें कि कौन-सी ब्राउज़र प्रोफ़ाइल HTTP या HTTPS लिंक खोलेगी।"
+
+#: src/kruiser/app.py:318
+msgid "URL to open; HTTPS is assumed when the scheme is omitted"
+msgstr "खोलने के लिए URL; स्कीम न देने पर HTTPS माना जाता है"
+
+#: src/kruiser/app.py:326
+msgid "always show the browser choice"
+msgstr "हमेशा ब्राउज़र चयन दिखाएँ"
+
+#: src/kruiser/app.py:775
+msgid "Could not discover compatible browsers."
+msgstr "संगत ब्राउज़र नहीं मिल सके।"
+
+#: src/kruiser/application_registry.py:99
+msgid "Could not query registered web browsers."
+msgstr "पंजीकृत वेब ब्राउज़र की जानकारी नहीं मिल सकी।"
+
+#: src/kruiser/application_registry.py:136
+#: src/kruiser/application_registry.py:138
+msgid "The selected application is no longer registered."
+msgstr "चुना गया अनुप्रयोग अब पंजीकृत नहीं है।"
+
+#: src/kruiser/application_registry.py:143
+#: src/kruiser/application_registry.py:144 src/kruiser/launcher.py:53
+msgid "Could not start the selected browser."
+msgstr "चुना गया ब्राउज़र शुरू नहीं किया जा सका।"
+
+#: src/kruiser/browsers.py:33 src/kruiser/launcher.py:45
+msgid "Could not access the desktop application registry."
+msgstr "डेस्कटॉप अनुप्रयोग रजिस्ट्री तक पहुँचा नहीं जा सका।"
+
+#: src/kruiser/browsers.py:54
+msgid ""
+"Could not read a browser's profiles. Its default profile is still available."
+msgstr "ब्राउज़र की प्रोफ़ाइल पढ़ी नहीं जा सकीं। उसकी डिफ़ॉल्ट प्रोफ़ाइल अभी भी उपलब्ध है।"
+
+#: src/kruiser/controller.py:288
+msgid "Could not prepare the browser command."
+msgstr "ब्राउज़र कमांड तैयार नहीं किया जा सका।"
+
+#: src/kruiser/domain.py:36
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+#: src/kruiser/models/routing_rule_model.py:367
+msgid "Enter a URL pattern."
+msgstr "URL पैटर्न दर्ज करें।"
+
+#: src/kruiser/models/routing_rule_model.py:372
+msgid "Select an available browser."
+msgstr "उपलब्ध ब्राउज़र चुनें।"
+
+#: src/kruiser/models/routing_rule_model.py:379
+msgid "Select how Kruiser should choose a profile."
+msgstr "चुनें कि Kruiser प्रोफ़ाइल कैसे चुने।"
+
+#: src/kruiser/models/routing_rule_model.py:385
+msgid "Select an available browser profile."
+msgstr "उपलब्ध ब्राउज़र प्रोफ़ाइल चुनें।"
+
+#: src/kruiser/models/routing_rule_model.py:393
+msgid "This browser has no internal default profile."
+msgstr "इस ब्राउज़र में कोई आंतरिक डिफ़ॉल्ट प्रोफ़ाइल नहीं है।"
+
+#: src/kruiser/models/routing_rule_model.py:402
+msgid "This browser's most recently used profile is unavailable."
+msgstr "इस ब्राउज़र में सबसे हाल में उपयोग की गई प्रोफ़ाइल उपलब्ध नहीं है।"
+
+#: src/kruiser/models/routing_rule_model.py:420
+msgid "Kruiser settings are unavailable."
+msgstr "Kruiser सेटिंग उपलब्ध नहीं हैं।"
+
+#: src/kruiser/preferences.py:96
+msgid "Could not save Kruiser's browser order."
+msgstr "Kruiser का ब्राउज़र क्रम सहेजा नहीं जा सका।"
+
+#: src/kruiser/preferences.py:123
+msgid "Could not read Kruiser settings."
+msgstr "Kruiser सेटिंग पढ़ी नहीं जा सकीं।"
+
+#: src/kruiser/preferences.py:234
+msgid "Could not save Kruiser automatic browser selection rules."
+msgstr "Kruiser के स्वचालित ब्राउज़र चयन नियम सहेजे नहीं जा सके।"
+
+#: src/kruiser/preferences.py:258
+msgid "Could not save Kruiser's default selection."
+msgstr "Kruiser का डिफ़ॉल्ट चयन सहेजा नहीं जा सका।"
+
+#: src/kruiser/preferences.py:276
+msgid "Could not clear Kruiser's saved defaults."
+msgstr "Kruiser के सहेजे गए डिफ़ॉल्ट साफ़ नहीं किए जा सके।"
+
+#: src/kruiser/validation.py:42
+msgid "Kruiser needs an HTTP or HTTPS link."
+msgstr "Kruiser को HTTP या HTTPS लिंक चाहिए।"
+
+#: src/kruiser/validation.py:51
+msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
+msgstr "अमान्य लिंक। Kruiser केवल होस्ट वाले HTTP और HTTPS लिंक स्वीकार करता है।"
+
+#: src/kruiser/qml/Main.qml:25
+msgctxt "@title"
+msgid "Open %1"
+msgstr "%1 खोलें"
+
+#: src/kruiser/qml/Main.qml:26
+msgctxt "@title"
+msgid "Open"
+msgstr "खोलें"
+
+#: src/kruiser/qml/Main.qml:75
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its most recently used profile, %3.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "यह लिंक नियम #%1 से मेल खाता है। Kruiser इसे %2 में सबसे हाल में उपयोग की गई प्रोफ़ाइल %3 के साथ अपने आप खोलेगा।\n\nनियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:84
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile set as default in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "यह लिंक नियम #%1 से मेल खाता है। Kruiser इसे %2 में Kruiser में डिफ़ॉल्ट के रूप में सेट प्रोफ़ाइल %3 के साथ अपने आप खोलेगा।\n\nनियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:94
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile because no available default profile is set in Kruiser.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "यह लिंक नियम #%1 से मेल खाता है। Kruiser में कोई उपलब्ध डिफ़ॉल्ट प्रोफ़ाइल सेट नहीं होने के कारण, प्रोफ़ाइल चुनने के बाद Kruiser इसे %2 में खोलेगा।\n\nनियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:102
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"the %3 profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"यह लिंक नियम #%1 से मेल खाता है। Kruiser इसे %3 प्रोफ़ाइल के साथ %2 में स्वचालित रूप से "
+"खोलेगा।\n"
+"\n"
+"नियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:111
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2 using "
+"its own default profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr "यह लिंक नियम #%1 से मेल खाता है। Kruiser इसे %2 में ब्राउज़र की अपनी डिफ़ॉल्ट प्रोफ़ाइल के साथ अपने आप खोलेगा।\n\nनियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:120
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it in %2 after you choose a "
+"profile.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"यह लिंक नियम #%1 से मेल खाता है। प्रोफ़ाइल चुनने के बाद Kruiser इसे %2 में खोलेगा।\n"
+"\n"
+"नियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:127
+msgctxt "@info:tooltip"
+msgid ""
+"This link matches rule #%1. Kruiser will open it automatically in %2.\n"
+"\n"
+"Click to view or edit the rule."
+msgstr ""
+"यह लिंक नियम #%1 से मेल खाता है। Kruiser इसे %2 में स्वचालित रूप से खोलेगा।\n"
+"\n"
+"नियम देखने या संपादित करने के लिए क्लिक करें।"
+
+#: src/kruiser/qml/Main.qml:273
+msgctxt "@action:button"
+msgid "Edit link…"
+msgstr "लिंक संपादित करें…"
+
+#: src/kruiser/qml/Main.qml:278
+msgctxt "@info:accessible"
+msgid "Edit the link to be opened"
+msgstr "खोले जाने वाले लिंक को संपादित करें"
+
+#: src/kruiser/qml/Main.qml:326
+msgctxt "@action:button"
+msgid "Main menu"
+msgstr "मुख्य मेन्यू"
+
+#: src/kruiser/qml/Main.qml:330
+msgctxt "@info:accessible"
+msgid "Open the application menu"
+msgstr "अनुप्रयोग मेन्यू खोलें"
+
+#: src/kruiser/qml/Main.qml:344
+msgctxt "@action:inmenu"
+msgid "Automatic browser selection…"
+msgstr "स्वचालित ब्राउज़र चयन…"
+
+#: src/kruiser/qml/Main.qml:355
+msgctxt "@title:menu"
+msgid "Clear defaults"
+msgstr "डिफ़ॉल्ट साफ़ करें"
+
+#: src/kruiser/qml/Main.qml:362
+msgctxt "@action:inmenu"
+msgid "Default browser"
+msgstr "डिफ़ॉल्ट ब्राउज़र"
+
+#: src/kruiser/qml/Main.qml:372
+msgctxt "@action:inmenu"
+msgid "Default profile for selected browser"
+msgstr "चुने गए ब्राउज़र की डिफ़ॉल्ट प्रोफ़ाइल"
+
+#: src/kruiser/qml/Main.qml:383
+msgctxt "@action:inmenu"
+msgid "All defaults"
+msgstr "सभी डिफ़ॉल्ट"
+
+#: src/kruiser/qml/Main.qml:393
+msgctxt "@action:inmenu"
+msgid "About Kruiser…"
+msgstr "Kruiser के बारे में…"
+
+#: src/kruiser/qml/Main.qml:414
+msgctxt "@title:window"
+msgid "Edit link"
+msgstr "लिंक संपादित करें"
+
+#: src/kruiser/qml/Main.qml:476
+msgctxt "@label:textbox"
+msgid "URL"
+msgstr "URL"
+
+#: src/kruiser/qml/Main.qml:597
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser profile"
+msgstr "चुनी गई ब्राउज़र प्रोफ़ाइल से लिंक खोलें"
+
+#: src/kruiser/qml/Main.qml:601
+msgctxt "@info:accessible"
+msgid "Open the link with the selected browser"
+msgstr "चुने गए ब्राउज़र से लिंक खोलें"
+
+#: src/kruiser/qml/Main.qml:610
+msgctxt "@info:accessible"
+msgid "Close Kruiser without opening the link"
+msgstr "लिंक खोले बिना Kruiser बंद करें"
+
+#: src/kruiser/qml/Main.qml:934
+msgctxt "@title"
+msgid "Choose a browser to open the link above"
+msgstr "ऊपर का लिंक खोलने के लिए ब्राउज़र चुनें"
+
+#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+msgctxt "@info:accessible"
+msgid "Error"
+msgstr "त्रुटि"
+
+#: src/kruiser/qml/Main.qml:1002
+msgctxt "@info:placeholder"
+msgid "Loading browsers…"
+msgstr "ब्राउज़र लोड हो रहे हैं…"
+
+#: src/kruiser/qml/Main.qml:1138
+msgctxt "@info:placeholder"
+msgid "No compatible browsers found"
+msgstr "कोई संगत ब्राउज़र नहीं मिला"
+
+#: src/kruiser/qml/Main.qml:1141
+msgctxt "@info:placeholder"
+msgid "No link to open"
+msgstr "खोलने के लिए कोई लिंक नहीं"
+
+#: src/kruiser/qml/Main.qml:1146
+msgctxt "@info"
+msgid "Install or register a browser that handles HTTP or HTTPS links."
+msgstr "HTTP या HTTPS लिंक संभालने वाला ब्राउज़र स्थापित या पंजीकृत करें।"
+
+#: src/kruiser/qml/Main.qml:1150
+msgctxt "@info"
+msgid "Start Kruiser with one HTTP or HTTPS link."
+msgstr "Kruiser को एक HTTP या HTTPS लिंक के साथ शुरू करें।"
+
+#: src/kruiser/qml/Main.qml:1170
+msgctxt "@title"
+msgid "Select a profile to open the link above with %1"
+msgstr "ऊपर का लिंक %1 से खोलने के लिए प्रोफ़ाइल चुनें"
+
+#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/components/BrowserDelegate.qml:144
+msgctxt "@label"
+msgid "%1 profile"
+msgid_plural "%1 profiles"
+msgstr[0] "%1 प्रोफ़ाइल"
+msgstr[1] "%1 प्रोफ़ाइलें"
+
+#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/components/BrowserDelegate.qml:156
+msgctxt "@label:badge"
+msgid "Default browser"
+msgstr "डिफ़ॉल्ट ब्राउज़र"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:26
+msgctxt "@info"
+msgid "Flatpak installation"
+msgstr "Flatpak स्थापना"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:28
+msgctxt "@info"
+msgid "Snap installation"
+msgstr "Snap स्थापना"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:32
+msgctxt "@info:accessible"
+msgid "%1 profile."
+msgid_plural "%1 profiles."
+msgstr[0] "%1 प्रोफ़ाइल।"
+msgstr[1] "%1 प्रोफ़ाइलें।"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:57
+msgctxt "@info:accessible"
+msgid "Default profile: %1"
+msgstr "डिफ़ॉल्ट प्रोफ़ाइल: %1"
+
+#: src/kruiser/qml/components/BrowserDelegate.qml:166
+msgctxt "@label:badge"
+msgid "Default profile: %1"
+msgstr "डिफ़ॉल्ट प्रोफ़ाइल: %1"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+msgctxt "@title"
+msgid "Automatic browser selection"
+msgstr "स्वचालित ब्राउज़र चयन"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:41
+#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+msgctxt "@action:button"
+msgid "Add rule…"
+msgstr "नियम जोड़ें…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+msgctxt "@info"
+msgid "Rules for opening links automatically"
+msgstr "लिंक स्वचालित रूप से खोलने के नियम"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+msgctxt "@info"
+msgid ""
+"Links that match a rule open automatically in the selected browser, "
+"optionally using the chosen profile."
+msgstr ""
+"नियम से मेल खाने वाले लिंक चुने गए ब्राउज़र में स्वचालित रूप से खुलते हैं और चाहें तो चुनी गई "
+"प्रोफ़ाइल का उपयोग करते हैं।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+msgctxt "@info:status"
+msgid "Loading browsers and profiles…"
+msgstr "ब्राउज़र और प्रोफ़ाइल लोड हो रहे हैं…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+msgctxt "@info:placeholder"
+msgid "Automatic browser selection unavailable"
+msgstr "स्वचालित ब्राउज़र चयन उपलब्ध नहीं"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+msgctxt "@info:placeholder"
+msgid "No automatic browser selection rules"
+msgstr "स्वचालित ब्राउज़र चयन के कोई नियम नहीं"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+msgctxt "@info"
+msgid ""
+"Kruiser settings are unavailable, so automatic browser selection rules "
+"cannot be changed."
+msgstr ""
+"Kruiser सेटिंग उपलब्ध नहीं हैं, इसलिए स्वचालित ब्राउज़र चयन नियम बदले नहीं जा सकते।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+msgctxt "@info"
+msgid "Add a rule to open matching links with a specific browser and profile."
+msgstr "मिलते-जुलते लिंक किसी विशेष ब्राउज़र और प्रोफ़ाइल से खोलने के लिए नियम जोड़ें।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+msgctxt "@info"
+msgid "Install or register a compatible browser before adding rules."
+msgstr "नियम जोड़ने से पहले संगत ब्राउज़र स्थापित या पंजीकृत करें।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+msgctxt "@info"
+msgid "Open with %1 using the %2 profile"
+msgstr "%2 प्रोफ़ाइल का उपयोग करके %1 से खोलें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+msgctxt "@info"
+msgid "Open with %1 and always ask which profile to use"
+msgstr "%1 से खोलें और हमेशा पूछें कि कौन-सी प्रोफ़ाइल उपयोग करनी है"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+msgctxt "@info"
+msgid "Open with %1 and ask when more than one profile is available"
+msgstr "%1 से खोलें और एक से अधिक प्रोफ़ाइल उपलब्ध होने पर पूछें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+msgctxt "@info"
+msgid "Open with %1 using its most recently used profile"
+msgstr "%1 से उसकी सबसे हाल में उपयोग की गई प्रोफ़ाइल के साथ खोलें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in the browser"
+msgstr "%1 से ब्राउज़र में डिफ़ॉल्ट के रूप में सेट प्रोफ़ाइल के साथ खोलें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+msgctxt "@info"
+msgid "Open with %1 using the profile set as default in Kruiser"
+msgstr "%1 से Kruiser में डिफ़ॉल्ट के रूप में सेट प्रोफ़ाइल के साथ खोलें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+msgctxt "@info"
+msgid "The selected browser or profile is no longer available."
+msgstr "चुना गया ब्राउज़र या प्रोफ़ाइल अब उपलब्ध नहीं है।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+msgctxt "@info:tooltip"
+msgid "This rule matches the link being opened."
+msgstr "यह नियम खोले जा रहे लिंक से मेल खाता है।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+msgctxt "@option:check"
+msgid "Enable rule %1"
+msgstr "नियम %1 सक्षम करें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+msgctxt "@action:button"
+msgid "Edit…"
+msgstr "संपादित करें…"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+msgctxt "@info:accessible"
+msgid "Edit rule %1"
+msgstr "नियम %1 संपादित करें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:519
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "हटाएँ"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+msgctxt "@info:accessible"
+msgid "Remove rule %1"
+msgstr "नियम %1 हटाएँ"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+msgctxt "@title:window"
+msgid "Add automatic browser selection rule"
+msgstr "स्वचालित ब्राउज़र चयन नियम जोड़ें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+msgctxt "@title:window"
+msgid "Edit automatic browser selection rule"
+msgstr "स्वचालित ब्राउज़र चयन नियम संपादित करें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in Kruiser"
+msgstr "Kruiser में डिफ़ॉल्ट के रूप में सेट प्रोफ़ाइल"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+msgctxt "@item:inlistbox"
+msgid "Profile set as default in %1"
+msgstr "%1 में डिफ़ॉल्ट के रूप में सेट प्रोफ़ाइल"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+msgctxt "@item:inlistbox"
+msgid "%1's most recently used profile"
+msgstr "%1 में सबसे हाल में उपयोग की गई प्रोफ़ाइल"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+msgctxt "@item:inlistbox"
+msgid "Always ask when opening the link"
+msgstr "लिंक खोलते समय हमेशा पूछें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+msgctxt "@item:inlistbox"
+msgid "Ask when more than one profile is available"
+msgstr "एक से अधिक प्रोफ़ाइल उपलब्ध होने पर पूछें"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+msgctxt "@label:textbox"
+msgid "URL pattern"
+msgstr "URL पैटर्न"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+msgctxt "@info:whatsthis"
+msgid ""
+"Use * to match any text. In the host, *. matches zero or more domain levels "
+"and *.. matches one or more."
+msgstr ""
+"किसी भी टेक्स्ट से मिलान करने के लिए * का प्रयोग करें। मेजबान में, *. शून्य या अधिक डोमेन "
+"स्तरों से मेल खाता है और *.. एक या अधिक से मेल खाता है।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+msgctxt "@info:placeholder"
+msgid "*://*.example.com/*"
+msgstr "*://*.example.com/*"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+msgctxt "@label:listbox"
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+msgctxt "@label:listbox"
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+msgctxt "@option:check"
+msgid "Enabled"
+msgstr "सक्षम"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+msgctxt "@title:window"
+msgid "Remove automatic browser selection rule?"
+msgstr "स्वचालित ब्राउज़र चयन नियम हटाएँ?"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+msgctxt "@info"
+msgid "This automatic browser selection rule will be permanently removed."
+msgstr "यह स्वचालित ब्राउज़र चयन नियम स्थायी रूप से हटा दिया जाएगा।"
+
+#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:207
+msgctxt "@option:check"
+msgid "Always open links with %1"
+msgstr "लिंक हमेशा %1 से खोलें"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:214
+msgctxt "@info:accessible"
+msgid "Always use %1 for future links"
+msgstr "भविष्य के लिंक के लिए हमेशा %1 का उपयोग करें"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:251
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links with %2"
+msgstr "%2 से लिंक खोलने के लिए हमेशा %1 प्रोफ़ाइल का उपयोग करें"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:259
+msgctxt "@info:accessible"
+msgid "Always open links with %2 using the %1 profile"
+msgstr "लिंक हमेशा %1 प्रोफ़ाइल के साथ %2 से खोलें"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:31
+msgctxt "@info:accessible"
+msgid "Last used browser profile"
+msgstr "अंतिम उपयोग की गई ब्राउज़र प्रोफ़ाइल"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:33
+msgctxt "@info:accessible"
+msgid "Browser profile"
+msgstr "ब्राउज़र प्रोफ़ाइल"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:89
+msgctxt "@label"
+msgid "Last used"
+msgstr "अंतिम बार उपयोग किया गया"
+
+#: src/kruiser/qml/components/ProfileDelegate.qml:103
+msgctxt "@label:badge"
+msgid "Default profile"
+msgstr "डिफ़ॉल्ट प्रोफ़ाइल"
+
+#~ msgctxt "@info"
+#~ msgid "Open with %1"
+#~ msgstr "%1 से खोलें"
+
+#~ msgid "KRUISER_DEMO=1 does not accept a URL"
+#~ msgstr "KRUISER_DEMO=1 URL स्वीकार नहीं करता"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2"
+#~ msgstr "%1 को हमेशा %2 से खोलें"
+
+#~ msgctxt "@option:check"
+#~ msgid "Always open %1 with %2 using the %3 profile"
+#~ msgstr "%3 प्रोफ़ाइल का उपयोग करके %1 को हमेशा %2 से खोलें"

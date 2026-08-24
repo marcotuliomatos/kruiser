@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<its:rules xmlns:its="http://www.w3.org/2005/11/its" version="1.0">
+  <its:translateRule selector="/component" translate="no"/>
+  <its:translateRule
+      selector="/component/name |
+                /component/summary |
+                /component/description |
+                /component/releases/release/description"
+      translate="yes"/>
+  <its:translateRule
+      selector="/component/*[@translate = 'no']"
+      translate="no"/>
+</its:rules>
