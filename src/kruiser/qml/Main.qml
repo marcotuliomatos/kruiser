@@ -5,7 +5,6 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import QtQuick.Window
 import org.kde.config as KConfig
-import org.kde.ki18n
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard as FormCard
 import "components" as Components
@@ -20,10 +19,7 @@ Kirigami.ApplicationWindow {
     required property var browserSelection
     required property var profileSelection
     required property var aboutData
-
-    readonly property KI18nContext translations: KI18nContext {
-        translationDomain: "kruiser"
-    }
+    required property var translations
 
     readonly property string openTitle: controller.url.length > 0
         ? translations.i18nc("@title", "Open %1", controller.url)

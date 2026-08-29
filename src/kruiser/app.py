@@ -12,24 +12,25 @@ from KGuiAddons import KModifierKeyInfo
 from PySide6.QtCore import (
     QCoreApplication,
     QItemSelectionModel,
+    QObject,
     Qt,
     QTemporaryDir,
     QTimer,
     QUrl,
 )
 from PySide6.QtGui import QGuiApplication, QIcon
-from PySide6.QtQml import QQmlApplicationEngine
+from PySide6.QtQml import QQmlApplicationEngine, QQmlComponent
 
 from kruiser.browsers import reconcile_browser_order
 from kruiser.constants import (
     APP_ICON_NAME,
     APP_ID,
     APP_NAME,
+    TRANSLATION_DOMAIN,
     VERSION,
 )
 from kruiser.controller import Controller
 from kruiser.discovery import BrowserDiscoveryThread
-from kruiser.domains import DomainResolver
 from kruiser.domain import (
     Browser,
     InstallationKind,
@@ -39,6 +40,7 @@ from kruiser.domain import (
     last_used_profile,
     profile_has_id,
 )
+from kruiser.domains import DomainResolver
 from kruiser.i18n import _
 from kruiser.launcher import ProcessLauncher
 from kruiser.models import (
@@ -487,6 +489,31 @@ def _watch_profile_choice_override(
     modifier_info.keyPressed.connect(modifier_changed)
 
 
+def _install_qml_translation_context(
+    engine: QQmlApplicationEngine,
+) -> QObject:
+    component = QQmlComponent(engine)
+    component.setData(
+        (
+            "import org.kde.ki18n\n"
+            "KI18nContext { "
+            f'translationDomain: "{TRANSLATION_DOMAIN}"'
+            " }"
+        ).encode(),
+        QUrl(),
+    )
+    translation_context = component.create()
+    if translation_context is None:
+        details = "\n".join(error.toString() for error in component.errors())
+        raise RuntimeError(
+            "Could not create the KI18n QML translation context."
+            + (f"\n{details}" if details else "")
+        )
+    translation_context.setParent(engine)
+    engine.rootContext().setContextObject(translation_context)
+    return translation_context
+
+
 def run(
     argv: Sequence[str] | None = None,
     *,
@@ -619,6 +646,7 @@ def run(
     )
 
     engine = QQmlApplicationEngine()
+    translation_context = _install_qml_translation_context(engine)
     engine.setInitialProperties(
         {
             "controller": controller,
@@ -628,6 +656,7 @@ def run(
             "browserSelection": browser_selection,
             "profileSelection": profile_selection,
             "aboutData": _about_data(),
+            "translations": translation_context,
         }
     )
     qml_path = Path(__file__).parent / "qml/Main.qml"

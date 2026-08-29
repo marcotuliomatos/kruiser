@@ -18,9 +18,9 @@ evaluation is not used.
 
 - Linux; KDE Plasma 6 is the primary desktop target
 - Python 3.11 or newer
-- PySide6 6.6 or newer and Qt 6
+- PySide6 6.8 or newer and Qt 6.8 or newer
 - PyGObject 3.46 or newer with GIO 2.0
-- KDE Frameworks 6.23 or newer: Kirigami, Kirigami Addons, KConfig QML,
+- KDE Frameworks 6.24 or newer: Kirigami, Kirigami Addons, KConfig QML,
   KGuiAddons with Python bindings, and KI18n QML
 - QQC2 Desktop Style (`org.kde.desktop`)
 - GNU gettext for building and maintaining translations
@@ -59,7 +59,7 @@ python -m venv --system-site-packages .venv
 An isolated environment without `--system-site-packages` will not normally see
 the system Qt and KDE Python bindings. The editable installation installs
 `publicsuffixlist` from the dependency declared in `pyproject.toml`; QML uses
-the `KI18nContext` supplied directly by KDE Frameworks 6.23 or newer. In an
+the `KI18nContext` supplied directly by KDE Frameworks 6.24 or newer. In an
 IDE, select `.venv/bin/python` as the interpreter.
 
 ## Running Kruiser
