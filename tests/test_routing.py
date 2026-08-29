@@ -6,8 +6,10 @@ from kruiser.domain import Browser, Profile
 from kruiser.routing import (
     ProfileSelection,
     RoutingRule,
+    find_enabled_domain_rule,
     find_matching_rule_definition,
     link_matches,
+    reconcile_domain_rule,
 )
 
 
@@ -168,6 +170,88 @@ class RoutingRuleProfileChoiceTests(unittest.TestCase):
         )
 
         self.assertEqual(match, (0, rule))
+
+
+class DomainRuleReconciliationTests(unittest.TestCase):
+    def test_finds_only_enabled_canonical_rule(self) -> None:
+        disabled = RoutingRule(
+            "*.example.com/*", "disabled", enabled=False
+        )
+        enabled = RoutingRule("*.example.com/*", "enabled")
+
+        self.assertEqual(
+            find_enabled_domain_rule(
+                (disabled, enabled), "*.example.com/*"
+            ),
+            (1, enabled),
+        )
+
+    def test_adds_new_rule_at_end(self) -> None:
+        existing = RoutingRule("other.example/*", "other")
+
+        actual = reconcile_domain_rule(
+            (existing,),
+            "*.example.com/*",
+            "browser",
+            None,
+            enabled=True,
+        )
+
+        self.assertEqual(
+            actual,
+            (
+                existing,
+                RoutingRule("*.example.com/*", "browser"),
+            ),
+        )
+
+    def test_replaces_in_place_and_removes_duplicates(self) -> None:
+        before = RoutingRule("before/*", "before")
+        after = RoutingRule("after/*", "after")
+        rules = (
+            before,
+            RoutingRule("*.example.com/*", "old"),
+            after,
+            RoutingRule("*.example.com/*", "duplicate", enabled=False),
+        )
+
+        actual = reconcile_domain_rule(
+            rules,
+            "*.example.com/*",
+            "browser",
+            "Profile 1",
+            enabled=True,
+        )
+
+        self.assertEqual(
+            actual,
+            (
+                before,
+                RoutingRule(
+                    "*.example.com/*",
+                    "browser",
+                    profile_id="Profile 1",
+                ),
+                after,
+            ),
+        )
+
+    def test_unchecked_rule_is_removed_without_touching_other_patterns(self) -> None:
+        expected = RoutingRule("other.example/*", "other")
+
+        actual = reconcile_domain_rule(
+            (
+                RoutingRule("*.example.com/*", "browser"),
+                expected,
+                RoutingRule("*.example.com/*", "duplicate"),
+            ),
+            "*.example.com/*",
+            "browser",
+            None,
+            enabled=False,
+        )
+
+        self.assertEqual(actual, (expected,))
 
 
 if __name__ == "__main__":

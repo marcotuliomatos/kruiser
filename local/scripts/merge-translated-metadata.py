@@ -3,6 +3,7 @@
 import argparse
 import ast
 import re
+import tomllib
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -17,7 +18,7 @@ def arguments():
     parser.add_argument("--desktop-output", type=Path, required=True)
     parser.add_argument("--metainfo-template", type=Path, required=True)
     parser.add_argument("--metainfo-output", type=Path, required=True)
-    parser.add_argument("--version-file", type=Path)
+    parser.add_argument("--pyproject", type=Path)
     parser.add_argument("catalogs", nargs="*", type=Path)
     return parser.parse_args()
 
@@ -112,7 +113,7 @@ def add_xml_translations(parent, source_element, catalogs):
         position += 1
 
 
-def merge_metainfo(template, output, version_file, catalogs):
+def merge_metainfo(template, output, pyproject, catalogs):
     tree = ET.parse(template)
     component = tree.getroot()
 
@@ -135,10 +136,11 @@ def merge_metainfo(template, output, version_file, catalogs):
     if description_paragraph is None or release_paragraph is None:
         raise ValueError(f"{template}: expected AppStream description paragraphs are missing")
 
-    if version_file is not None:
-        version = version_file.read_text(encoding="utf-8").strip()
+    if pyproject is not None:
+        with pyproject.open("rb") as project_file:
+            version = tomllib.load(project_file)["project"]["version"]
         if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:\.[0-9]+)?", version):
-            raise ValueError(f"{version_file}: invalid project version {version!r}")
+            raise ValueError(f"{pyproject}: invalid project version {version!r}")
         release.set("version", version)
 
     add_xml_translations(component, name, catalogs)
@@ -162,7 +164,7 @@ def main():
     merge_metainfo(
         options.metainfo_template,
         options.metainfo_output,
-        options.version_file,
+        options.pyproject,
         catalogs,
     )
 

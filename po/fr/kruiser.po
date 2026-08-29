@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kruiser\n"
 "Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
-"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"POT-Creation-Date: 2026-08-28 00:01-0300\n"
 "PO-Revision-Date: 2026-08-08 18:37-0300\n"
 "Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
 "Language-Team: French\n"
@@ -18,40 +18,40 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: ChatGPT GPT-5.6 Sol\n"
 
-#: src/kruiser/app.py:158
+#: src/kruiser/app.py:160
 #, python-brace-format
 msgid "Browser {number}"
 msgstr "Navigateur {number}"
 
-#: src/kruiser/app.py:162
+#: src/kruiser/app.py:164
 #, python-brace-format
 msgid "Profile {number}"
 msgstr "Profil {number}"
 
-#: src/kruiser/app.py:276
+#: src/kruiser/app.py:278
 msgid ""
 "A KDE-native browser and profile chooser that handles requests to open URLs"
 msgstr ""
 "Un sélecteur de navigateur et de profil natif de KDE qui gère les demandes "
 "d’ouverture d’URL"
 
-#: src/kruiser/app.py:286
+#: src/kruiser/app.py:288
 msgid "Development"
 msgstr "Développement"
 
-#: src/kruiser/app.py:312
+#: src/kruiser/app.py:314
 msgid "Choose which browser profile opens an HTTP or HTTPS link."
 msgstr "Choisissez le profil de navigateur qui ouvre un lien HTTP ou HTTPS."
 
-#: src/kruiser/app.py:318
+#: src/kruiser/app.py:320
 msgid "URL to open; HTTPS is assumed when the scheme is omitted"
 msgstr "URL à ouvrir ; HTTPS est supposé lorsque le schéma est omis"
 
-#: src/kruiser/app.py:326
+#: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "toujours afficher le choix du navigateur"
 
-#: src/kruiser/app.py:775
+#: src/kruiser/app.py:793
 msgid "Could not discover compatible browsers."
 msgstr "Impossible de trouver des navigateurs compatibles."
 
@@ -80,7 +80,7 @@ msgstr ""
 "Impossible de lire les profils d’un navigateur. Son profil par défaut reste "
 "disponible."
 
-#: src/kruiser/controller.py:288
+#: src/kruiser/controller.py:432
 msgid "Could not prepare the browser command."
 msgstr "Impossible de préparer la commande du navigateur."
 
@@ -88,31 +88,31 @@ msgstr "Impossible de préparer la commande du navigateur."
 msgid "Default"
 msgstr "Par défaut"
 
-#: src/kruiser/models/routing_rule_model.py:367
+#: src/kruiser/models/routing_rule_model.py:368
 msgid "Enter a URL pattern."
 msgstr "Saisissez un motif d’URL."
 
-#: src/kruiser/models/routing_rule_model.py:372
+#: src/kruiser/models/routing_rule_model.py:373
 msgid "Select an available browser."
 msgstr "Sélectionnez un navigateur disponible."
 
-#: src/kruiser/models/routing_rule_model.py:379
+#: src/kruiser/models/routing_rule_model.py:380
 msgid "Select how Kruiser should choose a profile."
 msgstr "Sélectionnez la manière dont Kruiser doit choisir un profil."
 
-#: src/kruiser/models/routing_rule_model.py:385
+#: src/kruiser/models/routing_rule_model.py:386
 msgid "Select an available browser profile."
 msgstr "Sélectionnez un profil de navigateur disponible."
 
-#: src/kruiser/models/routing_rule_model.py:393
+#: src/kruiser/models/routing_rule_model.py:394
 msgid "This browser has no internal default profile."
 msgstr "Ce navigateur n'a pas de profil interne par défaut."
 
-#: src/kruiser/models/routing_rule_model.py:402
+#: src/kruiser/models/routing_rule_model.py:403
 msgid "This browser's most recently used profile is unavailable."
 msgstr "Le dernier profil utilisé dans ce navigateur n'est pas disponible."
 
-#: src/kruiser/models/routing_rule_model.py:420
+#: src/kruiser/models/routing_rule_model.py:421
 msgid "Kruiser settings are unavailable."
 msgstr "Les paramètres de Kruiser ne sont pas disponibles."
 
@@ -124,17 +124,17 @@ msgstr "Impossible d'enregistrer l'ordre des navigateurs de Kruiser."
 msgid "Could not read Kruiser settings."
 msgstr "Impossible de lire les paramètres de Kruiser."
 
-#: src/kruiser/preferences.py:234
+#: src/kruiser/preferences.py:288
 msgid "Could not save Kruiser automatic browser selection rules."
 msgstr ""
 "Impossible d’enregistrer les règles de sélection automatique du navigateur "
 "de Kruiser."
 
-#: src/kruiser/preferences.py:258
+#: src/kruiser/preferences.py:290
 msgid "Could not save Kruiser's default selection."
 msgstr "Impossible d’enregistrer la sélection par défaut de Kruiser."
 
-#: src/kruiser/preferences.py:276
+#: src/kruiser/preferences.py:310
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Impossible d’effacer les valeurs par défaut enregistrées de Kruiser."
 
@@ -165,7 +165,11 @@ msgid ""
 "its most recently used profile, %3.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Ce lien correspond à la règle nº %1. Kruiser l'ouvrira automatiquement dans %2 avec le dernier profil utilisé, %3.\n\nCliquez pour afficher ou modifier la règle."
+msgstr ""
+"Ce lien correspond à la règle nº %1. Kruiser l'ouvrira automatiquement dans "
+"%2 avec le dernier profil utilisé, %3.\n"
+"\n"
+"Cliquez pour afficher ou modifier la règle."
 
 #: src/kruiser/qml/Main.qml:84
 msgctxt "@info:tooltip"
@@ -174,7 +178,11 @@ msgid ""
 "the %3 profile set as default in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Ce lien correspond à la règle nº %1. Kruiser l'ouvrira automatiquement dans %2 avec le profil %3 défini par défaut dans Kruiser.\n\nCliquez pour afficher ou modifier la règle."
+msgstr ""
+"Ce lien correspond à la règle nº %1. Kruiser l'ouvrira automatiquement dans "
+"%2 avec le profil %3 défini par défaut dans Kruiser.\n"
+"\n"
+"Cliquez pour afficher ou modifier la règle."
 
 #: src/kruiser/qml/Main.qml:94
 msgctxt "@info:tooltip"
@@ -183,7 +191,12 @@ msgid ""
 "profile because no available default profile is set in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Ce lien correspond à la règle nº %1. Kruiser l'ouvrira dans %2 après votre choix d'un profil, car aucun profil par défaut disponible n'est défini dans Kruiser.\n\nCliquez pour afficher ou modifier la règle."
+msgstr ""
+"Ce lien correspond à la règle nº %1. Kruiser l'ouvrira dans %2 après votre "
+"choix d'un profil, car aucun profil par défaut disponible n'est défini dans "
+"Kruiser.\n"
+"\n"
+"Cliquez pour afficher ou modifier la règle."
 
 #: src/kruiser/qml/Main.qml:102
 msgctxt "@info:tooltip"
@@ -205,7 +218,11 @@ msgid ""
 "its own default profile.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Ce lien correspond à la règle nº %1. Kruiser l'ouvrira automatiquement dans %2 avec le profil par défaut propre au navigateur.\n\nCliquez pour afficher ou modifier la règle."
+msgstr ""
+"Ce lien correspond à la règle nº %1. Kruiser l'ouvrira automatiquement dans "
+"%2 avec le profil par défaut propre au navigateur.\n"
+"\n"
+"Cliquez pour afficher ou modifier la règle."
 
 #: src/kruiser/qml/Main.qml:120
 msgctxt "@info:tooltip"
@@ -292,64 +309,64 @@ msgctxt "@label:textbox"
 msgid "URL"
 msgstr "URL"
 
-#: src/kruiser/qml/Main.qml:597
+#: src/kruiser/qml/Main.qml:607
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser profile"
 msgstr "Ouvrir le lien avec le profil de navigateur sélectionné"
 
-#: src/kruiser/qml/Main.qml:601
+#: src/kruiser/qml/Main.qml:611
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser"
 msgstr "Ouvrir le lien avec le navigateur sélectionné"
 
-#: src/kruiser/qml/Main.qml:610
+#: src/kruiser/qml/Main.qml:620
 msgctxt "@info:accessible"
 msgid "Close Kruiser without opening the link"
 msgstr "Fermer Kruiser sans ouvrir le lien"
 
-#: src/kruiser/qml/Main.qml:934
+#: src/kruiser/qml/Main.qml:944
 msgctxt "@title"
 msgid "Choose a browser to open the link above"
 msgstr "Choisissez un navigateur pour ouvrir le lien ci-dessus"
 
-#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+#: src/kruiser/qml/Main.qml:975 src/kruiser/qml/Main.qml:1271
 msgctxt "@info:accessible"
 msgid "Error"
 msgstr "Erreur"
 
-#: src/kruiser/qml/Main.qml:1002
+#: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
 msgid "Loading browsers…"
 msgstr "Chargement des navigateurs…"
 
-#: src/kruiser/qml/Main.qml:1138
+#: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
 msgid "No compatible browsers found"
 msgstr "Aucun navigateur compatible trouvé"
 
-#: src/kruiser/qml/Main.qml:1141
+#: src/kruiser/qml/Main.qml:1151
 msgctxt "@info:placeholder"
 msgid "No link to open"
 msgstr "Aucun lien à ouvrir"
 
-#: src/kruiser/qml/Main.qml:1146
+#: src/kruiser/qml/Main.qml:1156
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Installez ou enregistrez un navigateur prenant en charge les liens HTTP ou "
 "HTTPS."
 
-#: src/kruiser/qml/Main.qml:1150
+#: src/kruiser/qml/Main.qml:1160
 msgctxt "@info"
 msgid "Start Kruiser with one HTTP or HTTPS link."
 msgstr "Démarrez Kruiser avec un lien HTTP ou HTTPS."
 
-#: src/kruiser/qml/Main.qml:1170
+#: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"
 msgid "Select a profile to open the link above with %1"
 msgstr "Sélectionnez un profil pour ouvrir le lien ci-dessus avec %1"
 
-#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/Main.qml:1235
 #: src/kruiser/qml/components/BrowserDelegate.qml:144
 msgctxt "@label"
 msgid "%1 profile"
@@ -357,7 +374,7 @@ msgid_plural "%1 profiles"
 msgstr[0] "%1 profil"
 msgstr[1] "%1 profils"
 
-#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/Main.qml:1249
 #: src/kruiser/qml/components/BrowserDelegate.qml:156
 msgctxt "@label:badge"
 msgid "Default browser"
@@ -390,23 +407,23 @@ msgctxt "@label:badge"
 msgid "Default profile: %1"
 msgstr "Profil par défaut : %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+#: src/kruiser/qml/components/LinkHandlingRules.qml:33
 msgctxt "@title"
 msgid "Automatic browser selection"
 msgstr "Sélection automatique du navigateur"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:41
-#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+#: src/kruiser/qml/components/LinkHandlingRules.qml:38
+#: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
 msgid "Add rule…"
 msgstr "Ajouter une règle…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+#: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
 msgid "Rules for opening links automatically"
 msgstr "Règles d'ouverture automatique des liens"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+#: src/kruiser/qml/components/LinkHandlingRules.qml:114
 msgctxt "@info"
 msgid ""
 "Links that match a rule open automatically in the selected browser, "
@@ -415,22 +432,22 @@ msgstr ""
 "Les liens correspondant à une règle s’ouvrent automatiquement dans le "
 "navigateur sélectionné, éventuellement avec le profil choisi."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+#: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
 msgid "Loading browsers and profiles…"
 msgstr "Chargement des navigateurs et des profils…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+#: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
 msgid "Automatic browser selection unavailable"
 msgstr "Sélection automatique du navigateur indisponible"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+#: src/kruiser/qml/components/LinkHandlingRules.qml:167
 msgctxt "@info:placeholder"
 msgid "No automatic browser selection rules"
 msgstr "Aucune règle de sélection automatique du navigateur"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+#: src/kruiser/qml/components/LinkHandlingRules.qml:172
 msgctxt "@info"
 msgid ""
 "Kruiser settings are unavailable, so automatic browser selection rules "
@@ -439,126 +456,127 @@ msgstr ""
 "Les paramètres de Kruiser ne sont pas disponibles. Les règles de sélection "
 "automatique du navigateur ne peuvent donc pas être modifiées."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+#: src/kruiser/qml/components/LinkHandlingRules.qml:177
 msgctxt "@info"
 msgid "Add a rule to open matching links with a specific browser and profile."
 msgstr ""
 "Ajoutez une règle pour ouvrir les liens correspondants avec un navigateur et "
 "un profil précis."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+#: src/kruiser/qml/components/LinkHandlingRules.qml:181
 msgctxt "@info"
 msgid "Install or register a compatible browser before adding rules."
 msgstr ""
 "Installez ou enregistrez un navigateur compatible avant d’ajouter des règles."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+#: src/kruiser/qml/components/LinkHandlingRules.qml:287
 msgctxt "@info"
 msgid "Open with %1 using the %2 profile"
 msgstr "Ouvrir avec %1 en utilisant le profil %2"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+#: src/kruiser/qml/components/LinkHandlingRules.qml:294
 msgctxt "@info"
 msgid "Open with %1 and always ask which profile to use"
 msgstr "Ouvrir avec %1 et toujours demander quel profil utiliser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+#: src/kruiser/qml/components/LinkHandlingRules.qml:300
 msgctxt "@info"
 msgid "Open with %1 and ask when more than one profile is available"
 msgstr "Ouvrir avec %1 et demander lorsque plusieurs profils sont disponibles"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+#: src/kruiser/qml/components/LinkHandlingRules.qml:306
 msgctxt "@info"
 msgid "Open with %1 using its most recently used profile"
 msgstr "Ouvrir avec %1 en utilisant le dernier profil utilisé"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+#: src/kruiser/qml/components/LinkHandlingRules.qml:312
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in the browser"
-msgstr "Ouvrir avec %1 en utilisant le profil défini par défaut dans le navigateur"
+msgstr ""
+"Ouvrir avec %1 en utilisant le profil défini par défaut dans le navigateur"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+#: src/kruiser/qml/components/LinkHandlingRules.qml:317
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in Kruiser"
 msgstr "Ouvrir avec %1 en utilisant le profil défini par défaut dans Kruiser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+#: src/kruiser/qml/components/LinkHandlingRules.qml:322
 msgctxt "@info"
 msgid "The selected browser or profile is no longer available."
 msgstr "Le navigateur ou le profil sélectionné n’est plus disponible."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+#: src/kruiser/qml/components/LinkHandlingRules.qml:397
 msgctxt "@info:tooltip"
 msgid "This rule matches the link being opened."
 msgstr "Cette règle correspond au lien en cours d’ouverture."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+#: src/kruiser/qml/components/LinkHandlingRules.qml:420
 msgctxt "@option:check"
 msgid "Enable rule %1"
 msgstr "Activer la règle %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "Modifier…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+#: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"
 msgid "Edit rule %1"
 msgstr "Modifier la règle %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:519
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+#: src/kruiser/qml/components/LinkHandlingRules.qml:472
+#: src/kruiser/qml/components/LinkHandlingRules.qml:975
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Supprimer"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+#: src/kruiser/qml/components/LinkHandlingRules.qml:479
 msgctxt "@info:accessible"
 msgid "Remove rule %1"
 msgstr "Supprimer la règle %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+#: src/kruiser/qml/components/LinkHandlingRules.qml:533
 msgctxt "@title:window"
 msgid "Add automatic browser selection rule"
 msgstr "Ajouter une règle de sélection automatique du navigateur"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+#: src/kruiser/qml/components/LinkHandlingRules.qml:536
 msgctxt "@title:window"
 msgid "Edit automatic browser selection rule"
 msgstr "Modifier la règle de sélection automatique du navigateur"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+#: src/kruiser/qml/components/LinkHandlingRules.qml:607
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in Kruiser"
 msgstr "Profil défini par défaut dans Kruiser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+#: src/kruiser/qml/components/LinkHandlingRules.qml:619
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in %1"
 msgstr "Profil défini par défaut dans %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+#: src/kruiser/qml/components/LinkHandlingRules.qml:633
 msgctxt "@item:inlistbox"
 msgid "%1's most recently used profile"
 msgstr "Dernier profil utilisé dans %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+#: src/kruiser/qml/components/LinkHandlingRules.qml:646
 msgctxt "@item:inlistbox"
 msgid "Always ask when opening the link"
 msgstr "Toujours demander lors de l'ouverture du lien"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+#: src/kruiser/qml/components/LinkHandlingRules.qml:657
 msgctxt "@item:inlistbox"
 msgid "Ask when more than one profile is available"
 msgstr "Demander lorsque plusieurs profils sont disponibles"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+#: src/kruiser/qml/components/LinkHandlingRules.qml:795
 msgctxt "@label:textbox"
 msgid "URL pattern"
 msgstr "Motif d’URL"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+#: src/kruiser/qml/components/LinkHandlingRules.qml:799
 msgctxt "@info:whatsthis"
 msgid ""
 "Use * to match any text. In the host, *. matches zero or more domain levels "
@@ -568,62 +586,72 @@ msgstr ""
 "correspond à zéro ou plusieurs niveaux de domaine et *.. correspond à un ou "
 "plusieurs."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+#: src/kruiser/qml/components/LinkHandlingRules.qml:802
 msgctxt "@info:placeholder"
 msgid "*://*.example.com/*"
 msgstr "*://*.example.com/*"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+#: src/kruiser/qml/components/LinkHandlingRules.qml:817
 msgctxt "@label:listbox"
 msgid "Browser"
 msgstr "Navigateur"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+#: src/kruiser/qml/components/LinkHandlingRules.qml:862
 msgctxt "@label:listbox"
 msgid "Profile"
 msgstr "Profil"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+#: src/kruiser/qml/components/LinkHandlingRules.qml:950
 msgctxt "@option:check"
 msgid "Enabled"
 msgstr "Activée"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+#: src/kruiser/qml/components/LinkHandlingRules.qml:963
 msgctxt "@title:window"
 msgid "Remove automatic browser selection rule?"
 msgstr "Supprimer la règle de sélection automatique du navigateur ?"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+#: src/kruiser/qml/components/LinkHandlingRules.qml:967
 msgctxt "@info"
 msgid "This automatic browser selection rule will be permanently removed."
 msgstr ""
 "Cette règle de sélection automatique du navigateur sera supprimée "
 "définitivement."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+#: src/kruiser/qml/components/LinkHandlingRules.qml:987
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Annuler"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:207
+#: src/kruiser/qml/components/PersistenceOptions.qml:221
 msgctxt "@option:check"
 msgid "Always open links with %1"
 msgstr "Toujours ouvrir les liens avec %1"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:214
+#: src/kruiser/qml/components/PersistenceOptions.qml:228
 msgctxt "@info:accessible"
 msgid "Always use %1 for future links"
 msgstr "Toujours utiliser %1 pour les prochains liens"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:251
+#: src/kruiser/qml/components/PersistenceOptions.qml:246
+msgctxt "@option:check"
+msgid "Always open links from %1 with %2"
+msgstr "Toujours ouvrir les liens de %1 avec %2"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:296
 msgctxt "@option:check"
 msgid "Always use the %1 profile to open links with %2"
 msgstr "Toujours utiliser le profil %1 pour ouvrir les liens avec %2"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:259
+#: src/kruiser/qml/components/PersistenceOptions.qml:304
 msgctxt "@info:accessible"
 msgid "Always open links with %2 using the %1 profile"
 msgstr "Toujours ouvrir les liens avec %2 en utilisant le profil %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:325
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links from %2 with %3"
+msgstr "Toujours utiliser le profil %1 pour ouvrir les liens de %2 avec %3"
 
 #: src/kruiser/qml/components/ProfileDelegate.qml:31
 msgctxt "@info:accessible"

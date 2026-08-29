@@ -2,8 +2,9 @@
 
 This directory substitutes only the translation services that are unavailable
 while Kruiser is maintained outside KDE infrastructure. It is not used by
-CMake or by the installed application. Once Scripty manages Kruiser, this
-entire directory can be deleted without changing any other project file.
+the package build or by the installed application. Once Scripty manages
+Kruiser, this entire directory can be deleted without changing any other
+project file.
 
 `po/` stores the temporary Desktop and AppStream catalogs. `scripts/` contains
 the extraction, catalog maintenance, metadata injection and validation tools.

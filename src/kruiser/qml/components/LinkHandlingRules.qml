@@ -71,6 +71,8 @@ Kirigami.Page {
 
         ColumnLayout {
             width: ruleList.width
+                - ruleList.leftMargin
+                - ruleList.rightMargin
             height: implicitHeight
             spacing: 0
 
@@ -209,7 +211,13 @@ Kirigami.Page {
     ListView {
         id: ruleList
 
+        readonly property real scrollBarReserve:
+            ruleScrollBar.visible
+                ? ruleScrollBar.width
+                : 0
+
         anchors.fill: parent
+        rightMargin: scrollBarReserve
         activeFocusOnTab: true
         clip: true
         focus: true
@@ -217,6 +225,8 @@ Kirigami.Page {
         header: ruleListHeader
 
         QQC2.ScrollBar.vertical: QQC2.ScrollBar {
+            id: ruleScrollBar
+
             policy: QQC2.ScrollBar.AsNeeded
         }
 
@@ -252,6 +262,8 @@ Kirigami.Page {
             }
 
             width: ruleList.width
+                - ruleList.leftMargin
+                - ruleList.rightMargin
             height: draggableRule.height
 
             Item {

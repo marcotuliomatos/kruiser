@@ -10,13 +10,19 @@ Item {
     required property var translator
     required property bool browserVisible
     required property bool profileVisible
+    required property bool domainVisible
     required property string browserName
     required property string profileName
+    required property string domainName
     required property bool browserChecked
     required property bool profileChecked
+    required property bool domainBrowserChecked
+    required property bool domainProfileChecked
 
     signal browserToggled(bool checked)
     signal profileToggled(bool checked)
+    signal domainBrowserToggled(bool checked)
+    signal domainProfileToggled(bool checked)
     signal contentRevealStarted()
 
     property bool ready: false
@@ -31,9 +37,9 @@ Item {
         const bottomSpacing = state === "none"
             ? 0 : Kirigami.Units.smallSpacing
         const browserHeight = state === "browser" || state === "both"
-            ? browserCheckBox.implicitHeight : 0
+            ? browserOptionsContent.implicitHeight : 0
         const profileHeight = state === "profile" || state === "both"
-            ? profileCheckBox.implicitHeight : 0
+            ? profileOptionsContent.implicitHeight : 0
         const betweenSpacing = state === "both"
             ? Kirigami.Units.smallSpacing : 0
         return browserHeight + profileHeight
@@ -62,8 +68,8 @@ Item {
                 browserOptionRow.animatedHeight: 0
                 profileOptionRow.animatedHeight: 0
                 optionsBottomSpacer.animatedHeight: 0
-                browserCheckBox.opacity: 0
-                profileCheckBox.opacity: 0
+                browserOptionsContent.opacity: 0
+                profileOptionsContent.opacity: 0
             }
         },
         State {
@@ -71,12 +77,12 @@ Item {
 
             PropertyChanges {
                 browserOptionRow.animatedHeight:
-                    browserCheckBox.implicitHeight
+                    browserOptionsContent.implicitHeight
                 profileOptionRow.animatedHeight: 0
                 optionsBottomSpacer.animatedHeight:
                     Kirigami.Units.smallSpacing
-                browserCheckBox.opacity: 1
-                profileCheckBox.opacity: 0
+                browserOptionsContent.opacity: 1
+                profileOptionsContent.opacity: 0
             }
         },
         State {
@@ -85,11 +91,11 @@ Item {
             PropertyChanges {
                 browserOptionRow.animatedHeight: 0
                 profileOptionRow.animatedHeight:
-                    profileCheckBox.implicitHeight
+                    profileOptionsContent.implicitHeight
                 optionsBottomSpacer.animatedHeight:
                     Kirigami.Units.smallSpacing
-                browserCheckBox.opacity: 0
-                profileCheckBox.opacity: 1
+                browserOptionsContent.opacity: 0
+                profileOptionsContent.opacity: 1
             }
         },
         State {
@@ -97,14 +103,14 @@ Item {
 
             PropertyChanges {
                 browserOptionRow.animatedHeight:
-                    browserCheckBox.implicitHeight
+                    browserOptionsContent.implicitHeight
                 profileOptionRow.animatedHeight:
-                    profileCheckBox.implicitHeight
+                    profileOptionsContent.implicitHeight
                         + Kirigami.Units.smallSpacing
                 optionsBottomSpacer.animatedHeight:
                     Kirigami.Units.smallSpacing
-                browserCheckBox.opacity: 1
-                profileCheckBox.opacity: 1
+                browserOptionsContent.opacity: 1
+                profileOptionsContent.opacity: 1
             }
         }
     ]
@@ -146,7 +152,7 @@ Item {
 
             SequentialAnimation {
                 NumberAnimation {
-                    target: browserCheckBox
+                    target: browserOptionsContent
                     property: "opacity"
                     duration: Kirigami.Units.shortDuration
                     easing.type: Easing.InOutQuad
@@ -156,7 +162,7 @@ Item {
                     script: root.contentRevealStarted()
                 }
                 NumberAnimation {
-                    target: profileCheckBox
+                    target: profileOptionsContent
                     property: "opacity"
                     duration: Kirigami.Units.shortDuration
                     easing.type: Easing.InOutQuad
@@ -192,29 +198,60 @@ Item {
                 }
             }
 
-            AnimatedCheckBox {
-                id: browserCheckBox
+            ColumnLayout {
+                id: browserOptionsContent
 
                 anchors {
                     top: parent.top
                     left: parent.left
                     right: parent.right
                 }
-                textAnimationEnabled: opacity === 1
-                interactive: root.browserVisible && opacity === 1
-                text: root.translator.i18nc(
-                    "@option:check",
-                    "Always open links with %1",
-                    root.browserName
-                )
-                checked: root.browserChecked
-                Accessible.ignored: !interactive
-                Accessible.description: root.translator.i18nc(
-                    "@info:accessible",
-                    "Always use %1 for future links",
-                    root.browserName
-                )
-                onToggled: root.browserToggled(checked)
+                spacing: Kirigami.Units.smallSpacing
+
+                AnimatedCheckBox {
+                    id: browserCheckBox
+
+                    Layout.fillWidth: true
+                    textAnimationEnabled:
+                        browserOptionsContent.opacity === 1
+                    interactive: root.browserVisible
+                        && browserOptionsContent.opacity === 1
+                    text: root.translator.i18nc(
+                        "@option:check",
+                        "Always open links with %1",
+                        root.browserName
+                    )
+                    checked: root.browserChecked
+                    Accessible.ignored: !interactive
+                    Accessible.description: root.translator.i18nc(
+                        "@info:accessible",
+                        "Always use %1 for future links",
+                        root.browserName
+                    )
+                    onToggled: root.browserToggled(checked)
+                }
+
+                AnimatedCheckBox {
+                    id: domainBrowserCheckBox
+
+                    Layout.fillWidth: true
+                    visible: root.domainVisible
+                    textAnimationEnabled:
+                        browserOptionsContent.opacity === 1
+                    interactive: root.browserVisible
+                        && root.domainVisible
+                        && browserOptionsContent.opacity === 1
+                    text: root.translator.i18nc(
+                        "@option:check",
+                        "Always open links from %1 with %2",
+                        root.domainName,
+                        root.browserName
+                    )
+                    checked: root.domainBrowserChecked
+                    Accessible.ignored: !interactive
+                    Accessible.description: text
+                    onToggled: root.domainBrowserToggled(checked)
+                }
             }
         }
 
@@ -236,31 +273,65 @@ Item {
                 }
             }
 
-            AnimatedCheckBox {
-                id: profileCheckBox
+            ColumnLayout {
+                id: profileOptionsContent
 
                 anchors {
                     left: parent.left
                     right: parent.right
                     bottom: parent.bottom
                 }
-                textAnimationEnabled: opacity === 1
-                interactive: root.profileVisible && opacity === 1
-                text: root.translator.i18nc(
-                    "@option:check",
-                    "Always use the %1 profile to open links with %2",
-                    root.profileName,
-                    root.browserName
-                )
-                checked: root.profileChecked
-                Accessible.ignored: !interactive
-                Accessible.description: root.translator.i18nc(
-                    "@info:accessible",
-                    "Always open links with %2 using the %1 profile",
-                    root.profileName,
-                    root.browserName
-                )
-                onToggled: root.profileToggled(checked)
+                spacing: Kirigami.Units.smallSpacing
+
+                AnimatedCheckBox {
+                    id: profileCheckBox
+
+                    Layout.fillWidth: true
+                    textAnimationEnabled:
+                        profileOptionsContent.opacity === 1
+                    interactive: root.profileVisible
+                        && profileOptionsContent.opacity === 1
+                    text: root.translator.i18nc(
+                        "@option:check",
+                        "Always use the %1 profile to open links with %2",
+                        root.profileName,
+                        root.browserName
+                    )
+                    checked: root.profileChecked
+                    Accessible.ignored: !interactive
+                    Accessible.description: root.translator.i18nc(
+                        "@info:accessible",
+                        "Always open links with %2 using the %1 profile",
+                        root.profileName,
+                        root.browserName
+                    )
+                    onToggled: root.profileToggled(checked)
+                }
+
+                AnimatedCheckBox {
+                    id: domainProfileCheckBox
+
+                    Layout.fillWidth: true
+                    visible: root.domainVisible
+                    enabled: root.domainBrowserChecked
+                    textAnimationEnabled:
+                        profileOptionsContent.opacity === 1
+                    interactive: root.profileVisible
+                        && root.domainVisible
+                        && root.domainBrowserChecked
+                        && profileOptionsContent.opacity === 1
+                    text: root.translator.i18nc(
+                        "@option:check",
+                        "Always use the %1 profile to open links from %2 with %3",
+                        root.profileName,
+                        root.domainName,
+                        root.browserName
+                    )
+                    checked: root.domainProfileChecked
+                    Accessible.ignored: !interactive
+                    Accessible.description: text
+                    onToggled: root.domainProfileToggled(checked)
+                }
             }
         }
 

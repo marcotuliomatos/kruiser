@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kruiser\n"
 "Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
-"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"POT-Creation-Date: 2026-08-28 00:01-0300\n"
 "PO-Revision-Date: 2026-08-08 18:37-0300\n"
 "Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
 "Language-Team: Irish\n"
@@ -19,40 +19,40 @@ msgstr ""
 "n>=7 && n<=10 ? 3 : 4);\n"
 "X-Generator: ChatGPT GPT-5.6 Sol\n"
 
-#: src/kruiser/app.py:158
+#: src/kruiser/app.py:160
 #, python-brace-format
 msgid "Browser {number}"
 msgstr "Brabhsálaí {number}"
 
-#: src/kruiser/app.py:162
+#: src/kruiser/app.py:164
 #, python-brace-format
 msgid "Profile {number}"
 msgstr "Próifíl {number}"
 
-#: src/kruiser/app.py:276
+#: src/kruiser/app.py:278
 msgid ""
 "A KDE-native browser and profile chooser that handles requests to open URLs"
 msgstr ""
 "Roghnóir brabhsálaí agus próifíle dúchasach KDE a láimhseálann iarratais "
 "chun URLanna a oscailt"
 
-#: src/kruiser/app.py:286
+#: src/kruiser/app.py:288
 msgid "Development"
 msgstr "Forbairt"
 
-#: src/kruiser/app.py:312
+#: src/kruiser/app.py:314
 msgid "Choose which browser profile opens an HTTP or HTTPS link."
 msgstr "Roghnaigh cén phróifíl bhrabhsálaí a osclaíonn nasc HTTP nó HTTPS."
 
-#: src/kruiser/app.py:318
+#: src/kruiser/app.py:320
 msgid "URL to open; HTTPS is assumed when the scheme is omitted"
 msgstr "URL le hoscailt; glactar le HTTPS nuair a fhágtar an scéim ar lár"
 
-#: src/kruiser/app.py:326
+#: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "taispeáin rogha an bhrabhsálaí i gcónaí"
 
-#: src/kruiser/app.py:775
+#: src/kruiser/app.py:793
 msgid "Could not discover compatible browsers."
 msgstr "Níorbh fhéidir brabhsálaithe comhoiriúnacha a aimsiú."
 
@@ -81,7 +81,7 @@ msgstr ""
 "Níorbh fhéidir próifílí brabhsálaí a léamh. Tá a phróifíl réamhshocraithe "
 "fós ar fáil."
 
-#: src/kruiser/controller.py:288
+#: src/kruiser/controller.py:432
 msgid "Could not prepare the browser command."
 msgstr "Níorbh fhéidir ordú an bhrabhsálaí a ullmhú."
 
@@ -89,31 +89,31 @@ msgstr "Níorbh fhéidir ordú an bhrabhsálaí a ullmhú."
 msgid "Default"
 msgstr "Réamhshocrú"
 
-#: src/kruiser/models/routing_rule_model.py:367
+#: src/kruiser/models/routing_rule_model.py:368
 msgid "Enter a URL pattern."
 msgstr "Cuir patrún URL isteach."
 
-#: src/kruiser/models/routing_rule_model.py:372
+#: src/kruiser/models/routing_rule_model.py:373
 msgid "Select an available browser."
 msgstr "Roghnaigh brabhsálaí atá ar fáil."
 
-#: src/kruiser/models/routing_rule_model.py:379
+#: src/kruiser/models/routing_rule_model.py:380
 msgid "Select how Kruiser should choose a profile."
 msgstr "Roghnaigh conas ba cheart do Kruiser próifíl a roghnú."
 
-#: src/kruiser/models/routing_rule_model.py:385
+#: src/kruiser/models/routing_rule_model.py:386
 msgid "Select an available browser profile."
 msgstr "Roghnaigh próifíl bhrabhsálaí atá ar fáil."
 
-#: src/kruiser/models/routing_rule_model.py:393
+#: src/kruiser/models/routing_rule_model.py:394
 msgid "This browser has no internal default profile."
 msgstr "Níl próifíl réamhshocraithe inmheánach ag an mbrabhsálaí seo."
 
-#: src/kruiser/models/routing_rule_model.py:402
+#: src/kruiser/models/routing_rule_model.py:403
 msgid "This browser's most recently used profile is unavailable."
 msgstr "Níl an phróifíl is déanaí a úsáideadh sa bhrabhsálaí seo ar fáil."
 
-#: src/kruiser/models/routing_rule_model.py:420
+#: src/kruiser/models/routing_rule_model.py:421
 msgid "Kruiser settings are unavailable."
 msgstr "Níl socruithe Kruiser ar fáil."
 
@@ -125,16 +125,16 @@ msgstr "Níorbh fhéidir ord brabhsálaithe Kruiser a shábháil."
 msgid "Could not read Kruiser settings."
 msgstr "Níorbh fhéidir socruithe Kruiser a léamh."
 
-#: src/kruiser/preferences.py:234
+#: src/kruiser/preferences.py:288
 msgid "Could not save Kruiser automatic browser selection rules."
 msgstr ""
 "Níorbh fhéidir rialacha roghnú uathoibríoch brabhsálaí Kruiser a shábháil."
 
-#: src/kruiser/preferences.py:258
+#: src/kruiser/preferences.py:290
 msgid "Could not save Kruiser's default selection."
 msgstr "Níorbh fhéidir rogha réamhshocraithe Kruiser a shábháil."
 
-#: src/kruiser/preferences.py:276
+#: src/kruiser/preferences.py:310
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Níorbh fhéidir réamhshocruithe sábháilte Kruiser a ghlanadh."
 
@@ -165,7 +165,11 @@ msgid ""
 "its most recently used profile, %3.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é go huathoibríoch in %2 leis an bpróifíl is déanaí a úsáideadh, %3.\n\nCliceáil chun an riail a fheiceáil nó a chur in eagar."
+msgstr ""
+"Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é go huathoibríoch in "
+"%2 leis an bpróifíl is déanaí a úsáideadh, %3.\n"
+"\n"
+"Cliceáil chun an riail a fheiceáil nó a chur in eagar."
 
 #: src/kruiser/qml/Main.qml:84
 msgctxt "@info:tooltip"
@@ -174,7 +178,11 @@ msgid ""
 "the %3 profile set as default in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é go huathoibríoch in %2 leis an bpróifíl %3 atá socraithe mar réamhshocrú in Kruiser.\n\nCliceáil chun an riail a fheiceáil nó a chur in eagar."
+msgstr ""
+"Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é go huathoibríoch in "
+"%2 leis an bpróifíl %3 atá socraithe mar réamhshocrú in Kruiser.\n"
+"\n"
+"Cliceáil chun an riail a fheiceáil nó a chur in eagar."
 
 #: src/kruiser/qml/Main.qml:94
 msgctxt "@info:tooltip"
@@ -183,7 +191,12 @@ msgid ""
 "profile because no available default profile is set in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é in %2 tar éis duit próifíl a roghnú toisc nach bhfuil próifíl réamhshocraithe atá ar fáil socraithe in Kruiser.\n\nCliceáil chun an riail a fheiceáil nó a chur in eagar."
+msgstr ""
+"Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é in %2 tar éis duit "
+"próifíl a roghnú toisc nach bhfuil próifíl réamhshocraithe atá ar fáil "
+"socraithe in Kruiser.\n"
+"\n"
+"Cliceáil chun an riail a fheiceáil nó a chur in eagar."
 
 #: src/kruiser/qml/Main.qml:102
 msgctxt "@info:tooltip"
@@ -205,7 +218,11 @@ msgid ""
 "its own default profile.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é go huathoibríoch in %2 le próifíl réamhshocraithe an bhrabhsálaí féin.\n\nCliceáil chun an riail a fheiceáil nó a chur in eagar."
+msgstr ""
+"Meaitseálann an nasc seo riail #%1. Osclóidh Kruiser é go huathoibríoch in "
+"%2 le próifíl réamhshocraithe an bhrabhsálaí féin.\n"
+"\n"
+"Cliceáil chun an riail a fheiceáil nó a chur in eagar."
 
 #: src/kruiser/qml/Main.qml:120
 msgctxt "@info:tooltip"
@@ -292,62 +309,62 @@ msgctxt "@label:textbox"
 msgid "URL"
 msgstr "URL"
 
-#: src/kruiser/qml/Main.qml:597
+#: src/kruiser/qml/Main.qml:607
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser profile"
 msgstr "Oscail an nasc leis an bpróifíl bhrabhsálaí roghnaithe"
 
-#: src/kruiser/qml/Main.qml:601
+#: src/kruiser/qml/Main.qml:611
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser"
 msgstr "Oscail an nasc leis an mbrabhsálaí roghnaithe"
 
-#: src/kruiser/qml/Main.qml:610
+#: src/kruiser/qml/Main.qml:620
 msgctxt "@info:accessible"
 msgid "Close Kruiser without opening the link"
 msgstr "Dún Kruiser gan an nasc a oscailt"
 
-#: src/kruiser/qml/Main.qml:934
+#: src/kruiser/qml/Main.qml:944
 msgctxt "@title"
 msgid "Choose a browser to open the link above"
 msgstr "Roghnaigh brabhsálaí chun an nasc thuas a oscailt"
 
-#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+#: src/kruiser/qml/Main.qml:975 src/kruiser/qml/Main.qml:1271
 msgctxt "@info:accessible"
 msgid "Error"
 msgstr "Earráid"
 
-#: src/kruiser/qml/Main.qml:1002
+#: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
 msgid "Loading browsers…"
 msgstr "Brabhsálaithe á lódáil…"
 
-#: src/kruiser/qml/Main.qml:1138
+#: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
 msgid "No compatible browsers found"
 msgstr "Níor aimsíodh brabhsálaí comhoiriúnach"
 
-#: src/kruiser/qml/Main.qml:1141
+#: src/kruiser/qml/Main.qml:1151
 msgctxt "@info:placeholder"
 msgid "No link to open"
 msgstr "Níl nasc le hoscailt"
 
-#: src/kruiser/qml/Main.qml:1146
+#: src/kruiser/qml/Main.qml:1156
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Suiteáil nó cláraigh brabhsálaí a láimhseálann naisc HTTP nó HTTPS."
 
-#: src/kruiser/qml/Main.qml:1150
+#: src/kruiser/qml/Main.qml:1160
 msgctxt "@info"
 msgid "Start Kruiser with one HTTP or HTTPS link."
 msgstr "Tosaigh Kruiser le nasc HTTP nó HTTPS amháin."
 
-#: src/kruiser/qml/Main.qml:1170
+#: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"
 msgid "Select a profile to open the link above with %1"
 msgstr "Roghnaigh próifíl chun an nasc thuas a oscailt le %1"
 
-#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/Main.qml:1235
 #: src/kruiser/qml/components/BrowserDelegate.qml:144
 msgctxt "@label"
 msgid "%1 profile"
@@ -358,7 +375,7 @@ msgstr[2] "%1 phróifíl"
 msgstr[3] "%1 phróifíl"
 msgstr[4] "%1 phróifíl"
 
-#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/Main.qml:1249
 #: src/kruiser/qml/components/BrowserDelegate.qml:156
 msgctxt "@label:badge"
 msgid "Default browser"
@@ -394,23 +411,23 @@ msgctxt "@label:badge"
 msgid "Default profile: %1"
 msgstr "Próifíl réamhshocraithe: %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+#: src/kruiser/qml/components/LinkHandlingRules.qml:33
 msgctxt "@title"
 msgid "Automatic browser selection"
 msgstr "Roghnú uathoibríoch brabhsálaí"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:41
-#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+#: src/kruiser/qml/components/LinkHandlingRules.qml:38
+#: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
 msgid "Add rule…"
 msgstr "Cuir riail leis…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+#: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
 msgid "Rules for opening links automatically"
 msgstr "Rialacha chun naisc a oscailt go huathoibríoch"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+#: src/kruiser/qml/components/LinkHandlingRules.qml:114
 msgctxt "@info"
 msgid ""
 "Links that match a rule open automatically in the selected browser, "
@@ -419,22 +436,22 @@ msgstr ""
 "Osclaítear naisc a mheaitseálann riail go huathoibríoch sa bhrabhsálaí "
 "roghnaithe, agus an phróifíl roghnaithe á húsáid más mian."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+#: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
 msgid "Loading browsers and profiles…"
 msgstr "Brabhsálaithe agus próifílí á lódáil…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+#: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
 msgid "Automatic browser selection unavailable"
 msgstr "Níl roghnú uathoibríoch brabhsálaí ar fáil"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+#: src/kruiser/qml/components/LinkHandlingRules.qml:167
 msgctxt "@info:placeholder"
 msgid "No automatic browser selection rules"
 msgstr "Níl rialacha roghnú uathoibríoch brabhsálaí ann"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+#: src/kruiser/qml/components/LinkHandlingRules.qml:172
 msgctxt "@info"
 msgid ""
 "Kruiser settings are unavailable, so automatic browser selection rules "
@@ -443,126 +460,128 @@ msgstr ""
 "Níl socruithe Kruiser ar fáil, mar sin ní féidir rialacha roghnú "
 "uathoibríoch brabhsálaí a athrú."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+#: src/kruiser/qml/components/LinkHandlingRules.qml:177
 msgctxt "@info"
 msgid "Add a rule to open matching links with a specific browser and profile."
 msgstr ""
 "Cuir riail leis chun naisc mheaitseála a oscailt le brabhsálaí agus próifíl "
 "ar leith."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+#: src/kruiser/qml/components/LinkHandlingRules.qml:181
 msgctxt "@info"
 msgid "Install or register a compatible browser before adding rules."
 msgstr ""
 "Suiteáil nó cláraigh brabhsálaí comhoiriúnach sula gcuirtear rialacha leis."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+#: src/kruiser/qml/components/LinkHandlingRules.qml:287
 msgctxt "@info"
 msgid "Open with %1 using the %2 profile"
 msgstr "Oscail le %1 ag úsáid próifíl %2"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+#: src/kruiser/qml/components/LinkHandlingRules.qml:294
 msgctxt "@info"
 msgid "Open with %1 and always ask which profile to use"
 msgstr "Oscail le %1 agus fiafraigh i gcónaí cén phróifíl atá le húsáid"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+#: src/kruiser/qml/components/LinkHandlingRules.qml:300
 msgctxt "@info"
 msgid "Open with %1 and ask when more than one profile is available"
-msgstr "Oscail le %1 agus fiafraigh nuair atá níos mó ná próifíl amháin ar fáil"
+msgstr ""
+"Oscail le %1 agus fiafraigh nuair atá níos mó ná próifíl amháin ar fáil"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+#: src/kruiser/qml/components/LinkHandlingRules.qml:306
 msgctxt "@info"
 msgid "Open with %1 using its most recently used profile"
 msgstr "Oscail le %1 leis an bpróifíl is déanaí a úsáideadh"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+#: src/kruiser/qml/components/LinkHandlingRules.qml:312
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in the browser"
-msgstr "Oscail le %1 leis an bpróifíl atá socraithe mar réamhshocrú sa bhrabhsálaí"
+msgstr ""
+"Oscail le %1 leis an bpróifíl atá socraithe mar réamhshocrú sa bhrabhsálaí"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+#: src/kruiser/qml/components/LinkHandlingRules.qml:317
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in Kruiser"
 msgstr "Oscail le %1 leis an bpróifíl atá socraithe mar réamhshocrú in Kruiser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+#: src/kruiser/qml/components/LinkHandlingRules.qml:322
 msgctxt "@info"
 msgid "The selected browser or profile is no longer available."
 msgstr "Níl an brabhsálaí nó an phróifíl roghnaithe ar fáil a thuilleadh."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+#: src/kruiser/qml/components/LinkHandlingRules.qml:397
 msgctxt "@info:tooltip"
 msgid "This rule matches the link being opened."
 msgstr "Meaitseálann an riail seo an nasc atá á oscailt."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+#: src/kruiser/qml/components/LinkHandlingRules.qml:420
 msgctxt "@option:check"
 msgid "Enable rule %1"
 msgstr "Cumasaigh riail %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "Cuir in eagar…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+#: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"
 msgid "Edit rule %1"
 msgstr "Cuir riail %1 in eagar"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:519
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+#: src/kruiser/qml/components/LinkHandlingRules.qml:472
+#: src/kruiser/qml/components/LinkHandlingRules.qml:975
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Bain"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+#: src/kruiser/qml/components/LinkHandlingRules.qml:479
 msgctxt "@info:accessible"
 msgid "Remove rule %1"
 msgstr "Bain riail %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+#: src/kruiser/qml/components/LinkHandlingRules.qml:533
 msgctxt "@title:window"
 msgid "Add automatic browser selection rule"
 msgstr "Cuir riail roghnú uathoibríoch brabhsálaí leis"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+#: src/kruiser/qml/components/LinkHandlingRules.qml:536
 msgctxt "@title:window"
 msgid "Edit automatic browser selection rule"
 msgstr "Cuir riail roghnú uathoibríoch brabhsálaí in eagar"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+#: src/kruiser/qml/components/LinkHandlingRules.qml:607
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in Kruiser"
 msgstr "Próifíl socraithe mar réamhshocrú in Kruiser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+#: src/kruiser/qml/components/LinkHandlingRules.qml:619
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in %1"
 msgstr "Próifíl socraithe mar réamhshocrú in %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+#: src/kruiser/qml/components/LinkHandlingRules.qml:633
 msgctxt "@item:inlistbox"
 msgid "%1's most recently used profile"
 msgstr "An phróifíl is déanaí a úsáideadh in %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+#: src/kruiser/qml/components/LinkHandlingRules.qml:646
 msgctxt "@item:inlistbox"
 msgid "Always ask when opening the link"
 msgstr "Fiafraigh i gcónaí agus an nasc á oscailt"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+#: src/kruiser/qml/components/LinkHandlingRules.qml:657
 msgctxt "@item:inlistbox"
 msgid "Ask when more than one profile is available"
 msgstr "Fiafraigh nuair atá níos mó ná próifíl amháin ar fáil"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+#: src/kruiser/qml/components/LinkHandlingRules.qml:795
 msgctxt "@label:textbox"
 msgid "URL pattern"
 msgstr "Patrún URL"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+#: src/kruiser/qml/components/LinkHandlingRules.qml:799
 msgctxt "@info:whatsthis"
 msgid ""
 "Use * to match any text. In the host, *. matches zero or more domain levels "
@@ -571,60 +590,70 @@ msgstr ""
 "Úsáid * chun aon téacs a mheaitseáil. Sa ósta, *. meaitseálann nialas nó "
 "níos mó leibhéil fearainn agus *.. meaitseálann sé ceann amháin nó níos mó."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+#: src/kruiser/qml/components/LinkHandlingRules.qml:802
 msgctxt "@info:placeholder"
 msgid "*://*.example.com/*"
 msgstr "*://*.example.com/*"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+#: src/kruiser/qml/components/LinkHandlingRules.qml:817
 msgctxt "@label:listbox"
 msgid "Browser"
 msgstr "Brabhsálaí"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+#: src/kruiser/qml/components/LinkHandlingRules.qml:862
 msgctxt "@label:listbox"
 msgid "Profile"
 msgstr "Próifíl"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+#: src/kruiser/qml/components/LinkHandlingRules.qml:950
 msgctxt "@option:check"
 msgid "Enabled"
 msgstr "Cumasaithe"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+#: src/kruiser/qml/components/LinkHandlingRules.qml:963
 msgctxt "@title:window"
 msgid "Remove automatic browser selection rule?"
 msgstr "Bain riail roghnú uathoibríoch brabhsálaí?"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+#: src/kruiser/qml/components/LinkHandlingRules.qml:967
 msgctxt "@info"
 msgid "This automatic browser selection rule will be permanently removed."
 msgstr "Bainfear an riail roghnú uathoibríoch brabhsálaí seo go buan."
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+#: src/kruiser/qml/components/LinkHandlingRules.qml:987
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Cealaigh"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:207
+#: src/kruiser/qml/components/PersistenceOptions.qml:221
 msgctxt "@option:check"
 msgid "Always open links with %1"
 msgstr "Oscail naisc i gcónaí le %1"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:214
+#: src/kruiser/qml/components/PersistenceOptions.qml:228
 msgctxt "@info:accessible"
 msgid "Always use %1 for future links"
 msgstr "Úsáid %1 i gcónaí do naisc amach anseo"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:251
+#: src/kruiser/qml/components/PersistenceOptions.qml:246
+msgctxt "@option:check"
+msgid "Always open links from %1 with %2"
+msgstr "Oscail naisc ó %1 i gcónaí le %2"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:296
 msgctxt "@option:check"
 msgid "Always use the %1 profile to open links with %2"
 msgstr "Úsáid próifíl %1 i gcónaí chun naisc a oscailt le %2"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:259
+#: src/kruiser/qml/components/PersistenceOptions.qml:304
 msgctxt "@info:accessible"
 msgid "Always open links with %2 using the %1 profile"
 msgstr "Oscail naisc i gcónaí le %2 ag úsáid próifíl %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:325
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links from %2 with %3"
+msgstr "Úsáid próifíl %1 i gcónaí chun naisc ó %2 a oscailt le %3"
 
 #: src/kruiser/qml/components/ProfileDelegate.qml:31
 msgctxt "@info:accessible"

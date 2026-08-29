@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import ctypes
 import os
 import sys
 from collections.abc import Mapping, Sequence
@@ -13,7 +12,6 @@ from KGuiAddons import KModifierKeyInfo
 from PySide6.QtCore import (
     QCoreApplication,
     QItemSelectionModel,
-    QObject,
     Qt,
     QTemporaryDir,
     QTimer,
@@ -21,18 +19,17 @@ from PySide6.QtCore import (
 )
 from PySide6.QtGui import QGuiApplication, QIcon
 from PySide6.QtQml import QQmlApplicationEngine
-from shiboken6 import getCppPointer, wrapInstance
 
 from kruiser.browsers import reconcile_browser_order
 from kruiser.constants import (
     APP_ICON_NAME,
     APP_ID,
     APP_NAME,
-    TRANSLATION_DOMAIN,
     VERSION,
 )
 from kruiser.controller import Controller
 from kruiser.discovery import BrowserDiscoveryThread
+from kruiser.domains import DomainResolver
 from kruiser.domain import (
     Browser,
     InstallationKind,
@@ -66,52 +63,6 @@ from kruiser.validation import (
 _DEMO_URL = "https://invent.kde.org/"
 _DEMO_ENVIRONMENT_VARIABLE = "KRUISER_DEMO"
 _LICENSE_FILE_NAME = "LICENSE"
-_I18N_HELPER_ENVIRONMENT_VARIABLE = "KRUISER_I18N_HELPER"
-
-
-def _load_i18n_helper() -> ctypes.CDLL:
-    configured_path = os.environ.get(
-        _I18N_HELPER_ENVIRONMENT_VARIABLE, ""
-    )
-    candidates = [
-        Path(configured_path) if configured_path else None,
-        Path(__file__).with_name("_kruiser_i18n.so"),
-        Path(__file__).resolve().parents[2]
-        / "build"
-        / "bin"
-        / "_kruiser_i18n.so",
-    ]
-    for candidate in candidates:
-        if candidate is None or not candidate.is_file():
-            continue
-        return ctypes.CDLL(str(candidate))
-    raise RuntimeError(
-        "Could not find the Kruiser KI18n helper. Build Kruiser with CMake "
-        "before running it."
-    )
-
-
-def _set_translation_domain(i18n_helper: ctypes.CDLL) -> None:
-    setter = i18n_helper.kruiser_set_translation_domain
-    setter.argtypes = [ctypes.c_char_p]
-    setter.restype = None
-    setter(TRANSLATION_DOMAIN.encode())
-
-
-def _setup_localized_context(
-    i18n_helper: ctypes.CDLL,
-    engine: QQmlApplicationEngine,
-) -> QObject:
-    setup = i18n_helper.kruiser_setup_localized_context
-    setup.argtypes = [ctypes.c_void_p, ctypes.c_char_p]
-    setup.restype = ctypes.c_void_p
-    context_pointer = setup(
-        getCppPointer(engine)[0],
-        TRANSLATION_DOMAIN.encode(),
-    )
-    if not context_pointer:
-        raise RuntimeError("Could not create the KI18n QML context.")
-    return wrapInstance(context_pointer, QObject)
 
 
 class _DemoLauncher:
@@ -555,8 +506,7 @@ def run(
     QCoreApplication.setApplicationVersion(VERSION)
     QGuiApplication.setDesktopFileName(APP_ID)
     QGuiApplication.setWindowIcon(QIcon.fromTheme(APP_ICON_NAME))
-    i18n_helper = _load_i18n_helper()
-    _set_translation_domain(i18n_helper)
+    domain_resolver = DomainResolver()
 
     supplied_url = _effective_startup_url(arguments.url, demo_mode=demo_mode)
     raw_url = normalize_url(supplied_url)
@@ -612,6 +562,8 @@ def run(
         profile_selection,
         launcher,
         preferences,
+        routing_rule_model=routing_rule_model,
+        domain_resolver=domain_resolver,
         initial_error=validation_error,
         initial_warning=(
             "" if preferences is None else preferences.read_error
@@ -667,7 +619,6 @@ def run(
     )
 
     engine = QQmlApplicationEngine()
-    i18n_context = _setup_localized_context(i18n_helper, engine)
     engine.setInitialProperties(
         {
             "controller": controller,
@@ -676,7 +627,6 @@ def run(
             "routingRuleModel": routing_rule_model,
             "browserSelection": browser_selection,
             "profileSelection": profile_selection,
-            "translations": i18n_context,
             "aboutData": _about_data(),
         }
     )
@@ -754,10 +704,7 @@ def run(
         if preferences is not None:
             if preferences.read_error:
                 controller.add_warning(preferences.read_error)
-            QTimer.singleShot(
-                0,
-                lambda: preferences.refresh_fast_startup_state(browsers),
-            )
+            preferences.refresh_fast_startup_state(browsers)
         browser_model.set_loading(False)
 
         if not routing_rule_model.automaticRoutingEnabled:

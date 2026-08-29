@@ -43,6 +43,51 @@ def find_matching_rule_definition(
     return None
 
 
+def find_enabled_domain_rule(
+    rules: tuple[RoutingRule, ...], pattern: str
+) -> tuple[int, RoutingRule] | None:
+    return next(
+        (
+            (row, rule)
+            for row, rule in enumerate(rules)
+            if rule.enabled and rule.pattern == pattern
+        ),
+        None,
+    )
+
+
+def reconcile_domain_rule(
+    rules: tuple[RoutingRule, ...],
+    pattern: str,
+    browser_id: str,
+    profile_id: str | None,
+    *,
+    enabled: bool,
+) -> tuple[RoutingRule, ...]:
+    matching_rows = tuple(
+        row for row, rule in enumerate(rules) if rule.pattern == pattern
+    )
+    if not enabled:
+        return tuple(rule for rule in rules if rule.pattern != pattern)
+
+    replacement = RoutingRule(
+        pattern=pattern,
+        browser_id=browser_id,
+        profile_id=profile_id,
+        enabled=True,
+    )
+    if not matching_rows:
+        return rules + (replacement,)
+
+    first_row = matching_rows[0]
+    insertion_row = len(
+        [rule for rule in rules[:first_row] if rule.pattern != pattern]
+    )
+    updated = [rule for rule in rules if rule.pattern != pattern]
+    updated.insert(insertion_row, replacement)
+    return tuple(updated)
+
+
 def resolve_rule_target(
     rule: RoutingRule, browsers: tuple[Browser, ...]
 ) -> tuple[Browser, Profile | None] | None:

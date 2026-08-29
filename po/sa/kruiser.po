@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kruiser\n"
 "Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
-"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"POT-Creation-Date: 2026-08-28 00:01-0300\n"
 "PO-Revision-Date: 2026-08-08 18:37-0300\n"
 "Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
 "Language-Team: Sanskrit\n"
@@ -18,38 +18,38 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: ChatGPT GPT-5.6 Sol\n"
 
-#: src/kruiser/app.py:158
+#: src/kruiser/app.py:160
 #, python-brace-format
 msgid "Browser {number}"
 msgstr "विचरकः {number}"
 
-#: src/kruiser/app.py:162
+#: src/kruiser/app.py:164
 #, python-brace-format
 msgid "Profile {number}"
 msgstr "परिचयः {number}"
 
-#: src/kruiser/app.py:276
+#: src/kruiser/app.py:278
 msgid ""
 "A KDE-native browser and profile chooser that handles requests to open URLs"
 msgstr "URL उद्घाटन-अनुरोधान् व्यवहरति इति KDE-मूलः विचरक-परिचय-चयनकर्ता"
 
-#: src/kruiser/app.py:286
+#: src/kruiser/app.py:288
 msgid "Development"
 msgstr "विकासः"
 
-#: src/kruiser/app.py:312
+#: src/kruiser/app.py:314
 msgid "Choose which browser profile opens an HTTP or HTTPS link."
 msgstr "कः विचरकपरिचयः HTTP अथवा HTTPS सूत्रं उद्घाटयति इति चिनुत।"
 
-#: src/kruiser/app.py:318
+#: src/kruiser/app.py:320
 msgid "URL to open; HTTPS is assumed when the scheme is omitted"
 msgstr "उद्घाटनीयः URL; योजना लुप्ता चेत् HTTPS इति मन्यते"
 
-#: src/kruiser/app.py:326
+#: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "सदा विचरकचयनं दर्शय"
 
-#: src/kruiser/app.py:775
+#: src/kruiser/app.py:793
 msgid "Could not discover compatible browsers."
 msgstr "सङ्गताः जालदर्शकाः न प्राप्ताः।"
 
@@ -76,7 +76,7 @@ msgid ""
 "Could not read a browser's profiles. Its default profile is still available."
 msgstr "विचरकस्य परिचयान् पठितुं न शक्यते। तस्य पूर्वनिर्धारितः परिचयः अद्यापि उपलब्धः।"
 
-#: src/kruiser/controller.py:288
+#: src/kruiser/controller.py:432
 msgid "Could not prepare the browser command."
 msgstr "विचरकादेशं सज्जीकर्तुं न शक्यते।"
 
@@ -84,31 +84,31 @@ msgstr "विचरकादेशं सज्जीकर्तुं न श
 msgid "Default"
 msgstr "पूर्वनिर्धारितम्"
 
-#: src/kruiser/models/routing_rule_model.py:367
+#: src/kruiser/models/routing_rule_model.py:368
 msgid "Enter a URL pattern."
 msgstr "URL-प्रतिरूपं प्रविश।"
 
-#: src/kruiser/models/routing_rule_model.py:372
+#: src/kruiser/models/routing_rule_model.py:373
 msgid "Select an available browser."
 msgstr "उपलब्धं विचरकं चिनुत।"
 
-#: src/kruiser/models/routing_rule_model.py:379
+#: src/kruiser/models/routing_rule_model.py:380
 msgid "Select how Kruiser should choose a profile."
 msgstr "Kruiser कथं परिच्छेदं चिनुयात् तत् चिनुत।"
 
-#: src/kruiser/models/routing_rule_model.py:385
+#: src/kruiser/models/routing_rule_model.py:386
 msgid "Select an available browser profile."
 msgstr "उपलब्धं विचरकपरिचयं चिनुत।"
 
-#: src/kruiser/models/routing_rule_model.py:393
+#: src/kruiser/models/routing_rule_model.py:394
 msgid "This browser has no internal default profile."
 msgstr "अस्य जालदर्शकस्य आन्तरिकः पूर्वनिर्धारितः परिच्छेदः नास्ति।"
 
-#: src/kruiser/models/routing_rule_model.py:402
+#: src/kruiser/models/routing_rule_model.py:403
 msgid "This browser's most recently used profile is unavailable."
 msgstr "अस्मिन् जालदर्शके सद्यः प्रयुक्तः परिच्छेदः न उपलब्धः।"
 
-#: src/kruiser/models/routing_rule_model.py:420
+#: src/kruiser/models/routing_rule_model.py:421
 msgid "Kruiser settings are unavailable."
 msgstr "Kruiser विन्यासाः उपलब्धाः न सन्ति।"
 
@@ -120,15 +120,15 @@ msgstr "Kruiser इत्यस्य विचरकक्रमं रक्�
 msgid "Could not read Kruiser settings."
 msgstr "Kruiser विन्यासान् पठितुं न शक्यते।"
 
-#: src/kruiser/preferences.py:234
+#: src/kruiser/preferences.py:288
 msgid "Could not save Kruiser automatic browser selection rules."
 msgstr "Kruiser स्वचालित-विचरक-चयन-नियमान् रक्षितुं न शक्यते।"
 
-#: src/kruiser/preferences.py:258
+#: src/kruiser/preferences.py:290
 msgid "Could not save Kruiser's default selection."
 msgstr "Kruiser पूर्वनिर्धारितचयनं रक्षितुं न शक्यते।"
 
-#: src/kruiser/preferences.py:276
+#: src/kruiser/preferences.py:310
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser रक्षितपूर्वनिर्धारितानि मार्जयितुं न शक्यते।"
 
@@ -157,7 +157,11 @@ msgid ""
 "its most recently used profile, %3.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser सद्यः प्रयुक्तेन %3 परिच्छेदेन %2 मध्ये स्वयमेव उद्घाटयिष्यति।\n\nनियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
+msgstr ""
+"एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser सद्यः प्रयुक्तेन %3 परिच्छेदेन %2 मध्ये स्वयमेव "
+"उद्घाटयिष्यति।\n"
+"\n"
+"नियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
 
 #: src/kruiser/qml/Main.qml:84
 msgctxt "@info:tooltip"
@@ -166,7 +170,11 @@ msgid ""
 "the %3 profile set as default in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser मध्ये पूर्वनिर्धारितेन %3 परिच्छेदेन %2 मध्ये स्वयमेव उद्घाटयिष्यति।\n\nनियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
+msgstr ""
+"एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser मध्ये पूर्वनिर्धारितेन %3 परिच्छेदेन %2 मध्ये "
+"स्वयमेव उद्घाटयिष्यति।\n"
+"\n"
+"नियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
 
 #: src/kruiser/qml/Main.qml:94
 msgctxt "@info:tooltip"
@@ -175,7 +183,11 @@ msgid ""
 "profile because no available default profile is set in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser मध्ये उपलब्धः पूर्वनिर्धारितः परिच्छेदः न निर्धारितः अतः परिच्छेदं चित्वा Kruiser %2 मध्ये उद्घाटयिष्यति।\n\nनियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
+msgstr ""
+"एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser मध्ये उपलब्धः पूर्वनिर्धारितः परिच्छेदः न "
+"निर्धारितः अतः परिच्छेदं चित्वा Kruiser %2 मध्ये उद्घाटयिष्यति।\n"
+"\n"
+"नियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
 
 #: src/kruiser/qml/Main.qml:102
 msgctxt "@info:tooltip"
@@ -197,7 +209,11 @@ msgid ""
 "its own default profile.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser जालदर्शकस्य स्वकीयेन पूर्वनिर्धारितेन परिच्छेदेन %2 मध्ये स्वयमेव उद्घाटयिष्यति।\n\nनियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
+msgstr ""
+"एषा कडिः नियमेन #%1 सह सङ्गच्छते। Kruiser जालदर्शकस्य स्वकीयेन पूर्वनिर्धारितेन परिच्छेदेन "
+"%2 मध्ये स्वयमेव उद्घाटयिष्यति।\n"
+"\n"
+"नियमं द्रष्टुं सम्पादयितुं वा क्लिक् कुरुत।"
 
 #: src/kruiser/qml/Main.qml:120
 msgctxt "@info:tooltip"
@@ -282,62 +298,62 @@ msgctxt "@label:textbox"
 msgid "URL"
 msgstr "URL"
 
-#: src/kruiser/qml/Main.qml:597
+#: src/kruiser/qml/Main.qml:607
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser profile"
 msgstr "चयनितविचरकपरिचयेन सूत्रं उद्घाटय"
 
-#: src/kruiser/qml/Main.qml:601
+#: src/kruiser/qml/Main.qml:611
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser"
 msgstr "चयनितविचरकेण सूत्रं उद्घाटय"
 
-#: src/kruiser/qml/Main.qml:610
+#: src/kruiser/qml/Main.qml:620
 msgctxt "@info:accessible"
 msgid "Close Kruiser without opening the link"
 msgstr "सूत्रम् अनुद्घाट्य Kruiser पिधेहि"
 
-#: src/kruiser/qml/Main.qml:934
+#: src/kruiser/qml/Main.qml:944
 msgctxt "@title"
 msgid "Choose a browser to open the link above"
 msgstr "उपरितनं सूत्रं उद्घाटयितुं विचरकं चिनुत"
 
-#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+#: src/kruiser/qml/Main.qml:975 src/kruiser/qml/Main.qml:1271
 msgctxt "@info:accessible"
 msgid "Error"
 msgstr "दोषः"
 
-#: src/kruiser/qml/Main.qml:1002
+#: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
 msgid "Loading browsers…"
 msgstr "जालदर्शकाः भार्यन्ते…"
 
-#: src/kruiser/qml/Main.qml:1138
+#: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
 msgid "No compatible browsers found"
 msgstr "कोऽपि सुसङ्गतः विचरकः न लब्धः"
 
-#: src/kruiser/qml/Main.qml:1141
+#: src/kruiser/qml/Main.qml:1151
 msgctxt "@info:placeholder"
 msgid "No link to open"
 msgstr "उद्घाटनीयं सूत्रं नास्ति"
 
-#: src/kruiser/qml/Main.qml:1146
+#: src/kruiser/qml/Main.qml:1156
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "HTTP अथवा HTTPS सूत्राणि व्यवहरन्तं विचरकं संस्थापय अथवा पञ्जीकुरु।"
 
-#: src/kruiser/qml/Main.qml:1150
+#: src/kruiser/qml/Main.qml:1160
 msgctxt "@info"
 msgid "Start Kruiser with one HTTP or HTTPS link."
 msgstr "एकेन HTTP अथवा HTTPS सूत्रेण Kruiser आरभ।"
 
-#: src/kruiser/qml/Main.qml:1170
+#: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"
 msgid "Select a profile to open the link above with %1"
 msgstr "उपरितनं सूत्रं %1 द्वारा उद्घाटयितुं परिचयं चिनुत"
 
-#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/Main.qml:1235
 #: src/kruiser/qml/components/BrowserDelegate.qml:144
 msgctxt "@label"
 msgid "%1 profile"
@@ -345,7 +361,7 @@ msgid_plural "%1 profiles"
 msgstr[0] "%1 परिचयः"
 msgstr[1] "%1 परिचयाः"
 
-#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/Main.qml:1249
 #: src/kruiser/qml/components/BrowserDelegate.qml:156
 msgctxt "@label:badge"
 msgid "Default browser"
@@ -378,23 +394,23 @@ msgctxt "@label:badge"
 msgid "Default profile: %1"
 msgstr "पूर्वनिर्धारितः परिचयः: %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+#: src/kruiser/qml/components/LinkHandlingRules.qml:33
 msgctxt "@title"
 msgid "Automatic browser selection"
 msgstr "स्वचालित-विचरक-चयनम्"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:41
-#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+#: src/kruiser/qml/components/LinkHandlingRules.qml:38
+#: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
 msgid "Add rule…"
 msgstr "नियमं योजय…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+#: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
 msgid "Rules for opening links automatically"
 msgstr "स्वयमेव लिङ्क् उद्घाटयितुं नियमाः"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+#: src/kruiser/qml/components/LinkHandlingRules.qml:114
 msgctxt "@info"
 msgid ""
 "Links that match a rule open automatically in the selected browser, "
@@ -402,22 +418,22 @@ msgid ""
 msgstr ""
 "नियमेन मेलनसूत्राणि चयनितविचरके स्वचालितरूपेण उद्घाट्यन्ते, इच्छया चयनितपरिचयः प्रयुज्यते।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+#: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
 msgid "Loading browsers and profiles…"
 msgstr "जालदर्शकाः परिच्छेदाश्च भार्यन्ते…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+#: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
 msgid "Automatic browser selection unavailable"
 msgstr "स्वचालित-विचरक-चयनम् अनुपलब्धम्"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+#: src/kruiser/qml/components/LinkHandlingRules.qml:167
 msgctxt "@info:placeholder"
 msgid "No automatic browser selection rules"
 msgstr "स्वचालित-विचरक-चयनस्य नियमाः न सन्ति"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+#: src/kruiser/qml/components/LinkHandlingRules.qml:172
 msgctxt "@info"
 msgid ""
 "Kruiser settings are unavailable, so automatic browser selection rules "
@@ -425,123 +441,123 @@ msgid ""
 msgstr ""
 "Kruiser विन्यासाः अनुपलब्धाः, अतः स्वचालित-विचरक-चयन-नियमाः परिवर्तयितुं न शक्यन्ते।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+#: src/kruiser/qml/components/LinkHandlingRules.qml:177
 msgctxt "@info"
 msgid "Add a rule to open matching links with a specific browser and profile."
 msgstr "मेलनसूत्राणि विशिष्टेन विचरकेण परिचयेन च उद्घाटयितुं नियमं योजय।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+#: src/kruiser/qml/components/LinkHandlingRules.qml:181
 msgctxt "@info"
 msgid "Install or register a compatible browser before adding rules."
 msgstr "नियमान् योजयितुं पूर्वं सुसङ्गतं विचरकं संस्थापय अथवा पञ्जीकुरु।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+#: src/kruiser/qml/components/LinkHandlingRules.qml:287
 msgctxt "@info"
 msgid "Open with %1 using the %2 profile"
 msgstr "%2 परिचयं प्रयुज्य %1 द्वारा उद्घाटय"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+#: src/kruiser/qml/components/LinkHandlingRules.qml:294
 msgctxt "@info"
 msgid "Open with %1 and always ask which profile to use"
 msgstr "%1 द्वारा उद्घाटयतु तथा कः परिच्छेदः प्रयोक्तव्यः इति सर्वदा पृच्छतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+#: src/kruiser/qml/components/LinkHandlingRules.qml:300
 msgctxt "@info"
 msgid "Open with %1 and ask when more than one profile is available"
 msgstr "%1 द्वारा उद्घाटयतु तथा एकाधिकः परिच्छेदः उपलब्धः चेत् पृच्छतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+#: src/kruiser/qml/components/LinkHandlingRules.qml:306
 msgctxt "@info"
 msgid "Open with %1 using its most recently used profile"
 msgstr "%1 द्वारा सद्यः प्रयुक्तेन परिच्छेदेन उद्घाटयतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+#: src/kruiser/qml/components/LinkHandlingRules.qml:312
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in the browser"
 msgstr "%1 द्वारा जालदर्शके पूर्वनिर्धारितेन परिच्छेदेन उद्घाटयतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+#: src/kruiser/qml/components/LinkHandlingRules.qml:317
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in Kruiser"
 msgstr "%1 द्वारा Kruiser मध्ये पूर्वनिर्धारितेन परिच्छेदेन उद्घाटयतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+#: src/kruiser/qml/components/LinkHandlingRules.qml:322
 msgctxt "@info"
 msgid "The selected browser or profile is no longer available."
 msgstr "चयनितः विचरकः अथवा परिचयः पुनः उपलब्धः नास्ति।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+#: src/kruiser/qml/components/LinkHandlingRules.qml:397
 msgctxt "@info:tooltip"
 msgid "This rule matches the link being opened."
 msgstr "एषः नियमः उद्घाट्यमानसूत्रेण मेलति।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+#: src/kruiser/qml/components/LinkHandlingRules.qml:420
 msgctxt "@option:check"
 msgid "Enable rule %1"
 msgstr "नियमं %1 सक्रियं कुरु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "सम्पादय…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+#: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"
 msgid "Edit rule %1"
 msgstr "नियमं %1 सम्पादय"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:519
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+#: src/kruiser/qml/components/LinkHandlingRules.qml:472
+#: src/kruiser/qml/components/LinkHandlingRules.qml:975
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "अपसारय"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+#: src/kruiser/qml/components/LinkHandlingRules.qml:479
 msgctxt "@info:accessible"
 msgid "Remove rule %1"
 msgstr "नियमं %1 अपसारय"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+#: src/kruiser/qml/components/LinkHandlingRules.qml:533
 msgctxt "@title:window"
 msgid "Add automatic browser selection rule"
 msgstr "स्वचालित-विचरक-चयन-नियमं योजय"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+#: src/kruiser/qml/components/LinkHandlingRules.qml:536
 msgctxt "@title:window"
 msgid "Edit automatic browser selection rule"
 msgstr "स्वचालित-विचरक-चयन-नियमं सम्पादय"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+#: src/kruiser/qml/components/LinkHandlingRules.qml:607
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in Kruiser"
 msgstr "Kruiser मध्ये पूर्वनिर्धारितः परिच्छेदः"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+#: src/kruiser/qml/components/LinkHandlingRules.qml:619
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in %1"
 msgstr "%1 मध्ये पूर्वनिर्धारितः परिच्छेदः"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+#: src/kruiser/qml/components/LinkHandlingRules.qml:633
 msgctxt "@item:inlistbox"
 msgid "%1's most recently used profile"
 msgstr "%1 मध्ये सद्यः प्रयुक्तः परिच्छेदः"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+#: src/kruiser/qml/components/LinkHandlingRules.qml:646
 msgctxt "@item:inlistbox"
 msgid "Always ask when opening the link"
 msgstr "कडिम् उद्घाटयन् सर्वदा पृच्छतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+#: src/kruiser/qml/components/LinkHandlingRules.qml:657
 msgctxt "@item:inlistbox"
 msgid "Ask when more than one profile is available"
 msgstr "एकाधिकः परिच्छेदः उपलब्धः चेत् पृच्छतु"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+#: src/kruiser/qml/components/LinkHandlingRules.qml:795
 msgctxt "@label:textbox"
 msgid "URL pattern"
 msgstr "URL-प्रतिरूपम्"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+#: src/kruiser/qml/components/LinkHandlingRules.qml:799
 msgctxt "@info:whatsthis"
 msgid ""
 "Use * to match any text. In the host, *. matches zero or more domain levels "
@@ -550,60 +566,70 @@ msgstr ""
 "कस्यापि पाठस्य सङ्गतिं कर्तुं * इत्यस्य उपयोगं कुर्वन्तु । गणे * इति । शून्यं वा अधिकं वा "
 "डोमेनस्तरं मेलयति तथा *.. एकं वा अधिकं वा मेलयति।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+#: src/kruiser/qml/components/LinkHandlingRules.qml:802
 msgctxt "@info:placeholder"
 msgid "*://*.example.com/*"
 msgstr "*://*.example.com/*"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+#: src/kruiser/qml/components/LinkHandlingRules.qml:817
 msgctxt "@label:listbox"
 msgid "Browser"
 msgstr "विचरकः"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+#: src/kruiser/qml/components/LinkHandlingRules.qml:862
 msgctxt "@label:listbox"
 msgid "Profile"
 msgstr "परिचयः"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+#: src/kruiser/qml/components/LinkHandlingRules.qml:950
 msgctxt "@option:check"
 msgid "Enabled"
 msgstr "सक्रियम्"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+#: src/kruiser/qml/components/LinkHandlingRules.qml:963
 msgctxt "@title:window"
 msgid "Remove automatic browser selection rule?"
 msgstr "स्वचालित-विचरक-चयन-नियमम् अपसारयेत्?"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+#: src/kruiser/qml/components/LinkHandlingRules.qml:967
 msgctxt "@info"
 msgid "This automatic browser selection rule will be permanently removed."
 msgstr "एषः स्वचालित-विचरक-चयन-नियमः स्थायिरूपेण अपसार्यते।"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+#: src/kruiser/qml/components/LinkHandlingRules.qml:987
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "निरस्तं कुरु"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:207
+#: src/kruiser/qml/components/PersistenceOptions.qml:221
 msgctxt "@option:check"
 msgid "Always open links with %1"
 msgstr "सदा %1 द्वारा सूत्राणि उद्घाटय"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:214
+#: src/kruiser/qml/components/PersistenceOptions.qml:228
 msgctxt "@info:accessible"
 msgid "Always use %1 for future links"
 msgstr "भाविसूत्रेषु सदा %1 प्रयुज्यताम्"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:251
+#: src/kruiser/qml/components/PersistenceOptions.qml:246
+msgctxt "@option:check"
+msgid "Always open links from %1 with %2"
+msgstr "सदा %1 इत्यस्य सूत्राणि %2 द्वारा उद्घाटय"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:296
 msgctxt "@option:check"
 msgid "Always use the %1 profile to open links with %2"
 msgstr "%2 द्वारा सूत्राणि उद्घाटयितुं सदा %1 परिचयं प्रयुज्यताम्"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:259
+#: src/kruiser/qml/components/PersistenceOptions.qml:304
 msgctxt "@info:accessible"
 msgid "Always open links with %2 using the %1 profile"
 msgstr "सदा %1 परिचयेन %2 मध्ये सूत्राणि उद्घाटय"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:325
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links from %2 with %3"
+msgstr "%2 इत्यस्य सूत्राणि %3 द्वारा उद्घाटयितुं सदा %1 परिचयं प्रयुज्यताम्"
 
 #: src/kruiser/qml/components/ProfileDelegate.qml:31
 msgctxt "@info:accessible"

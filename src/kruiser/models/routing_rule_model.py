@@ -51,6 +51,7 @@ class RoutingRuleListModel(QAbstractListModel):
     matchingRuleChanged = Signal()
     automaticRoutingEnabledChanged = Signal()
     browserOptionsChanged = Signal()
+    rulesChanged = Signal()
 
     _ROLE_NAMES: ClassVar[dict[int, QByteArray]] = {
         int(_RoutingRuleRole.Pattern): QByteArray(b"pattern"),
@@ -426,6 +427,19 @@ class RoutingRuleListModel(QAbstractListModel):
         self._set_error("")
         return True
 
+    def replace_rules(self, rules: tuple[RoutingRule, ...]) -> None:
+        if rules == tuple(self._rules):
+            return
+        count_changed = len(rules) != len(self._rules)
+        self.beginResetModel()
+        self._rules = list(rules)
+        self.endResetModel()
+        if count_changed:
+            self.countChanged.emit()
+        self._reset_matching_rule_start()
+        self._update_matching_rule()
+        self.rulesChanged.emit()
+
     @Slot(str, str, str, str, bool, result=bool)
     def addRule(
         self,
@@ -451,6 +465,7 @@ class RoutingRuleListModel(QAbstractListModel):
         self.countChanged.emit()
         self._reset_matching_rule_start()
         self._update_matching_rule()
+        self.rulesChanged.emit()
         return True
 
     @Slot(int, str, str, str, str, bool, result=bool)
@@ -480,6 +495,7 @@ class RoutingRuleListModel(QAbstractListModel):
         self.dataChanged.emit(index, index, list(self._ROLE_NAMES))
         self._reset_matching_rule_start()
         self._update_matching_rule()
+        self.rulesChanged.emit()
         return True
 
     @Slot(int, bool, result=bool)
@@ -506,6 +522,7 @@ class RoutingRuleListModel(QAbstractListModel):
         )
         self._reset_matching_rule_start()
         self._update_matching_rule()
+        self.rulesChanged.emit()
         return True
 
     @Slot(int)
@@ -523,6 +540,7 @@ class RoutingRuleListModel(QAbstractListModel):
         self.countChanged.emit()
         self._reset_matching_rule_start()
         self._update_matching_rule()
+        self.rulesChanged.emit()
 
     @Slot(int, int)
     def moveRule(self, row: int, destination: int) -> None:
@@ -550,3 +568,4 @@ class RoutingRuleListModel(QAbstractListModel):
         self.endMoveRows()
         self._reset_matching_rule_start()
         self._update_matching_rule()
+        self.rulesChanged.emit()

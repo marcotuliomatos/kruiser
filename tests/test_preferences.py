@@ -4,16 +4,41 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from PySide6.QtCore import QSettings
 
 from kruiser.domain import Browser, Profile
+from kruiser.fast_startup import file_sha256
 from kruiser.preferences import Preferences
 from kruiser.routing import ProfileSelection, RoutingRule
 
 
 class RoutingRulePreferencesTests(unittest.TestCase):
+    @staticmethod
+    def _fast_browser(directory: Path) -> Browser:
+        profile_path = directory / "chromium" / "Default"
+        profile_path.mkdir(parents=True)
+        desktop_path = directory / "chromium.desktop"
+        desktop_path.write_text("[Desktop Entry]\nName=Browser\n")
+        return Browser(
+            id="browser.desktop",
+            display_name="Browser",
+            icon_name="browser",
+            provider_type="chromium",
+            command_prefix=("/usr/bin/browser",),
+            profiles=(
+                Profile(
+                    id="Default",
+                    display_name="Default",
+                    directory_name="Default",
+                    absolute_path=profile_path,
+                ),
+            ),
+            desktop_entry_path=desktop_path,
+            desktop_entry_sha256=file_sha256(desktop_path),
+        )
+
     def test_version_one_rules_are_migrated_in_memory(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "kruiserrc"
@@ -123,6 +148,104 @@ class RoutingRulePreferencesTests(unittest.TestCase):
                 preferences.save_routing_rules(())
 
         invalidate.assert_called_once_with()
+
+    def test_saving_rule_immediately_refreshes_known_fast_state(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            preferences = Preferences(root / "kruiserrc")
+            preferences._fast_startup_enabled = True
+            browser = self._fast_browser(root)
+
+            with patch("kruiser.preferences.write_fast_state") as write:
+                preferences.refresh_fast_startup_state((browser,))
+                write.reset_mock()
+
+                rule = RoutingRule(
+                    "*.example.com/*",
+                    browser.id,
+                    profile_id="Default",
+                )
+                error = preferences.save_routing_rules((rule,))
+
+            self.assertIsNone(error)
+            write.assert_called_once()
+            state = write.call_args.args[0]
+            self.assertIsNotNone(state["rules"][0]["target"])
+
+    def test_clearing_profile_immediately_refreshes_known_fast_state(
+        self,
+    ) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            preferences = Preferences(root / "kruiserrc")
+            preferences._fast_startup_enabled = True
+            browser = self._fast_browser(root)
+            rule = RoutingRule("*.example.com/*", browser.id)
+            preferences._settings.setValue(
+                "Profiles/browser.desktop", "Default"
+            )
+            preferences._settings.setValue(
+                "RoutingRules/rules",
+                preferences._serialize_routing_rules((rule,)),
+            )
+            preferences._settings.sync()
+
+            with patch("kruiser.preferences.write_fast_state") as write:
+                preferences.refresh_fast_startup_state((browser,))
+                write.reset_mock()
+
+                error = preferences.clear_default_profile(browser.id)
+
+            self.assertIsNone(error)
+            write.assert_called_once()
+            state = write.call_args.args[0]
+            self.assertIsNone(state["rules"][0]["target"])
+
+    def test_failed_save_does_not_rebuild_fast_state(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            preferences = Preferences(root / "kruiserrc")
+            preferences._fast_startup_enabled = True
+            preferences._fast_startup_browsers = (
+                self._fast_browser(root),
+            )
+            settings = Mock()
+            settings.status.return_value = QSettings.Status.AccessError
+            preferences._settings = settings
+
+            with (
+                patch("kruiser.preferences.invalidate_fast_state"),
+                patch("kruiser.preferences.write_fast_state") as write,
+            ):
+                error = preferences.save_routing_rules(())
+
+            self.assertIsNotNone(error)
+            write.assert_not_called()
+
+    def test_launch_preferences_save_defaults_and_rules_together(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "kruiserrc"
+            preferences = Preferences(path)
+            rule = RoutingRule("*.example.com/*", "browser.desktop")
+
+            error = preferences.save_launch_preferences(
+                "browser.desktop",
+                "Profile 1",
+                save_browser=True,
+                save_profile=True,
+                routing_rules=(rule,),
+            )
+            restored = Preferences(path)
+
+            self.assertIsNone(error)
+            self.assertEqual(
+                restored.default_browser_id(), "browser.desktop"
+            )
+            self.assertEqual(
+                restored.default_profile_id("browser.desktop"),
+                "Profile 1",
+            )
+            self.assertEqual(restored.routing_rules(), (rule,))
 
 
 if __name__ == "__main__":

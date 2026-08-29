@@ -11,11 +11,25 @@ from PySide6.QtCore import (
     Slot,
 )
 
-from kruiser.domain import Browser, Profile, default_profile
+from kruiser.domain import (
+    Browser,
+    Profile,
+    default_profile,
+    profile_has_id,
+)
+from kruiser.domains import DomainResolver, DomainRuleScope
 from kruiser.i18n import _
 from kruiser.launcher import Launcher, LaunchError, build_launch_command
-from kruiser.models import BrowserListModel, ProfileListModel
+from kruiser.models import (
+    BrowserListModel,
+    ProfileListModel,
+    RoutingRuleListModel,
+)
 from kruiser.preferences import Preferences
+from kruiser.routing import (
+    find_enabled_domain_rule,
+    reconcile_domain_rule,
+)
 from kruiser.validation import (
     UrlValidationError,
     encoded_url,
@@ -51,6 +65,8 @@ class Controller(QObject):
         launcher: Launcher,
         preferences: Preferences | None = None,
         *,
+        routing_rule_model: RoutingRuleListModel | None = None,
+        domain_resolver: DomainResolver | None = None,
         initial_error: str = "",
         initial_warning: str = "",
         parent: QObject | None = None,
@@ -64,10 +80,16 @@ class Controller(QObject):
         self._profile_selection = profile_selection
         self._launcher = launcher
         self._preferences = preferences
+        self._routing_rule_model = routing_rule_model
+        self._domain_resolver = domain_resolver
+        self._domain_scope = self._resolve_domain_scope(validated_url)
         self._error_message = initial_error
         self._warning_message = initial_warning
         self._make_browser_default = False
         self._make_profile_default = False
+        self._make_domain_browser_rule = False
+        self._make_domain_profile_rule = False
+        self._domain_options_dirty = False
 
         for owned in (
             browser_model,
@@ -77,6 +99,10 @@ class Controller(QObject):
         ):
             owned.setParent(self)
         profile_model.modelAboutToBeReset.connect(profile_selection.clear)
+        if routing_rule_model is not None:
+            routing_rule_model.rulesChanged.connect(
+                self._routing_rules_changed
+            )
 
     @Property(str, notify=urlChanged)
     def url(self) -> str:
@@ -92,6 +118,13 @@ class Controller(QObject):
             ""
             if self._validated_url is None
             else encoded_url(self._validated_url)
+        )
+
+    @Property(str, notify=urlChanged)
+    def linkDomain(self) -> str:
+        return (
+            "" if self._domain_scope is None
+            else self._domain_scope.display_domain
         )
 
     @Property(str, notify=errorMessageChanged)
@@ -127,6 +160,103 @@ class Controller(QObject):
             return
         self._make_profile_default = enabled
         self.persistenceOptionsChanged.emit()
+
+    @Property(bool, notify=persistenceOptionsChanged)
+    def makeDomainBrowserRule(self) -> bool:
+        return self._make_domain_browser_rule
+
+    @makeDomainBrowserRule.setter
+    def makeDomainBrowserRule(self, enabled: bool) -> None:
+        profile_enabled = self._make_domain_profile_rule and enabled
+        if (
+            enabled == self._make_domain_browser_rule
+            and profile_enabled == self._make_domain_profile_rule
+        ):
+            return
+        self._make_domain_browser_rule = enabled
+        self._make_domain_profile_rule = profile_enabled
+        self._domain_options_dirty = True
+        self.persistenceOptionsChanged.emit()
+
+    @Property(bool, notify=persistenceOptionsChanged)
+    def makeDomainProfileRule(self) -> bool:
+        return self._make_domain_profile_rule
+
+    @makeDomainProfileRule.setter
+    def makeDomainProfileRule(self, enabled: bool) -> None:
+        effective_enabled = enabled and self._make_domain_browser_rule
+        if effective_enabled == self._make_domain_profile_rule:
+            return
+        self._make_domain_profile_rule = effective_enabled
+        self._domain_options_dirty = True
+        self.persistenceOptionsChanged.emit()
+
+    def _resolve_domain_scope(
+        self, url: QUrl | None
+    ) -> DomainRuleScope | None:
+        if self._domain_resolver is None:
+            return None
+        return self._domain_resolver.scope_for_url(url)
+
+    def _current_browser(self) -> Browser | None:
+        if (browser := self._profile_model.current_browser) is not None:
+            return browser
+        browser_index = self._browser_selection.currentIndex()
+        if not browser_index.isValid():
+            return None
+        return self._browser_model.browser_at(browser_index.row())
+
+    def _current_profile(self) -> Profile | None:
+        profile_index = self._profile_selection.currentIndex()
+        if not profile_index.isValid():
+            return None
+        return self._profile_model.profile_at(profile_index.row())
+
+    def _set_domain_options(
+        self,
+        browser_enabled: bool,
+        profile_enabled: bool,
+        *,
+        dirty: bool,
+    ) -> None:
+        profile_enabled = profile_enabled and browser_enabled
+        changed = (
+            browser_enabled != self._make_domain_browser_rule
+            or profile_enabled != self._make_domain_profile_rule
+        )
+        self._make_domain_browser_rule = browser_enabled
+        self._make_domain_profile_rule = profile_enabled
+        self._domain_options_dirty = dirty
+        if changed:
+            self.persistenceOptionsChanged.emit()
+
+    def _restore_domain_options(self) -> None:
+        if self._domain_options_dirty:
+            return
+        scope = self._domain_scope
+        model = self._routing_rule_model
+        browser = self._current_browser()
+        if scope is None or model is None or browser is None:
+            self._set_domain_options(False, False, dirty=False)
+            return
+
+        found = find_enabled_domain_rule(model.rules, scope.pattern)
+        rule = None if found is None else found[1]
+        browser_enabled = (
+            rule is not None and rule.browser_id == browser.id
+        )
+        profile = self._current_profile()
+        profile_enabled = (
+            browser_enabled
+            and profile is not None
+            and profile_has_id(profile, rule.profile_id)
+        )
+        self._set_domain_options(
+            browser_enabled, profile_enabled, dirty=False
+        )
+
+    def _routing_rules_changed(self) -> None:
+        self._restore_domain_options()
 
     def _set_error(self, message: str) -> None:
         if message == self._error_message:
@@ -169,6 +299,9 @@ class Controller(QObject):
 
         self._raw_url = candidate
         self._validated_url = validated_url
+        self._domain_scope = self._resolve_domain_scope(validated_url)
+        self._domain_options_dirty = False
+        self._restore_domain_options()
         self._set_error("")
         self.urlChanged.emit()
         return ""
@@ -186,15 +319,21 @@ class Controller(QObject):
         return True
 
     def select_browser_row(self, row: int) -> bool:
-        return self._select_row(
+        selected = self._select_row(
             self._browser_selection, self._browser_model, row
         )
+        if selected:
+            self._restore_domain_options()
+        return selected
 
     @Slot(int, result=bool)
     def selectProfile(self, row: int) -> bool:
-        return self._select_row(
+        selected = self._select_row(
             self._profile_selection, self._profile_model, row
         )
+        if selected:
+            self._restore_domain_options()
+        return selected
 
     def select_route(
         self, route: tuple[Browser, Profile | None] | None
@@ -203,6 +342,7 @@ class Controller(QObject):
         self._profile_selection.clear()
         self.makeBrowserDefault = False
         self.makeProfileDefault = False
+        self._set_domain_options(False, False, dirty=False)
         if route is None:
             return False
 
@@ -222,9 +362,11 @@ class Controller(QObject):
             browser_row is None
             or not self._profile_model.choose_browser_id(browser.id)
         ):
+            self._restore_domain_options()
             return False
 
         if profile is None and len(browser.profiles) > 1:
+            self._restore_domain_options()
             return True
 
         profile_row = next(
@@ -242,8 +384,10 @@ class Controller(QObject):
             None,
         )
         if profile_row is None or not self.selectProfile(profile_row):
+            self._restore_domain_options()
             return False
         self.select_browser_row(browser_row)
+        self._restore_domain_options()
         return False
 
     def synchronize_route_selection(
@@ -313,15 +457,39 @@ class Controller(QObject):
             return False
         browser, profile = selected
         if self._preferences is not None:
-            preference_error = self._preferences.save_defaults(
+            routing_rules = None
+            if (
+                self._domain_options_dirty
+                and self._domain_scope is not None
+                and self._routing_rule_model is not None
+            ):
+                updated_rules = reconcile_domain_rule(
+                    self._routing_rule_model.rules,
+                    self._domain_scope.pattern,
+                    browser.id,
+                    (
+                        profile.id
+                        if self._make_domain_profile_rule
+                        else None
+                    ),
+                    enabled=self._make_domain_browser_rule,
+                )
+                if updated_rules != self._routing_rule_model.rules:
+                    routing_rules = updated_rules
+
+            preference_error = self._preferences.save_launch_preferences(
                 browser.id,
                 profile.id,
                 save_browser=self._make_browser_default,
                 save_profile=self._make_profile_default,
+                routing_rules=routing_rules,
             )
             if preference_error is not None:
                 self._set_error(preference_error)
                 return False
+            if routing_rules is not None:
+                self._routing_rule_model.replace_rules(routing_rules)
+            self._domain_options_dirty = False
             self._browser_model.record_saved_defaults(
                 browser.id,
                 profile.id,
@@ -351,16 +519,20 @@ class Controller(QObject):
             return False
         if self._profile_model.current_browser_id != previous_browser_id:
             self.makeProfileDefault = False
+            self._domain_options_dirty = False
         self._profile_selection.clear()
 
         if self._browser_model.opens_profile_page(row):
             self._browser_selection.clear()
+            self._restore_domain_options()
             return True
 
         profile_row = self._profile_model.saved_or_only_profile_row()
         if profile_row is None or not self.selectProfile(profile_row):
+            self._restore_domain_options()
             return False
         self.select_browser_row(row)
+        self._restore_domain_options()
         return False
 
     @Slot(int, int, result=bool)

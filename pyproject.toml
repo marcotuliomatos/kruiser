@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kruiser"
+version = "0.1.0"
+description = "A KDE-native browser and profile chooser"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Marco Matos", email = "pessoal@marcomatos.com.br"},
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications :: KDE",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Internet :: WWW/HTTP :: Browsers",
+]
+dependencies = [
+    "publicsuffixlist>=1.0.2.20260821",
+]
+
+[project.urls]
+Homepage = "https://github.com/marcotuliomatos/kruiser"
+Issues = "https://github.com/marcotuliomatos/kruiser/issues"
+
+[project.scripts]
+kruiser = "kruiser.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kruiser"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/LICENSE",
+    "/Messages.sh",
+    "/README.md",
+    "/hatch_build.py",
+    "/io.github.marcotuliomatos.kruiser.desktop.in",
+    "/io.github.marcotuliomatos.kruiser.metainfo.xml.in",
+    "/po",
+    "/pyproject.toml",
+    "/src/kruiser",
+    "/tests",
+]
+
+[tool.hatch.build.hooks.custom]
+path = "hatch_build.py"

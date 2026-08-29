@@ -5,6 +5,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import QtQuick.Window
 import org.kde.config as KConfig
+import org.kde.ki18n
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.formcard as FormCard
 import "components" as Components
@@ -18,8 +19,11 @@ Kirigami.ApplicationWindow {
     required property var routingRuleModel
     required property var browserSelection
     required property var profileSelection
-    required property var translations
     required property var aboutData
+
+    readonly property KI18nContext translations: KI18nContext {
+        translationDomain: "kruiser"
+    }
 
     readonly property string openTitle: controller.url.length > 0
         ? translations.i18nc("@title", "Open %1", controller.url)
@@ -530,14 +534,24 @@ Kirigami.ApplicationWindow {
                     profileVisible: root.footerProfilePageActive
                         && root.controller.canPersistDefaults
                         && root.profileSelection.hasSelection
+                    domainVisible: root.controller.linkDomain.length > 0
                     browserName: root.selectedBrowserName
                     profileName: root.selectedProfileName
+                    domainName: root.controller.linkDomain
                     browserChecked: root.controller.makeBrowserDefault
                     profileChecked: root.controller.makeProfileDefault
+                    domainBrowserChecked:
+                        root.controller.makeDomainBrowserRule
+                    domainProfileChecked:
+                        root.controller.makeDomainProfileRule
                     onBrowserToggled: checked =>
                         root.controller.makeBrowserDefault = checked
                     onProfileToggled: checked =>
                         root.controller.makeProfileDefault = checked
+                    onDomainBrowserToggled: checked =>
+                        root.controller.makeDomainBrowserRule = checked
+                    onDomainProfileToggled: checked =>
+                        root.controller.makeDomainProfileRule = checked
                     onContentRevealStarted: {
                         if (root.profileNavigationPending) {
                             root.profileFooterSpaceReady = true
@@ -1012,7 +1026,6 @@ Kirigami.ApplicationWindow {
                         readonly property real scrollBarReserve:
                             browserScrollBar.visible
                                 ? browserScrollBar.width
-                                    + Kirigami.Units.smallSpacing
                                 : 0
 
                         function activateCurrentBrowser() {

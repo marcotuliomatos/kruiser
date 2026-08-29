@@ -27,6 +27,7 @@ class Preferences:
         self._browser_order_read_failed = False
         self._routing_rules_read_failed = False
         self._fast_startup_enabled = path is None
+        self._fast_startup_browsers: tuple[Browser, ...] | None = None
         if path is None:
             self._settings = QSettings()
             self.path = Path(self._settings.fileName())
@@ -45,6 +46,8 @@ class Preferences:
     ) -> None:
         if not self._fast_startup_enabled:
             return
+        browser_snapshot = tuple(browsers)
+        self._fast_startup_browsers = browser_snapshot
         self._settings.sync()
         if self._settings.status() != QSettings.Status.NoError:
             self._invalidate_fast_startup_state()
@@ -63,11 +66,15 @@ class Preferences:
         write_fast_state(
             build_fast_state(
                 rules=rules,
-                browsers=browsers,
+                browsers=browser_snapshot,
                 default_browser_id=default_browser_id,
                 default_profile_ids=default_profile_ids,
             )
         )
+
+    def _refresh_known_fast_startup_state(self) -> None:
+        if self._fast_startup_browsers is not None:
+            self.refresh_fast_startup_state(self._fast_startup_browsers)
 
     def browser_order(self) -> tuple[str, ...]:
         self._browser_order_read_failed = False
@@ -210,8 +217,17 @@ class Preferences:
     def save_routing_rules(
         self, rules: tuple[RoutingRule, ...]
     ) -> str | None:
-        self._invalidate_fast_startup_state()
-        serialized = json.dumps(
+        return self.save_launch_preferences(
+            "",
+            "",
+            save_browser=False,
+            save_profile=False,
+            routing_rules=rules,
+        )
+
+    @staticmethod
+    def _serialize_routing_rules(rules: tuple[RoutingRule, ...]) -> str:
+        return json.dumps(
             {
                 "version": _ROUTING_RULES_VERSION,
                 "rules": [
@@ -228,12 +244,6 @@ class Preferences:
             ensure_ascii=False,
             separators=(",", ":"),
         )
-        self._settings.setValue(_ROUTING_RULES_KEY, serialized)
-        self._settings.sync()
-        if self._settings.status() != QSettings.Status.NoError:
-            return _("Could not save Kruiser automatic browser selection rules.")
-        self._routing_rules_read_failed = False
-        return None
 
     def save_defaults(
         self,
@@ -243,7 +253,27 @@ class Preferences:
         save_browser: bool,
         save_profile: bool,
     ) -> str | None:
-        if not save_browser and not save_profile:
+        return self.save_launch_preferences(
+            browser_id,
+            profile_id,
+            save_browser=save_browser,
+            save_profile=save_profile,
+        )
+
+    def save_launch_preferences(
+        self,
+        browser_id: str,
+        profile_id: str,
+        *,
+        save_browser: bool,
+        save_profile: bool,
+        routing_rules: tuple[RoutingRule, ...] | None = None,
+    ) -> str | None:
+        if (
+            not save_browser
+            and not save_profile
+            and routing_rules is None
+        ):
             return None
 
         self._invalidate_fast_startup_state()
@@ -253,9 +283,21 @@ class Preferences:
             self._settings.setValue(
                 f"{_PROFILE_GROUP}/{browser_id}", profile_id
             )
+        if routing_rules is not None:
+            self._settings.setValue(
+                _ROUTING_RULES_KEY,
+                self._serialize_routing_rules(routing_rules),
+            )
         self._settings.sync()
         if self._settings.status() != QSettings.Status.NoError:
+            if routing_rules is not None:
+                return _(
+                    "Could not save Kruiser automatic browser selection rules."
+                )
             return _("Could not save Kruiser's default selection.")
+        if routing_rules is not None:
+            self._routing_rules_read_failed = False
+        self._refresh_known_fast_startup_state()
         return None
 
     def clear_default_browser(self) -> str | None:
@@ -274,4 +316,5 @@ class Preferences:
         self._settings.sync()
         if self._settings.status() != QSettings.Status.NoError:
             return _("Could not clear Kruiser's saved defaults.")
+        self._refresh_known_fast_startup_state()
         return None

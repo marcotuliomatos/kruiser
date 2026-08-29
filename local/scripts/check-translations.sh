@@ -70,7 +70,7 @@ cmp io.github.marcotuliomatos.kruiser.desktop.in \
 cmp io.github.marcotuliomatos.kruiser.metainfo.xml.in \
     "$temporary_dir/io.github.marcotuliomatos.kruiser.metainfo.xml.in"
 
-sed 's|@KDE_INSTALL_FULL_BINDIR@|/usr/bin|g' \
+sed 's|@KRUISER_EXECUTABLE@|/usr/bin/kruiser|g' \
     "$temporary_dir/io.github.marcotuliomatos.kruiser.desktop.in" \
     > "$temporary_dir/io.github.marcotuliomatos.kruiser.desktop"
 python "$script_dir/merge-translated-metadata.py" \
@@ -78,7 +78,7 @@ python "$script_dir/merge-translated-metadata.py" \
     --desktop-output "$temporary_dir/validated.desktop.in" \
     --metainfo-template io.github.marcotuliomatos.kruiser.metainfo.xml.in \
     --metainfo-output "$temporary_dir/io.github.marcotuliomatos.kruiser.metainfo.xml" \
-    --version-file src/kruiser/VERSION \
+    --pyproject pyproject.toml \
     $metadata_catalogs
 
 desktop-file-validate \

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kruiser\n"
 "Report-Msgid-Bugs-To: https://github.com/marcotuliomatos/kruiser/issues\n"
-"POT-Creation-Date: 2026-08-22 18:33-0300\n"
+"POT-Creation-Date: 2026-08-28 00:01-0300\n"
 "PO-Revision-Date: 2026-08-08 18:37-0300\n"
 "Last-Translator: Machine-generated draft <noreply@example.invalid>\n"
 "Language-Team: Khmer\n"
@@ -18,38 +18,38 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: ChatGPT GPT-5.6 Sol\n"
 
-#: src/kruiser/app.py:158
+#: src/kruiser/app.py:160
 #, python-brace-format
 msgid "Browser {number}"
 msgstr "កម្មវិធីរុករក {number}"
 
-#: src/kruiser/app.py:162
+#: src/kruiser/app.py:164
 #, python-brace-format
 msgid "Profile {number}"
 msgstr "ប្រវត្តិរូប {number}"
 
-#: src/kruiser/app.py:276
+#: src/kruiser/app.py:278
 msgid ""
 "A KDE-native browser and profile chooser that handles requests to open URLs"
 msgstr "កម្មវិធីជ្រើសកម្មវិធីរុករក និងប្រវត្តិរូបដើមរបស់ KDE ដែលដោះស្រាយសំណើបើក URL"
 
-#: src/kruiser/app.py:286
+#: src/kruiser/app.py:288
 msgid "Development"
 msgstr "ការអភិវឌ្ឍ"
 
-#: src/kruiser/app.py:312
+#: src/kruiser/app.py:314
 msgid "Choose which browser profile opens an HTTP or HTTPS link."
 msgstr "ជ្រើសប្រវត្តិរូបកម្មវិធីរុករកដែលត្រូវបើកតំណ HTTP ឬ HTTPS។"
 
-#: src/kruiser/app.py:318
+#: src/kruiser/app.py:320
 msgid "URL to open; HTTPS is assumed when the scheme is omitted"
 msgstr "URL ដែលត្រូវបើក; ប្រើ HTTPS ជាលំនាំដើមនៅពេលមិនបញ្ជាក់ scheme"
 
-#: src/kruiser/app.py:326
+#: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "បង្ហាញជម្រើសកម្មវិធីរុករកជានិច្ច"
 
-#: src/kruiser/app.py:775
+#: src/kruiser/app.py:793
 msgid "Could not discover compatible browsers."
 msgstr "មិនអាចរកឃើញកម្មវិធីរុករកដែលឆបគ្នាបានទេ។"
 
@@ -76,7 +76,7 @@ msgid ""
 "Could not read a browser's profiles. Its default profile is still available."
 msgstr "មិនអាចអានប្រវត្តិរូបរបស់កម្មវិធីរុករកបានទេ។ ប្រវត្តិរូបលំនាំដើមរបស់វានៅតែអាចប្រើបាន។"
 
-#: src/kruiser/controller.py:288
+#: src/kruiser/controller.py:432
 msgid "Could not prepare the browser command."
 msgstr "មិនអាចរៀបចំពាក្យបញ្ជាកម្មវិធីរុករកបានទេ។"
 
@@ -84,31 +84,31 @@ msgstr "មិនអាចរៀបចំពាក្យបញ្ជាកម្
 msgid "Default"
 msgstr "លំនាំដើម"
 
-#: src/kruiser/models/routing_rule_model.py:367
+#: src/kruiser/models/routing_rule_model.py:368
 msgid "Enter a URL pattern."
 msgstr "បញ្ចូលលំនាំ URL។"
 
-#: src/kruiser/models/routing_rule_model.py:372
+#: src/kruiser/models/routing_rule_model.py:373
 msgid "Select an available browser."
 msgstr "ជ្រើសកម្មវិធីរុករកដែលមាន។"
 
-#: src/kruiser/models/routing_rule_model.py:379
+#: src/kruiser/models/routing_rule_model.py:380
 msgid "Select how Kruiser should choose a profile."
 msgstr "ជ្រើសរើសរបៀបដែល Kruiser គួរជ្រើសរើសប្រវត្តិរូប។"
 
-#: src/kruiser/models/routing_rule_model.py:385
+#: src/kruiser/models/routing_rule_model.py:386
 msgid "Select an available browser profile."
 msgstr "ជ្រើសប្រវត្តិរូបកម្មវិធីរុករកដែលមាន។"
 
-#: src/kruiser/models/routing_rule_model.py:393
+#: src/kruiser/models/routing_rule_model.py:394
 msgid "This browser has no internal default profile."
 msgstr "កម្មវិធីរុករកនេះមិនមានប្រវត្តិរូបលំនាំដើមខាងក្នុងទេ។"
 
-#: src/kruiser/models/routing_rule_model.py:402
+#: src/kruiser/models/routing_rule_model.py:403
 msgid "This browser's most recently used profile is unavailable."
 msgstr "ប្រវត្តិរូបដែលបានប្រើថ្មីៗបំផុតរបស់កម្មវិធីរុករកនេះមិនអាចប្រើបានទេ។"
 
-#: src/kruiser/models/routing_rule_model.py:420
+#: src/kruiser/models/routing_rule_model.py:421
 msgid "Kruiser settings are unavailable."
 msgstr "ការកំណត់ Kruiser មិនមានទេ។"
 
@@ -120,15 +120,15 @@ msgstr "មិនអាចរក្សាទុកលំដាប់កម្ម
 msgid "Could not read Kruiser settings."
 msgstr "មិនអាចអានការកំណត់ Kruiser បានទេ។"
 
-#: src/kruiser/preferences.py:234
+#: src/kruiser/preferences.py:288
 msgid "Could not save Kruiser automatic browser selection rules."
 msgstr "មិនអាចរក្សាទុកច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិរបស់ Kruiser បានទេ។"
 
-#: src/kruiser/preferences.py:258
+#: src/kruiser/preferences.py:290
 msgid "Could not save Kruiser's default selection."
 msgstr "មិនអាចរក្សាទុកជម្រើសលំនាំដើមរបស់ Kruiser បានទេ។"
 
-#: src/kruiser/preferences.py:276
+#: src/kruiser/preferences.py:310
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "មិនអាចសម្អាតលំនាំដើមដែល Kruiser បានរក្សាទុកបានទេ។"
 
@@ -157,7 +157,11 @@ msgid ""
 "its most recently used profile, %3.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាដោយស្វ័យប្រវត្តិក្នុង %2 ដោយប្រើប្រវត្តិរូបដែលបានប្រើថ្មីៗបំផុត %3។\n\nចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
+msgstr ""
+"តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាដោយស្វ័យប្រវត្តិក្នុង %2 "
+"ដោយប្រើប្រវត្តិរូបដែលបានប្រើថ្មីៗបំផុត %3។\n"
+"\n"
+"ចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
 
 #: src/kruiser/qml/Main.qml:84
 msgctxt "@info:tooltip"
@@ -166,7 +170,11 @@ msgid ""
 "the %3 profile set as default in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាដោយស្វ័យប្រវត្តិក្នុង %2 ដោយប្រើប្រវត្តិរូប %3 ដែលបានកំណត់ជាលំនាំដើមក្នុង Kruiser។\n\nចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
+msgstr ""
+"តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាដោយស្វ័យប្រវត្តិក្នុង %2 ដោយប្រើប្រវត្តិរូប %3 "
+"ដែលបានកំណត់ជាលំនាំដើមក្នុង Kruiser។\n"
+"\n"
+"ចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
 
 #: src/kruiser/qml/Main.qml:94
 msgctxt "@info:tooltip"
@@ -175,7 +183,11 @@ msgid ""
 "profile because no available default profile is set in Kruiser.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាក្នុង %2 បន្ទាប់ពីអ្នកជ្រើសរើសប្រវត្តិរូប ព្រោះគ្មានប្រវត្តិរូបលំនាំដើមដែលអាចប្រើបានត្រូវបានកំណត់ក្នុង Kruiser ទេ។\n\nចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
+msgstr ""
+"តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាក្នុង %2 បន្ទាប់ពីអ្នកជ្រើសរើសប្រវត្តិរូប "
+"ព្រោះគ្មានប្រវត្តិរូបលំនាំដើមដែលអាចប្រើបានត្រូវបានកំណត់ក្នុង Kruiser ទេ។\n"
+"\n"
+"ចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
 
 #: src/kruiser/qml/Main.qml:102
 msgctxt "@info:tooltip"
@@ -196,7 +208,11 @@ msgid ""
 "its own default profile.\n"
 "\n"
 "Click to view or edit the rule."
-msgstr "តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាដោយស្វ័យប្រវត្តិក្នុង %2 ដោយប្រើប្រវត្តិរូបលំនាំដើមផ្ទាល់របស់កម្មវិធីរុករក។\n\nចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
+msgstr ""
+"តំណនេះត្រូវនឹងច្បាប់ #%1។ Kruiser នឹងបើកវាដោយស្វ័យប្រវត្តិក្នុង %2 "
+"ដោយប្រើប្រវត្តិរូបលំនាំដើមផ្ទាល់របស់កម្មវិធីរុករក។\n"
+"\n"
+"ចុចដើម្បីមើល ឬកែសម្រួលច្បាប់។"
 
 #: src/kruiser/qml/Main.qml:120
 msgctxt "@info:tooltip"
@@ -281,69 +297,69 @@ msgctxt "@label:textbox"
 msgid "URL"
 msgstr "URL"
 
-#: src/kruiser/qml/Main.qml:597
+#: src/kruiser/qml/Main.qml:607
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser profile"
 msgstr "បើកតំណដោយប្រើប្រវត្តិរូបកម្មវិធីរុករកដែលបានជ្រើស"
 
-#: src/kruiser/qml/Main.qml:601
+#: src/kruiser/qml/Main.qml:611
 msgctxt "@info:accessible"
 msgid "Open the link with the selected browser"
 msgstr "បើកតំណដោយប្រើកម្មវិធីរុករកដែលបានជ្រើស"
 
-#: src/kruiser/qml/Main.qml:610
+#: src/kruiser/qml/Main.qml:620
 msgctxt "@info:accessible"
 msgid "Close Kruiser without opening the link"
 msgstr "បិទ Kruiser ដោយមិនបើកតំណ"
 
-#: src/kruiser/qml/Main.qml:934
+#: src/kruiser/qml/Main.qml:944
 msgctxt "@title"
 msgid "Choose a browser to open the link above"
 msgstr "ជ្រើសកម្មវិធីរុករកដើម្បីបើកតំណខាងលើ"
 
-#: src/kruiser/qml/Main.qml:965 src/kruiser/qml/Main.qml:1261
+#: src/kruiser/qml/Main.qml:975 src/kruiser/qml/Main.qml:1271
 msgctxt "@info:accessible"
 msgid "Error"
 msgstr "កំហុស"
 
-#: src/kruiser/qml/Main.qml:1002
+#: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
 msgid "Loading browsers…"
 msgstr "កំពុងផ្ទុកកម្មវិធីរុករក…"
 
-#: src/kruiser/qml/Main.qml:1138
+#: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
 msgid "No compatible browsers found"
 msgstr "រកមិនឃើញកម្មវិធីរុករកដែលត្រូវគ្នា"
 
-#: src/kruiser/qml/Main.qml:1141
+#: src/kruiser/qml/Main.qml:1151
 msgctxt "@info:placeholder"
 msgid "No link to open"
 msgstr "គ្មានតំណសម្រាប់បើក"
 
-#: src/kruiser/qml/Main.qml:1146
+#: src/kruiser/qml/Main.qml:1156
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "ដំឡើង ឬចុះឈ្មោះកម្មវិធីរុករកដែលអាចដោះស្រាយតំណ HTTP ឬ HTTPS។"
 
-#: src/kruiser/qml/Main.qml:1150
+#: src/kruiser/qml/Main.qml:1160
 msgctxt "@info"
 msgid "Start Kruiser with one HTTP or HTTPS link."
 msgstr "ចាប់ផ្ដើម Kruiser ជាមួយតំណ HTTP ឬ HTTPS មួយ។"
 
-#: src/kruiser/qml/Main.qml:1170
+#: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"
 msgid "Select a profile to open the link above with %1"
 msgstr "ជ្រើសប្រវត្តិរូបដើម្បីបើកតំណខាងលើជាមួយ %1"
 
-#: src/kruiser/qml/Main.qml:1225
+#: src/kruiser/qml/Main.qml:1235
 #: src/kruiser/qml/components/BrowserDelegate.qml:144
 msgctxt "@label"
 msgid "%1 profile"
 msgid_plural "%1 profiles"
 msgstr[0] "%1 ប្រវត្តិរូប"
 
-#: src/kruiser/qml/Main.qml:1239
+#: src/kruiser/qml/Main.qml:1249
 #: src/kruiser/qml/components/BrowserDelegate.qml:156
 msgctxt "@label:badge"
 msgid "Default browser"
@@ -375,23 +391,23 @@ msgctxt "@label:badge"
 msgid "Default profile: %1"
 msgstr "ប្រវត្តិរូបលំនាំដើម៖ %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:36
+#: src/kruiser/qml/components/LinkHandlingRules.qml:33
 msgctxt "@title"
 msgid "Automatic browser selection"
 msgstr "ការជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:41
-#: src/kruiser/qml/components/LinkHandlingRules.qml:253
+#: src/kruiser/qml/components/LinkHandlingRules.qml:38
+#: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
 msgid "Add rule…"
 msgstr "បន្ថែមច្បាប់…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:160
+#: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
 msgid "Rules for opening links automatically"
 msgstr "ច្បាប់សម្រាប់ការបើកតំណដោយស្វ័យប្រវត្តិ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:170
+#: src/kruiser/qml/components/LinkHandlingRules.qml:114
 msgctxt "@info"
 msgid ""
 "Links that match a rule open automatically in the selected browser, "
@@ -400,22 +416,22 @@ msgstr ""
 "តំណដែលត្រូវនឹងច្បាប់ត្រូវបានបើកដោយស្វ័យប្រវត្តិក្នុងកម្មវិធីរុករកដែលបានជ្រើស "
 "ដោយអាចប្រើប្រវត្តិរូបដែលបានជ្រើស។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:185
+#: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
 msgid "Loading browsers and profiles…"
 msgstr "កំពុងផ្ទុកកម្មវិធីរុករក និងប្រវត្តិរូប…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:217
+#: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
 msgid "Automatic browser selection unavailable"
 msgstr "ការជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិមិនមានទេ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:220
+#: src/kruiser/qml/components/LinkHandlingRules.qml:167
 msgctxt "@info:placeholder"
 msgid "No automatic browser selection rules"
 msgstr "គ្មានច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:225
+#: src/kruiser/qml/components/LinkHandlingRules.qml:172
 msgctxt "@info"
 msgid ""
 "Kruiser settings are unavailable, so automatic browser selection rules "
@@ -423,123 +439,123 @@ msgid ""
 msgstr ""
 "ការកំណត់ Kruiser មិនមានទេ ដូច្នេះមិនអាចផ្លាស់ប្ដូរច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិបានទេ។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:230
+#: src/kruiser/qml/components/LinkHandlingRules.qml:177
 msgctxt "@info"
 msgid "Add a rule to open matching links with a specific browser and profile."
 msgstr "បន្ថែមច្បាប់ដើម្បីបើកតំណដែលត្រូវគ្នាជាមួយកម្មវិធីរុករក និងប្រវត្តិរូបជាក់លាក់។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:234
+#: src/kruiser/qml/components/LinkHandlingRules.qml:181
 msgctxt "@info"
 msgid "Install or register a compatible browser before adding rules."
 msgstr "ដំឡើង ឬចុះឈ្មោះកម្មវិធីរុករកដែលត្រូវគ្នាមុនពេលបន្ថែមច្បាប់។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:334
+#: src/kruiser/qml/components/LinkHandlingRules.qml:287
 msgctxt "@info"
 msgid "Open with %1 using the %2 profile"
 msgstr "បើកជាមួយ %1 ដោយប្រើប្រវត្តិរូប %2"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:341
+#: src/kruiser/qml/components/LinkHandlingRules.qml:294
 msgctxt "@info"
 msgid "Open with %1 and always ask which profile to use"
 msgstr "បើកជាមួយ %1 ហើយសួរជានិច្ចថាត្រូវប្រើប្រវត្តិរូបណា"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:347
+#: src/kruiser/qml/components/LinkHandlingRules.qml:300
 msgctxt "@info"
 msgid "Open with %1 and ask when more than one profile is available"
 msgstr "បើកជាមួយ %1 ហើយសួរនៅពេលមានប្រវត្តិរូបច្រើនជាងមួយ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:353
+#: src/kruiser/qml/components/LinkHandlingRules.qml:306
 msgctxt "@info"
 msgid "Open with %1 using its most recently used profile"
 msgstr "បើកជាមួយ %1 ដោយប្រើប្រវត្តិរូបដែលបានប្រើថ្មីៗបំផុត"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:359
+#: src/kruiser/qml/components/LinkHandlingRules.qml:312
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in the browser"
 msgstr "បើកជាមួយ %1 ដោយប្រើប្រវត្តិរូបដែលបានកំណត់ជាលំនាំដើមក្នុងកម្មវិធីរុករក"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:364
+#: src/kruiser/qml/components/LinkHandlingRules.qml:317
 msgctxt "@info"
 msgid "Open with %1 using the profile set as default in Kruiser"
 msgstr "បើកជាមួយ %1 ដោយប្រើប្រវត្តិរូបដែលបានកំណត់ជាលំនាំដើមក្នុង Kruiser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:369
+#: src/kruiser/qml/components/LinkHandlingRules.qml:322
 msgctxt "@info"
 msgid "The selected browser or profile is no longer available."
 msgstr "កម្មវិធីរុករក ឬប្រវត្តិរូបដែលបានជ្រើសមិនមានទៀតទេ។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:444
+#: src/kruiser/qml/components/LinkHandlingRules.qml:397
 msgctxt "@info:tooltip"
 msgid "This rule matches the link being opened."
 msgstr "ច្បាប់នេះត្រូវនឹងតំណដែលកំពុងត្រូវបានបើក។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:467
+#: src/kruiser/qml/components/LinkHandlingRules.qml:420
 msgctxt "@option:check"
 msgid "Enable rule %1"
 msgstr "បើកច្បាប់ %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:491
+#: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
 msgid "Edit…"
 msgstr "កែ…"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:498
+#: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"
 msgid "Edit rule %1"
 msgstr "កែច្បាប់ %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:519
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1019
+#: src/kruiser/qml/components/LinkHandlingRules.qml:472
+#: src/kruiser/qml/components/LinkHandlingRules.qml:975
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "លុប"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:526
+#: src/kruiser/qml/components/LinkHandlingRules.qml:479
 msgctxt "@info:accessible"
 msgid "Remove rule %1"
 msgstr "លុបច្បាប់ %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:579
+#: src/kruiser/qml/components/LinkHandlingRules.qml:533
 msgctxt "@title:window"
 msgid "Add automatic browser selection rule"
 msgstr "បន្ថែមច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:582
+#: src/kruiser/qml/components/LinkHandlingRules.qml:536
 msgctxt "@title:window"
 msgid "Edit automatic browser selection rule"
 msgstr "កែច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:653
+#: src/kruiser/qml/components/LinkHandlingRules.qml:607
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in Kruiser"
 msgstr "ប្រវត្តិរូបដែលបានកំណត់ជាលំនាំដើមក្នុង Kruiser"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:665
+#: src/kruiser/qml/components/LinkHandlingRules.qml:619
 msgctxt "@item:inlistbox"
 msgid "Profile set as default in %1"
 msgstr "ប្រវត្តិរូបដែលបានកំណត់ជាលំនាំដើមក្នុង %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:679
+#: src/kruiser/qml/components/LinkHandlingRules.qml:633
 msgctxt "@item:inlistbox"
 msgid "%1's most recently used profile"
 msgstr "ប្រវត្តិរូបដែលបានប្រើថ្មីៗបំផុតក្នុង %1"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:692
+#: src/kruiser/qml/components/LinkHandlingRules.qml:646
 msgctxt "@item:inlistbox"
 msgid "Always ask when opening the link"
 msgstr "សួរជានិច្ចនៅពេលបើកតំណ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:703
+#: src/kruiser/qml/components/LinkHandlingRules.qml:657
 msgctxt "@item:inlistbox"
 msgid "Ask when more than one profile is available"
 msgstr "សួរនៅពេលមានប្រវត្តិរូបច្រើនជាងមួយ"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:841
+#: src/kruiser/qml/components/LinkHandlingRules.qml:795
 msgctxt "@label:textbox"
 msgid "URL pattern"
 msgstr "លំនាំ URL"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:845
+#: src/kruiser/qml/components/LinkHandlingRules.qml:799
 msgctxt "@info:whatsthis"
 msgid ""
 "Use * to match any text. In the host, *. matches zero or more domain levels "
@@ -548,60 +564,70 @@ msgstr ""
 "ប្រើ * ដើម្បីផ្គូផ្គងអត្ថបទណាមួយ។ នៅក្នុងម៉ាស៊ីន, * ។ ផ្គូផ្គងកម្រិតដែនសូន្យ ឬច្រើន ហើយ *.. "
 "ត្រូវគ្នាមួយ ឬច្រើន។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:848
+#: src/kruiser/qml/components/LinkHandlingRules.qml:802
 msgctxt "@info:placeholder"
 msgid "*://*.example.com/*"
 msgstr "*://*.example.com/*"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:863
+#: src/kruiser/qml/components/LinkHandlingRules.qml:817
 msgctxt "@label:listbox"
 msgid "Browser"
 msgstr "កម្មវិធីរុករក"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:906
+#: src/kruiser/qml/components/LinkHandlingRules.qml:862
 msgctxt "@label:listbox"
 msgid "Profile"
 msgstr "ប្រវត្តិរូប"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:994
+#: src/kruiser/qml/components/LinkHandlingRules.qml:950
 msgctxt "@option:check"
 msgid "Enabled"
 msgstr "បានបើក"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1007
+#: src/kruiser/qml/components/LinkHandlingRules.qml:963
 msgctxt "@title:window"
 msgid "Remove automatic browser selection rule?"
 msgstr "លុបច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិឬ?"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1011
+#: src/kruiser/qml/components/LinkHandlingRules.qml:967
 msgctxt "@info"
 msgid "This automatic browser selection rule will be permanently removed."
 msgstr "ច្បាប់ជ្រើសកម្មវិធីរុករកដោយស្វ័យប្រវត្តិនេះនឹងត្រូវលុបជាអចិន្ត្រៃយ៍។"
 
-#: src/kruiser/qml/components/LinkHandlingRules.qml:1031
+#: src/kruiser/qml/components/LinkHandlingRules.qml:987
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "បោះបង់"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:207
+#: src/kruiser/qml/components/PersistenceOptions.qml:221
 msgctxt "@option:check"
 msgid "Always open links with %1"
 msgstr "បើកតំណជាមួយ %1 ជានិច្ច"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:214
+#: src/kruiser/qml/components/PersistenceOptions.qml:228
 msgctxt "@info:accessible"
 msgid "Always use %1 for future links"
 msgstr "ប្រើ %1 ជានិច្ចសម្រាប់តំណនាពេលអនាគត"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:251
+#: src/kruiser/qml/components/PersistenceOptions.qml:246
+msgctxt "@option:check"
+msgid "Always open links from %1 with %2"
+msgstr "បើកតំណពី %1 ជាមួយ %2 ជានិច្ច"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:296
 msgctxt "@option:check"
 msgid "Always use the %1 profile to open links with %2"
 msgstr "ប្រើប្រវត្តិរូប %1 ជានិច្ចដើម្បីបើកតំណជាមួយ %2"
 
-#: src/kruiser/qml/components/PersistenceOptions.qml:259
+#: src/kruiser/qml/components/PersistenceOptions.qml:304
 msgctxt "@info:accessible"
 msgid "Always open links with %2 using the %1 profile"
 msgstr "បើកតំណជាមួយ %2 ជានិច្ចដោយប្រើប្រវត្តិរូប %1"
+
+#: src/kruiser/qml/components/PersistenceOptions.qml:325
+msgctxt "@option:check"
+msgid "Always use the %1 profile to open links from %2 with %3"
+msgstr "ប្រើប្រវត្តិរូប %1 ជានិច្ចដើម្បីបើកតំណពី %2 ជាមួយ %3"
 
 #: src/kruiser/qml/components/ProfileDelegate.qml:31
 msgctxt "@info:accessible"
