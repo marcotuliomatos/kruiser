@@ -251,8 +251,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Redakti ligilon…"
+msgid "Edit link..."
+msgstr "Redakti ligilon..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -271,8 +271,8 @@ msgstr "Malfermi la aplikaĵan menuon"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Aŭtomata retfoliumila elekto…"
+msgid "Automatic browser selection..."
+msgstr "Aŭtomata retfoliumila elekto..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -296,8 +296,8 @@ msgstr "Ĉiuj defaŭltoj"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Pri Kruiser…"
+msgid "About Kruiser..."
+msgstr "Pri Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -336,8 +336,8 @@ msgstr "Eraro"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Ŝargante retumilojn…"
+msgid "Loading browsers..."
+msgstr "Ŝargante retumilojn..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -413,8 +413,8 @@ msgstr "Aŭtomata retfoliumila elekto"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Aldoni regulon…"
+msgid "Add rule..."
+msgstr "Aldoni regulon..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -432,8 +432,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Ŝargante retumilojn kaj profilojn…"
+msgid "Loading browsers and profiles..."
+msgstr "Ŝargante retumilojn kaj profilojn..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -514,8 +514,8 @@ msgstr "Ŝalti regulon %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Redakti…"
+msgid "Edit..."
+msgstr "Redakti..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

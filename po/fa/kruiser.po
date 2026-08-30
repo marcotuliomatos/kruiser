@@ -244,8 +244,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "ویرایش پیوند…"
+msgid "Edit link..."
+msgstr "ویرایش پیوند..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -264,8 +264,8 @@ msgstr "باز کردن منوی برنامه"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "انتخاب خودکار مرورگر…"
+msgid "Automatic browser selection..."
+msgstr "انتخاب خودکار مرورگر..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -289,8 +289,8 @@ msgstr "همهٔ پیش‌فرض‌ها"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "دربارهٔ Kruiser…"
+msgid "About Kruiser..."
+msgstr "دربارهٔ Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -329,8 +329,8 @@ msgstr "خطا"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "در حال بارگذاری مرورگرها…"
+msgid "Loading browsers..."
+msgstr "در حال بارگذاری مرورگرها..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -404,8 +404,8 @@ msgstr "انتخاب خودکار مرورگر"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "افزودن قاعده…"
+msgid "Add rule..."
+msgstr "افزودن قاعده..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -423,8 +423,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "در حال بارگذاری مرورگرها و نمایه‌ها…"
+msgid "Loading browsers and profiles..."
+msgstr "در حال بارگذاری مرورگرها و نمایه‌ها..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -503,8 +503,8 @@ msgstr "فعال کردن قاعدهٔ %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "ویرایش…"
+msgid "Edit..."
+msgstr "ویرایش..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

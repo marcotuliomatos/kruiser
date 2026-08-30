@@ -239,8 +239,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "编辑链接…"
+msgid "Edit link..."
+msgstr "编辑链接..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -259,8 +259,8 @@ msgstr "打开应用程序菜单"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "自动浏览器选择…"
+msgid "Automatic browser selection..."
+msgstr "自动浏览器选择..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -284,8 +284,8 @@ msgstr "所有默认项"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "关于 Kruiser…"
+msgid "About Kruiser..."
+msgstr "关于 Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -324,8 +324,8 @@ msgstr "错误"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "正在加载浏览器…"
+msgid "Loading browsers..."
+msgstr "正在加载浏览器..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -399,8 +399,8 @@ msgstr "自动浏览器选择"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "添加规则…"
+msgid "Add rule..."
+msgstr "添加规则..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -416,8 +416,8 @@ msgstr "匹配规则的链接会在所选浏览器中自动打开，并可选择
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "正在加载浏览器和配置文件…"
+msgid "Loading browsers and profiles..."
+msgstr "正在加载浏览器和配置文件..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -493,8 +493,8 @@ msgstr "启用规则 %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "编辑…"
+msgid "Edit..."
+msgstr "编辑..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

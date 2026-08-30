@@ -248,8 +248,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "リンクを編集…"
+msgid "Edit link..."
+msgstr "リンクを編集..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -268,8 +268,8 @@ msgstr "アプリケーションメニューを開く"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "ブラウザーの自動選択…"
+msgid "Automatic browser selection..."
+msgstr "ブラウザーの自動選択..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -293,8 +293,8 @@ msgstr "すべての既定値"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser について…"
+msgid "About Kruiser..."
+msgstr "Kruiser について..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -333,8 +333,8 @@ msgstr "エラー"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "ブラウザーを読み込んでいます…"
+msgid "Loading browsers..."
+msgstr "ブラウザーを読み込んでいます..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -410,8 +410,8 @@ msgstr "ブラウザーの自動選択"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "ルールを追加…"
+msgid "Add rule..."
+msgstr "ルールを追加..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -429,8 +429,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "ブラウザーとプロファイルを読み込んでいます…"
+msgid "Loading browsers and profiles..."
+msgstr "ブラウザーとプロファイルを読み込んでいます..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -511,8 +511,8 @@ msgstr "ルール %1 を有効にする"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "編集…"
+msgid "Edit..."
+msgstr "編集..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

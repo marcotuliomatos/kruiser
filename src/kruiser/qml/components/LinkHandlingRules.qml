@@ -698,8 +698,6 @@ Kirigami.Page {
                             : Kirigami.Units.gridUnit * 16
                         text: String(model[browserChooser.textRole] ?? "")
                         icon.name: String(model.iconName ?? "")
-                        icon.width: Kirigami.Units.iconSizes.medium
-                        icon.height: Kirigami.Units.iconSizes.medium
                         highlighted: browserChooser.highlightedIndex === index
                     }
                     onActivated: {
@@ -744,8 +742,8 @@ Kirigami.Page {
                             spacing: Kirigami.Units.smallSpacing
 
                             ProfileAvatar {
-                                Layout.preferredWidth: Kirigami.Units.iconSizes.medium
-                                Layout.preferredHeight: Kirigami.Units.iconSizes.medium
+                                Layout.preferredWidth: profileChoiceDelegate.icon.width
+                                Layout.preferredHeight: profileChoiceDelegate.icon.height
                                 visible: !profileChoiceDelegate.noSpecificProfile
                                 displayName: profileChoiceDelegate.profileDisplayName
                                 source: profileChoiceDelegate.profileImageSource
@@ -753,8 +751,8 @@ Kirigami.Page {
                             }
 
                             Kirigami.Icon {
-                                Layout.preferredWidth: Kirigami.Units.iconSizes.medium
-                                Layout.preferredHeight: Kirigami.Units.iconSizes.medium
+                                Layout.preferredWidth: profileChoiceDelegate.icon.width
+                                Layout.preferredHeight: profileChoiceDelegate.icon.height
                                 visible: profileChoiceDelegate.noSpecificProfile
                                 source: profileChoiceDelegate.profileIconName
                                 Accessible.ignored: true

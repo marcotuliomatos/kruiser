@@ -42,7 +42,6 @@ from kruiser.domain import (
 )
 from kruiser.domains import DomainResolver
 from kruiser.i18n import _
-from kruiser.icon_provider import ThemedIconImageProvider
 from kruiser.launcher import ProcessLauncher
 from kruiser.models import (
     BrowserListModel,
@@ -623,7 +622,6 @@ def run(
     )
 
     engine = QQmlApplicationEngine()
-    engine.addImageProvider("kruiser-theme-icon", ThemedIconImageProvider())
     translation_context = _install_qml_translation_context(engine)
     engine.setInitialProperties(
         {

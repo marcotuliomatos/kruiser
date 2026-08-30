@@ -257,8 +257,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Επεξεργασία συνδέσμου…"
+msgid "Edit link..."
+msgstr "Επεξεργασία συνδέσμου..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -277,8 +277,8 @@ msgstr "Άνοιγμα του μενού εφαρμογής"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Αυτόματη επιλογή περιηγητή…"
+msgid "Automatic browser selection..."
+msgstr "Αυτόματη επιλογή περιηγητή..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -302,8 +302,8 @@ msgstr "Όλες οι προεπιλογές"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Σχετικά με το Kruiser…"
+msgid "About Kruiser..."
+msgstr "Σχετικά με το Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -342,8 +342,8 @@ msgstr "Σφάλμα"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Φόρτωση περιηγητών…"
+msgid "Loading browsers..."
+msgstr "Φόρτωση περιηγητών..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -421,8 +421,8 @@ msgstr "Αυτόματη επιλογή περιηγητή"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Προσθήκη κανόνα…"
+msgid "Add rule..."
+msgstr "Προσθήκη κανόνα..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -440,8 +440,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Φόρτωση περιηγητών και προφίλ…"
+msgid "Loading browsers and profiles..."
+msgstr "Φόρτωση περιηγητών και προφίλ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -528,8 +528,8 @@ msgstr "Ενεργοποίηση κανόνα %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Επεξεργασία…"
+msgid "Edit..."
+msgstr "Επεξεργασία..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

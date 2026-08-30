@@ -248,8 +248,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Таҳрири пайванд…"
+msgid "Edit link..."
+msgstr "Таҳрири пайванд..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -268,8 +268,8 @@ msgstr "Менюи барномаро кушоед"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Интихоби худкори браузер…"
+msgid "Automatic browser selection..."
+msgstr "Интихоби худкори браузер..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -293,8 +293,8 @@ msgstr "Ҳамаи пешфарзҳо"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Дар бораи Kruiser…"
+msgid "About Kruiser..."
+msgstr "Дар бораи Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -333,8 +333,8 @@ msgstr "Хато"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Боркунии браузерҳо…"
+msgid "Loading browsers..."
+msgstr "Боркунии браузерҳо..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -412,8 +412,8 @@ msgstr "Интихоби худкори браузер"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Иловаи қоида…"
+msgid "Add rule..."
+msgstr "Иловаи қоида..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -431,8 +431,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Боркунии браузерҳо ва профилҳо…"
+msgid "Loading browsers and profiles..."
+msgstr "Боркунии браузерҳо ва профилҳо..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -512,8 +512,8 @@ msgstr "Фаъол кардани қоидаи %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Таҳрир…"
+msgid "Edit..."
+msgstr "Таҳрир..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

@@ -270,7 +270,7 @@ Kirigami.ApplicationWindow {
                 QQC2.ToolButton {
                     visible: root.controller.url.length > 0
                     text: translations.i18nc(
-                        "@action:button", "Edit link…"
+                        "@action:button", "Edit link..."
                     )
                     icon.name: "document-edit"
                     display: QQC2.AbstractButton.IconOnly
@@ -341,7 +341,7 @@ Kirigami.ApplicationWindow {
 
                         QQC2.MenuItem {
                             text: translations.i18nc(
-                                "@action:inmenu", "Automatic browser selection…"
+                                "@action:inmenu", "Automatic browser selection..."
                             )
                             icon.name: "internet-web-browser"
                             enabled: !root.settingsPageActive
@@ -390,7 +390,7 @@ Kirigami.ApplicationWindow {
 
                         QQC2.MenuItem {
                             text: translations.i18nc(
-                                "@action:inmenu", "About Kruiser…"
+                                "@action:inmenu", "About Kruiser..."
                             )
                             icon.name: "help-about"
                             enabled: !root.aboutPageActive
@@ -1009,7 +1009,7 @@ Kirigami.ApplicationWindow {
                         QQC2.Label {
                             Layout.alignment: Qt.AlignHCenter
                             text: translations.i18nc(
-                                "@info:placeholder", "Loading browsers…"
+                                "@info:placeholder", "Loading browsers..."
                             )
                         }
                     }

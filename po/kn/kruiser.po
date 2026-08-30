@@ -244,8 +244,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "ಕೊಂಡಿ ಸಂಪಾದಿಸಿ…"
+msgid "Edit link..."
+msgstr "ಕೊಂಡಿ ಸಂಪಾದಿಸಿ..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -264,8 +264,8 @@ msgstr "ಅನ್ವಯ ಮೆನು ತೆರೆಯಿರಿ"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "ಸ್ವಯಂಚಾಲಿತ ಬ್ರೌಸರ್ ಆಯ್ಕೆ…"
+msgid "Automatic browser selection..."
+msgstr "ಸ್ವಯಂಚಾಲಿತ ಬ್ರೌಸರ್ ಆಯ್ಕೆ..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -289,8 +289,8 @@ msgstr "ಎಲ್ಲಾ ಪೂರ್ವನಿಯೋಜಿತಗಳು"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser ಬಗ್ಗೆ…"
+msgid "About Kruiser..."
+msgstr "Kruiser ಬಗ್ಗೆ..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -329,8 +329,8 @@ msgstr "ದೋಷ"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "ಬ್ರೌಸರ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…"
+msgid "Loading browsers..."
+msgstr "ಬ್ರೌಸರ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -406,8 +406,8 @@ msgstr "ಸ್ವಯಂಚಾಲಿತ ಬ್ರೌಸರ್ ಆಯ್ಕೆ"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "ನಿಯಮ ಸೇರಿಸಿ…"
+msgid "Add rule..."
+msgstr "ನಿಯಮ ಸೇರಿಸಿ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -425,8 +425,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "ಬ್ರೌಸರ್‌ಗಳು ಮತ್ತು ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…"
+msgid "Loading browsers and profiles..."
+msgstr "ಬ್ರೌಸರ್‌ಗಳು ಮತ್ತು ಪ್ರೊಫೈಲ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -504,8 +504,8 @@ msgstr "ನಿಯಮ %1 ಸಕ್ರಿಯಗೊಳಿಸಿ"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "ಸಂಪಾದಿಸಿ…"
+msgid "Edit..."
+msgstr "ಸಂಪಾದಿಸಿ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

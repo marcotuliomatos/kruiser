@@ -247,8 +247,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Upraviť odkaz…"
+msgid "Edit link..."
+msgstr "Upraviť odkaz..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -267,8 +267,8 @@ msgstr "Otvoriť ponuku aplikácie"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Automatický výber prehliadača…"
+msgid "Automatic browser selection..."
+msgstr "Automatický výber prehliadača..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -292,8 +292,8 @@ msgstr "Všetky predvolené hodnoty"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "O aplikácii Kruiser…"
+msgid "About Kruiser..."
+msgstr "O aplikácii Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -332,8 +332,8 @@ msgstr "Chyba"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Načítavanie prehliadačov…"
+msgid "Loading browsers..."
+msgstr "Načítavanie prehliadačov..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -413,8 +413,8 @@ msgstr "Automatický výber prehliadača"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Pridať pravidlo…"
+msgid "Add rule..."
+msgstr "Pridať pravidlo..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -432,8 +432,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Načítavanie prehliadačov a profilov…"
+msgid "Loading browsers and profiles..."
+msgstr "Načítavanie prehliadačov a profilov..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -515,8 +515,8 @@ msgstr "Povoliť pravidlo %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Upraviť…"
+msgid "Edit..."
+msgstr "Upraviť..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

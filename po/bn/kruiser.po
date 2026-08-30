@@ -241,8 +241,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "লিঙ্ক সম্পাদনা করুন…"
+msgid "Edit link..."
+msgstr "লিঙ্ক সম্পাদনা করুন..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -261,8 +261,8 @@ msgstr "অ্যাপ্লিকেশন মেনু খুলুন"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "স্বয়ংক্রিয় ব্রাউজার নির্বাচন…"
+msgid "Automatic browser selection..."
+msgstr "স্বয়ংক্রিয় ব্রাউজার নির্বাচন..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -286,8 +286,8 @@ msgstr "সব ডিফল্ট"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser সম্পর্কে…"
+msgid "About Kruiser..."
+msgstr "Kruiser সম্পর্কে..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -326,8 +326,8 @@ msgstr "ত্রুটি"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "ব্রাউজার লোড হচ্ছে…"
+msgid "Loading browsers..."
+msgstr "ব্রাউজার লোড হচ্ছে..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -403,8 +403,8 @@ msgstr "স্বয়ংক্রিয় ব্রাউজার নির�
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "নিয়ম যোগ করুন…"
+msgid "Add rule..."
+msgstr "নিয়ম যোগ করুন..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -422,8 +422,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "ব্রাউজার ও প্রোফাইল লোড হচ্ছে…"
+msgid "Loading browsers and profiles..."
+msgstr "ব্রাউজার ও প্রোফাইল লোড হচ্ছে..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -501,8 +501,8 @@ msgstr "নিয়ম %1 সক্রিয় করুন"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "সম্পাদনা…"
+msgid "Edit..."
+msgstr "সম্পাদনা..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

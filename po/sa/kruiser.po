@@ -240,8 +240,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "सूत्रं सम्पादय…"
+msgid "Edit link..."
+msgstr "सूत्रं सम्पादय..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -260,8 +260,8 @@ msgstr "अनुप्रयोगमेनू उद्घाटय"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "स्वचालित-विचरक-चयनम्…"
+msgid "Automatic browser selection..."
+msgstr "स्वचालित-विचरक-चयनम्..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -285,8 +285,8 @@ msgstr "सर्वाणि पूर्वनिर्धारितान�
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser विषये…"
+msgid "About Kruiser..."
+msgstr "Kruiser विषये..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -325,8 +325,8 @@ msgstr "दोषः"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "जालदर्शकाः भार्यन्ते…"
+msgid "Loading browsers..."
+msgstr "जालदर्शकाः भार्यन्ते..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -402,8 +402,8 @@ msgstr "स्वचालित-विचरक-चयनम्"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "नियमं योजय…"
+msgid "Add rule..."
+msgstr "नियमं योजय..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -420,8 +420,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "जालदर्शकाः परिच्छेदाश्च भार्यन्ते…"
+msgid "Loading browsers and profiles..."
+msgstr "जालदर्शकाः परिच्छेदाश्च भार्यन्ते..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -498,8 +498,8 @@ msgstr "नियमं %1 सक्रियं कुरु"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "सम्पादय…"
+msgid "Edit..."
+msgstr "सम्पादय..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

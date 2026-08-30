@@ -245,8 +245,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "o ante e linja…"
+msgid "Edit link..."
+msgstr "o ante e linja..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -265,8 +265,8 @@ msgstr "o open e lipu pi ilo pali"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "wile ilo lukin linja pi ilo sona…"
+msgid "Automatic browser selection..."
+msgstr "wile ilo lukin linja pi ilo sona..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -290,8 +290,8 @@ msgstr "nasin nanpa wan ale"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "sona pi Kruiser…"
+msgid "About Kruiser..."
+msgstr "sona pi Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -330,8 +330,8 @@ msgstr "pakala"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "ilo lukin linja li kama lon…"
+msgid "Loading browsers..."
+msgstr "ilo lukin linja li kama lon..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -407,8 +407,8 @@ msgstr "wile ilo lukin linja pi ilo sona"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "o pana e lawa…"
+msgid "Add rule..."
+msgstr "o pana e lawa..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -425,8 +425,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "ilo lukin linja en lipu jan li kama lon…"
+msgid "Loading browsers and profiles..."
+msgstr "ilo lukin linja en lipu jan li kama lon..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -506,8 +506,8 @@ msgstr "o pana wawa tawa lawa %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "o ante…"
+msgid "Edit..."
+msgstr "o ante..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

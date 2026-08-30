@@ -248,8 +248,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Editar link…"
+msgid "Edit link..."
+msgstr "Editar link..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -268,8 +268,8 @@ msgstr "Abrir o menu do aplicativo"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Seleção automática de navegador…"
+msgid "Automatic browser selection..."
+msgstr "Seleção automática de navegador..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -293,8 +293,8 @@ msgstr "Todos os padrões"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Sobre o Kruiser…"
+msgid "About Kruiser..."
+msgstr "Sobre o Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -333,8 +333,8 @@ msgstr "Erro"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Carregando navegadores…"
+msgid "Loading browsers..."
+msgstr "Carregando navegadores..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -410,8 +410,8 @@ msgstr "Seleção automática de navegador"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Adicionar regra…"
+msgid "Add rule..."
+msgstr "Adicionar regra..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -429,8 +429,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Carregando navegadores e perfis…"
+msgid "Loading browsers and profiles..."
+msgstr "Carregando navegadores e perfis..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -510,8 +510,8 @@ msgstr "Ativar regra %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Editar…"
+msgid "Edit..."
+msgstr "Editar..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"
@@ -684,13 +684,13 @@ msgstr "Perfil padrão"
 #~ "Não foi possível salvar o cache de abertura de navegadores do Kruiser."
 
 #~ msgctxt "@label"
-#~ msgid "Loading profiles…"
-#~ msgstr "Carregando perfis…"
+#~ msgid "Loading profiles..."
+#~ msgstr "Carregando perfis..."
 
 #~ msgctxt "@info:placeholder"
-#~ msgid "Loading profiles…"
-#~ msgstr "Carregando perfis…"
+#~ msgid "Loading profiles..."
+#~ msgstr "Carregando perfis..."
 
 #~ msgctxt "@info:accessible"
-#~ msgid "Loading profiles…"
-#~ msgstr "Carregando perfis…"
+#~ msgid "Loading profiles..."
+#~ msgstr "Carregando perfis..."

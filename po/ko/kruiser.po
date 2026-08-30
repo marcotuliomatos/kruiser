@@ -242,8 +242,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "링크 편집…"
+msgid "Edit link..."
+msgstr "링크 편집..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -262,8 +262,8 @@ msgstr "애플리케이션 메뉴 열기"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "자동 브라우저 선택…"
+msgid "Automatic browser selection..."
+msgstr "자동 브라우저 선택..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -287,8 +287,8 @@ msgstr "모든 기본값"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser 정보…"
+msgid "About Kruiser..."
+msgstr "Kruiser 정보..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -327,8 +327,8 @@ msgstr "오류"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "브라우저 불러오는 중…"
+msgid "Loading browsers..."
+msgstr "브라우저 불러오는 중..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -402,8 +402,8 @@ msgstr "자동 브라우저 선택"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "규칙 추가…"
+msgid "Add rule..."
+msgstr "규칙 추가..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -421,8 +421,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "브라우저와 프로필 불러오는 중…"
+msgid "Loading browsers and profiles..."
+msgstr "브라우저와 프로필 불러오는 중..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -500,8 +500,8 @@ msgstr "규칙 %1 활성화"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "편집…"
+msgid "Edit..."
+msgstr "편집..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

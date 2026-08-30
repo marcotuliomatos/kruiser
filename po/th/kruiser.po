@@ -238,8 +238,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "แก้ไขลิงก์…"
+msgid "Edit link..."
+msgstr "แก้ไขลิงก์..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -258,8 +258,8 @@ msgstr "เปิดเมนูแอปพลิเคชัน"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "การเลือกเบราว์เซอร์อัตโนมัติ…"
+msgid "Automatic browser selection..."
+msgstr "การเลือกเบราว์เซอร์อัตโนมัติ..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -283,8 +283,8 @@ msgstr "ค่าเริ่มต้นทั้งหมด"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "เกี่ยวกับ Kruiser…"
+msgid "About Kruiser..."
+msgstr "เกี่ยวกับ Kruiser..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -323,8 +323,8 @@ msgstr "ข้อผิดพลาด"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "กำลังโหลดเบราว์เซอร์…"
+msgid "Loading browsers..."
+msgstr "กำลังโหลดเบราว์เซอร์..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -398,8 +398,8 @@ msgstr "การเลือกเบราว์เซอร์อัตโน
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "เพิ่มกฎ…"
+msgid "Add rule..."
+msgstr "เพิ่มกฎ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -415,8 +415,8 @@ msgstr "ลิงก์ที่ตรงกับกฎจะเปิดโด
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "กำลังโหลดเบราว์เซอร์และโปรไฟล์…"
+msgid "Loading browsers and profiles..."
+msgstr "กำลังโหลดเบราว์เซอร์และโปรไฟล์..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -492,8 +492,8 @@ msgstr "เปิดใช้งานกฎ %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "แก้ไข…"
+msgid "Edit..."
+msgstr "แก้ไข..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

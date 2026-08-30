@@ -246,8 +246,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Muuda linki…"
+msgid "Edit link..."
+msgstr "Muuda linki..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -266,8 +266,8 @@ msgstr "Ava rakenduse menüü"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Automaatne brauserivalik…"
+msgid "Automatic browser selection..."
+msgstr "Automaatne brauserivalik..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -291,8 +291,8 @@ msgstr "Kõik vaikeväärtused"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiseri teave…"
+msgid "About Kruiser..."
+msgstr "Kruiseri teave..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -331,8 +331,8 @@ msgstr "Viga"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Brauserite laadimine…"
+msgid "Loading browsers..."
+msgstr "Brauserite laadimine..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -408,8 +408,8 @@ msgstr "Automaatne brauserivalik"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Lisa reegel…"
+msgid "Add rule..."
+msgstr "Lisa reegel..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -427,8 +427,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Brauserite ja profiilide laadimine…"
+msgid "Loading browsers and profiles..."
+msgstr "Brauserite ja profiilide laadimine..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -508,8 +508,8 @@ msgstr "Luba reegel %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Muuda…"
+msgid "Edit..."
+msgstr "Muuda..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

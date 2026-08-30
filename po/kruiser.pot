@@ -214,7 +214,7 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
+msgid "Edit link..."
 msgstr ""
 
 #: src/kruiser/qml/Main.qml:278
@@ -234,7 +234,7 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
+msgid "Automatic browser selection..."
 msgstr ""
 
 #: src/kruiser/qml/Main.qml:355
@@ -259,7 +259,7 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
+msgid "About Kruiser..."
 msgstr ""
 
 #: src/kruiser/qml/Main.qml:414
@@ -299,7 +299,7 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
+msgid "Loading browsers..."
 msgstr ""
 
 #: src/kruiser/qml/Main.qml:1148
@@ -376,7 +376,7 @@ msgstr ""
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
+msgid "Add rule..."
 msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
@@ -393,7 +393,7 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
+msgid "Loading browsers and profiles..."
 msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
@@ -470,7 +470,7 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
+msgid "Edit..."
 msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451

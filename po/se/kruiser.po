@@ -248,8 +248,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Rievdat liŋkka…"
+msgid "Edit link..."
+msgstr "Rievdat liŋkka..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -268,8 +268,8 @@ msgstr "Raba prográmmafálu"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Automáhtalaš fierpmádatlohki válljen…"
+msgid "Automatic browser selection..."
+msgstr "Automáhtalaš fierpmádatlohki válljen..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -293,8 +293,8 @@ msgstr "Buot standárdat"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser birra…"
+msgid "About Kruiser..."
+msgstr "Kruiser birra..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -333,8 +333,8 @@ msgstr "Meattáhus"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Viežžamin fierpmádatloganprográmmaid…"
+msgid "Loading browsers..."
+msgstr "Viežžamin fierpmádatloganprográmmaid..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -412,8 +412,8 @@ msgstr "Automáhtalaš fierpmádatlohki válljen"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Lasit njuolggadusa…"
+msgid "Add rule..."
+msgstr "Lasit njuolggadusa..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -431,8 +431,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Viežžamin fierpmádatloganprográmmaid ja profiillaid…"
+msgid "Loading browsers and profiles..."
+msgstr "Viežžamin fierpmádatloganprográmmaid ja profiillaid..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -515,8 +515,8 @@ msgstr "Aktivere njuolggadusa %1"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Rievdat…"
+msgid "Edit..."
+msgstr "Rievdat..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

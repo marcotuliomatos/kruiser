@@ -247,8 +247,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "Bağlantıyı düzenle…"
+msgid "Edit link..."
+msgstr "Bağlantıyı düzenle..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -267,8 +267,8 @@ msgstr "Uygulama menüsünü aç"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "Otomatik tarayıcı seçimi…"
+msgid "Automatic browser selection..."
+msgstr "Otomatik tarayıcı seçimi..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -292,8 +292,8 @@ msgstr "Tüm varsayılanlar"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser Hakkında…"
+msgid "About Kruiser..."
+msgstr "Kruiser Hakkında..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -332,8 +332,8 @@ msgstr "Hata"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "Tarayıcılar yükleniyor…"
+msgid "Loading browsers..."
+msgstr "Tarayıcılar yükleniyor..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -408,8 +408,8 @@ msgstr "Otomatik tarayıcı seçimi"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "Kural ekle…"
+msgid "Add rule..."
+msgstr "Kural ekle..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -427,8 +427,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "Tarayıcılar ve profiller yükleniyor…"
+msgid "Loading browsers and profiles..."
+msgstr "Tarayıcılar ve profiller yükleniyor..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -508,8 +508,8 @@ msgstr "%1 kuralını etkinleştir"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "Düzenle…"
+msgid "Edit..."
+msgstr "Düzenle..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"

@@ -240,8 +240,8 @@ msgstr ""
 
 #: src/kruiser/qml/Main.qml:273
 msgctxt "@action:button"
-msgid "Edit link…"
-msgstr "ਲਿੰਕ ਸੋਧੋ…"
+msgid "Edit link..."
+msgstr "ਲਿੰਕ ਸੋਧੋ..."
 
 #: src/kruiser/qml/Main.qml:278
 msgctxt "@info:accessible"
@@ -260,8 +260,8 @@ msgstr "ਐਪਲੀਕੇਸ਼ਨ ਮੇਨੂ ਖੋਲ੍ਹੋ"
 
 #: src/kruiser/qml/Main.qml:344
 msgctxt "@action:inmenu"
-msgid "Automatic browser selection…"
-msgstr "ਆਟੋਮੈਟਿਕ ਬਰਾਊਜ਼ਰ ਚੋਣ…"
+msgid "Automatic browser selection..."
+msgstr "ਆਟੋਮੈਟਿਕ ਬਰਾਊਜ਼ਰ ਚੋਣ..."
 
 #: src/kruiser/qml/Main.qml:355
 msgctxt "@title:menu"
@@ -285,8 +285,8 @@ msgstr "ਸਾਰੇ ਮੂਲ ਮੁੱਲ"
 
 #: src/kruiser/qml/Main.qml:393
 msgctxt "@action:inmenu"
-msgid "About Kruiser…"
-msgstr "Kruiser ਬਾਰੇ…"
+msgid "About Kruiser..."
+msgstr "Kruiser ਬਾਰੇ..."
 
 #: src/kruiser/qml/Main.qml:414
 msgctxt "@title:window"
@@ -325,8 +325,8 @@ msgstr "ਗਲਤੀ"
 
 #: src/kruiser/qml/Main.qml:1012
 msgctxt "@info:placeholder"
-msgid "Loading browsers…"
-msgstr "ਬਰਾਊਜ਼ਰ ਲੋਡ ਹੋ ਰਹੇ ਹਨ…"
+msgid "Loading browsers..."
+msgstr "ਬਰਾਊਜ਼ਰ ਲੋਡ ਹੋ ਰਹੇ ਹਨ..."
 
 #: src/kruiser/qml/Main.qml:1148
 msgctxt "@info:placeholder"
@@ -402,8 +402,8 @@ msgstr "ਆਟੋਮੈਟਿਕ ਬਰਾਊਜ਼ਰ ਚੋਣ"
 #: src/kruiser/qml/components/LinkHandlingRules.qml:38
 #: src/kruiser/qml/components/LinkHandlingRules.qml:200
 msgctxt "@action:button"
-msgid "Add rule…"
-msgstr "ਨਿਯਮ ਜੋੜੋ…"
+msgid "Add rule..."
+msgstr "ਨਿਯਮ ਜੋੜੋ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:104
 msgctxt "@info"
@@ -420,8 +420,8 @@ msgstr ""
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:129
 msgctxt "@info:status"
-msgid "Loading browsers and profiles…"
-msgstr "ਬਰਾਊਜ਼ਰ ਅਤੇ ਪ੍ਰੋਫ਼ਾਈਲ ਲੋਡ ਹੋ ਰਹੇ ਹਨ…"
+msgid "Loading browsers and profiles..."
+msgstr "ਬਰਾਊਜ਼ਰ ਅਤੇ ਪ੍ਰੋਫ਼ਾਈਲ ਲੋਡ ਹੋ ਰਹੇ ਹਨ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:163
 msgctxt "@info:placeholder"
@@ -498,8 +498,8 @@ msgstr "ਨਿਯਮ %1 ਸਮਰੱਥ ਕਰੋ"
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:444
 msgctxt "@action:button"
-msgid "Edit…"
-msgstr "ਸੋਧੋ…"
+msgid "Edit..."
+msgstr "ਸੋਧੋ..."
 
 #: src/kruiser/qml/components/LinkHandlingRules.qml:451
 msgctxt "@info:accessible"
