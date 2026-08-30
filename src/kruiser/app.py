@@ -111,15 +111,10 @@ def demo_browsers() -> tuple[Browser, ...]:
             "internet-web-browser",
             "chromium",
             tuple(
-                _("Profile {number}").format(number=profile_number)
-                for profile_number in range(1, browser_number + 1)
+                _("Profile {number}").format(number=profile_number) for profile_number in range(1, browser_number + 1)
             ),
             (
-                "snap"
-                if browser_number % 7 == 0
-                else "flatpak"
-                if browser_number % 5 == 0
-                else "native"
+                "snap" if browser_number % 7 == 0 else ("flatpak" if browser_number % 5 == 0 else "native")
             ),
         )
         for browser_number in range(1, 26)
@@ -265,21 +260,11 @@ def _validated_or_error(raw_url: str) -> tuple[QUrl | None, str]:
         return None, str(error)
 
 
-def _default_route(
-    browsers: tuple[Browser, ...],
-    preferences: Preferences | None,
-) -> tuple[Browser, Profile | None] | None:
+def _default_route(browsers: tuple[Browser, ...], preferences: Preferences | None,) -> tuple[Browser | None, Profile | None] | None:
     browser: Browser | None = None
     if preferences is not None:
         default_browser_id = preferences.default_browser_id()
-        browser = next(
-            (
-                candidate
-                for candidate in browsers
-                if candidate.id == default_browser_id
-            ),
-            None,
-        )
+        browser = next((candidate for candidate in browsers if candidate.id == default_browser_id), None,)
 
     if browser is None:
         if len(browsers) != 1:
@@ -289,19 +274,8 @@ def _default_route(
     if len(browser.profiles) == 1:
         return browser, browser.profiles[0]
 
-    default_profile_id = (
-        None
-        if preferences is None
-        else preferences.default_profile_id(browser.id)
-    )
-    profile = next(
-        (
-            candidate
-            for candidate in browser.profiles
-            if profile_has_id(candidate, default_profile_id)
-        ),
-        None,
-    )
+    default_profile_id = (None if preferences is None else preferences.default_profile_id(browser.id))
+    profile = next((candidate for candidate in browser.profiles if profile_has_id(candidate, default_profile_id)), None,)
     return browser, profile
 
 
@@ -312,9 +286,7 @@ class _RouteDecision:
     rule_row: int = -1
 
 
-def _saved_profile(
-    browser: Browser, preferences: Preferences | None
-) -> Profile | None:
+def _saved_profile(browser: Browser, preferences: Preferences | None) -> Profile | None:
     if preferences is None:
         return None
     profile_id = preferences.default_profile_id(browser.id)

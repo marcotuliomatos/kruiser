@@ -55,15 +55,15 @@ FormCard.AbstractFormDelegate {
             readonly property bool hasCurrentAvatar: controlRoot.currentIndex >= 0 && controlRoot.currentIsAvatar
             readonly property bool hasCurrentIcon: controlRoot.currentIndex >= 0 && !controlRoot.currentIsAvatar
                 && controlRoot.currentIconName.length > 0
-            readonly property real leadingVisualPadding: hasCurrentAvatar ? Kirigami.Units.iconSizes.small
+            readonly property bool hasCurrentVisual: hasCurrentAvatar || hasCurrentIcon
+            readonly property real leadingVisualPadding: hasCurrentVisual ? Kirigami.Units.iconSizes.small
                 + Kirigami.Units.smallSpacing : 0
             readonly property real indicatorPadding: Kirigami.Units.iconSizes.smallMedium
 
             Layout.fillWidth: true
             model: controlRoot.model
             delegate: controlRoot.comboBoxDelegate
-            displayText: hasCurrentAvatar ? "" : controlRoot.currentText
-            Kirigami.StyleHints.iconName: hasCurrentIcon ? controlRoot.currentIconName : ""
+            displayText: ""
             onActivated: index => controlRoot.activated(index)
             popup.width: comboBox.width
             popup.contentItem.clip: true
@@ -81,13 +81,11 @@ FormCard.AbstractFormDelegate {
                 rightPadding: comboBox.mirrored ? comboBox.leadingVisualPadding : comboBox.indicatorPadding
                 topPadding: 0
                 bottomPadding: 0
-                text: comboBox.hasCurrentAvatar
-                    ? selectedFontMetrics.elidedText(
-                        controlRoot.currentText,
-                        Text.ElideRight,
-                        Math.max(0, width - leftPadding - rightPadding)
-                    )
-                    : ""
+                text: selectedFontMetrics.elidedText(
+                    controlRoot.currentText,
+                    Text.ElideRight,
+                    Math.max(0, width - leftPadding - rightPadding)
+                )
                 color: comboBox.enabled ? comboBox.palette.buttonText : comboBox.palette.disabled.buttonText
                 font: comboBox.font
                 horizontalAlignment: Text.AlignLeft
@@ -109,18 +107,33 @@ FormCard.AbstractFormDelegate {
 
                     font: selectedItemContent.font
                 }
+            }
+
+            Item {
+                width: Kirigami.Units.iconSizes.small
+                height: Kirigami.Units.iconSizes.small
+                anchors.left: comboBox.mirrored ? undefined : selectedItemContent.left
+                anchors.right: comboBox.mirrored ? selectedItemContent.right : undefined
+                anchors.verticalCenter: selectedItemContent.verticalCenter
+                visible: comboBox.hasCurrentVisual
+                opacity: comboBox.enabled ? 1 : 0.3
+                Accessible.ignored: true
 
                 ProfileAvatar {
-                    width: Kirigami.Units.iconSizes.small
-                    height: Kirigami.Units.iconSizes.small
-                    anchors.left: parent.left
-                    anchors.verticalCenter: parent.verticalCenter
+                    anchors.fill: parent
                     visible: comboBox.hasCurrentAvatar
                     displayName: controlRoot.currentText
                     source: controlRoot.currentImageSource
                     Accessible.ignored: true
                 }
 
+                Kirigami.Icon {
+                    anchors.fill: parent
+                    visible: comboBox.hasCurrentIcon
+                    source: controlRoot.currentIconName
+                    animated: false
+                    Accessible.ignored: true
+                }
             }
         }
     }
