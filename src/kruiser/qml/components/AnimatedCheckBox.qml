@@ -57,19 +57,11 @@ QQC2.CheckBox {
     contentItem: Item {
         id: labelViewport
 
-        readonly property real indicatorSpace: root.indicator
-            ? root.indicator.width + root.spacing
-            : 0
+        readonly property real indicatorSpace: root.indicator ? root.indicator.width + root.spacing : 0
 
-        implicitWidth: Math.max(
-            displayedLabel.implicitWidth,
-            incomingLabel.implicitWidth
-        ) + indicatorSpace
-        implicitHeight: Math.max(
-            root.implicitIndicatorHeight,
-            displayedLabel.implicitHeight,
-            incomingLabel.implicitHeight
-        )
+        implicitWidth: Math.max(displayedLabel.implicitWidth, incomingLabel.implicitWidth) + indicatorSpace
+        implicitHeight: Math.max(root.implicitIndicatorHeight, displayedLabel.implicitHeight,
+            incomingLabel.implicitHeight)
         clip: true
 
         function resetPositions() {
@@ -84,9 +76,7 @@ QQC2.CheckBox {
             font: root.font
             color: root.palette.windowText
             opacity: root.enabled ? 1 : 0.6
-            horizontalAlignment: root.mirrored
-                ? Text.AlignRight
-                : Text.AlignLeft
+            horizontalAlignment: root.mirrored ? Text.AlignRight : Text.AlignLeft
             verticalAlignment: Text.AlignVCenter
             wrapMode: Text.Wrap
             elide: Text.ElideRight

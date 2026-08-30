@@ -27,9 +27,7 @@ QQC2.ItemDelegate {
     Accessible.role: Accessible.RadioButton
     Accessible.name: displayName
     Accessible.description: isLastUsed
-        ? translator.i18nc(
-            "@info:accessible", "Last used browser profile"
-        )
+        ? translator.i18nc("@info:accessible", "Last used browser profile")
         : translator.i18nc("@info:accessible", "Browser profile")
     Accessible.checked: selected
     Accessible.onPressAction: chosen()
@@ -73,9 +71,7 @@ QQC2.ItemDelegate {
             Layout.fillWidth: true
             horizontalAlignment: Text.AlignHCenter
             text: root.displayName
-            color: root.highlighted
-                ? root.palette.highlightedText
-                : root.palette.text
+            color: root.highlighted ? root.palette.highlightedText : root.palette.text
             font.bold: root.selected
             wrapMode: Text.Wrap
             maximumLineCount: 2
@@ -87,9 +83,7 @@ QQC2.ItemDelegate {
             horizontalAlignment: Text.AlignHCenter
             visible: root.isLastUsed
             text: root.translator.i18nc("@label", "Last used")
-            color: root.highlighted
-                ? root.palette.highlightedText
-                : root.palette.text
+            color: root.highlighted ? root.palette.highlightedText : root.palette.text
             opacity: 0.75
             font: Kirigami.Theme.smallFont
             elide: Text.ElideRight
@@ -99,9 +93,7 @@ QQC2.ItemDelegate {
             Layout.alignment: Qt.AlignHCenter
             visible: root.savedDefault
             type: Kirigami.Badge.Type.Positive
-            text: root.translator.i18nc(
-                "@label:badge", "Default profile"
-            )
+            text: root.translator.i18nc("@label:badge", "Default profile")
         }
     }
 }

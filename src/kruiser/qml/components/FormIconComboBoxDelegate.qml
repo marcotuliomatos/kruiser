@@ -28,9 +28,7 @@ FormCard.AbstractFormDelegate {
         required property int index
         required property var model
 
-        implicitWidth: ListView.view
-            ? ListView.view.width
-            : Kirigami.Units.gridUnit * 16
+        implicitWidth: ListView.view ? ListView.view.width : Kirigami.Units.gridUnit * 16
         text: String(model[controlRoot.textRole] ?? "")
         highlighted: controlRoot.highlightedIndex === index
     }
@@ -44,9 +42,7 @@ FormCard.AbstractFormDelegate {
         QQC2.Label {
             Layout.fillWidth: true
             text: controlRoot.text
-            color: controlRoot.enabled
-                ? Kirigami.Theme.textColor
-                : Kirigami.Theme.disabledTextColor
+            color: controlRoot.enabled ? Kirigami.Theme.textColor : Kirigami.Theme.disabledTextColor
             wrapMode: Text.Wrap
             maximumLineCount: 2
             elide: Text.ElideRight
@@ -56,22 +52,13 @@ FormCard.AbstractFormDelegate {
         QQC2.ComboBox {
             id: comboBox
 
-            readonly property bool hasCurrentAvatar:
-                controlRoot.currentIndex >= 0
-                && controlRoot.currentIsAvatar
-            readonly property bool hasCurrentIcon:
-                controlRoot.currentIndex >= 0
-                && !controlRoot.currentIsAvatar
+            readonly property bool hasCurrentAvatar: controlRoot.currentIndex >= 0 && controlRoot.currentIsAvatar
+            readonly property bool hasCurrentIcon: controlRoot.currentIndex >= 0 && !controlRoot.currentIsAvatar
                 && controlRoot.currentIconName.length > 0
-            readonly property bool hasCurrentVisual:
-                hasCurrentAvatar || hasCurrentIcon
-            readonly property real leadingVisualPadding:
-                hasCurrentVisual
-                    ? Kirigami.Units.iconSizes.medium
-                        + Kirigami.Units.smallSpacing
-                    : 0
-            readonly property real indicatorPadding:
-                Kirigami.Units.iconSizes.smallMedium
+            readonly property bool hasCurrentVisual: hasCurrentAvatar || hasCurrentIcon
+            readonly property real leadingVisualPadding: hasCurrentVisual ? Kirigami.Units.iconSizes.small
+                + Kirigami.Units.smallSpacing : 0
+            readonly property real indicatorPadding: Kirigami.Units.iconSizes.smallMedium
 
             Layout.fillWidth: true
             model: controlRoot.model
@@ -90,12 +77,8 @@ FormCard.AbstractFormDelegate {
                 anchors.rightMargin: comboBox.rightPadding
                 anchors.topMargin: comboBox.topPadding
                 anchors.bottomMargin: comboBox.bottomPadding
-                leftPadding: comboBox.mirrored
-                    ? comboBox.indicatorPadding
-                    : comboBox.leadingVisualPadding
-                rightPadding: comboBox.mirrored
-                    ? comboBox.leadingVisualPadding
-                    : comboBox.indicatorPadding
+                leftPadding: comboBox.mirrored ? comboBox.indicatorPadding : comboBox.leadingVisualPadding
+                rightPadding: comboBox.mirrored ? comboBox.leadingVisualPadding : comboBox.indicatorPadding
                 topPadding: 0
                 bottomPadding: 0
                 text: selectedFontMetrics.elidedText(
@@ -103,9 +86,7 @@ FormCard.AbstractFormDelegate {
                     Text.ElideRight,
                     Math.max(0, width - leftPadding - rightPadding)
                 )
-                color: comboBox.enabled
-                    ? comboBox.palette.buttonText
-                    : comboBox.palette.disabled.buttonText
+                color: comboBox.enabled ? comboBox.palette.buttonText : comboBox.palette.disabled.buttonText
                 font: comboBox.font
                 horizontalAlignment: Text.AlignLeft
                 verticalAlignment: Text.AlignVCenter
@@ -126,42 +107,31 @@ FormCard.AbstractFormDelegate {
 
                     font: selectedItemContent.font
                 }
-            }
 
-            ProfileAvatar {
-                width: Kirigami.Units.iconSizes.medium
-                height: Kirigami.Units.iconSizes.medium
-                anchors.left: comboBox.mirrored
-                    ? undefined
-                    : selectedItemContent.left
-                anchors.right: comboBox.mirrored
-                    ? selectedItemContent.right
-                    : undefined
-                anchors.verticalCenter:
-                    selectedItemContent.verticalCenter
-                visible: comboBox.hasCurrentAvatar
-                opacity: comboBox.enabled ? 1 : 0.3
-                displayName: controlRoot.currentText
-                source: controlRoot.currentImageSource
-                Accessible.ignored: true
-            }
+                ProfileAvatar {
+                    width: Kirigami.Units.iconSizes.small
+                    height: Kirigami.Units.iconSizes.small
+                    anchors.left: parent.left
+                    anchors.verticalCenter: parent.verticalCenter
+                    visible: comboBox.hasCurrentAvatar
+                    displayName: controlRoot.currentText
+                    source: controlRoot.currentImageSource
+                    Accessible.ignored: true
+                }
 
-            Kirigami.Icon {
-                width: Kirigami.Units.iconSizes.medium
-                height: Kirigami.Units.iconSizes.medium
-                anchors.left: comboBox.mirrored
-                    ? undefined
-                    : selectedItemContent.left
-                anchors.right: comboBox.mirrored
-                    ? selectedItemContent.right
-                    : undefined
-                anchors.verticalCenter:
-                    selectedItemContent.verticalCenter
-                visible: comboBox.hasCurrentIcon
-                opacity: comboBox.enabled ? 1 : 0.3
-                source: controlRoot.currentIconName
-                animated: false
-                Accessible.ignored: true
+                Image {
+                    width: Kirigami.Units.iconSizes.small
+                    height: Kirigami.Units.iconSizes.small
+                    anchors.left: parent.left
+                    anchors.verticalCenter: parent.verticalCenter
+                    visible: comboBox.hasCurrentIcon
+                    source: visible
+                        ? `image://kruiser-theme-icon/${encodeURIComponent(controlRoot.currentIconName)}`
+                        : ""
+                    sourceSize: Qt.size(width, height)
+                    fillMode: Image.PreserveAspectFit
+                    Accessible.ignored: true
+                }
             }
         }
     }

@@ -34,13 +34,10 @@ Kirigami.Page {
     padding: 0
 
     actions: Kirigami.Action {
-        text: settingsPage.translator.i18nc(
-            "@action:button", "Add rule…"
-        )
+        text: settingsPage.translator.i18nc("@action:button", "Add rule...")
         icon.name: "list-add"
-        enabled: settingsPage.routingRuleModel.available
-            && !settingsPage.discoveryPending
-            && settingsPage.routingRuleModel.browserOptions.length > 0
+        enabled: settingsPage.routingRuleModel.available && !settingsPage.discoveryPending &&
+            settingsPage.routingRuleModel.browserOptions.length > 0
         onTriggered: ruleEditor.openForAdd()
     }
 
@@ -70,9 +67,7 @@ Kirigami.Page {
         id: ruleListHeader
 
         ColumnLayout {
-            width: ruleList.width
-                - ruleList.leftMargin
-                - ruleList.rightMargin
+            width: ruleList.width - ruleList.leftMargin - ruleList.rightMargin
             height: implicitHeight
             spacing: 0
 
@@ -101,20 +96,15 @@ Kirigami.Page {
                         Kirigami.Heading {
                             Layout.fillWidth: true
                             level: 2
-                            text: settingsPage.translator.i18nc(
-                                "@info",
-                                "Rules for opening links automatically"
-                            )
+                            text: settingsPage.translator.i18nc("@info", "Rules for opening links automatically")
                             elide: Text.ElideRight
                             maximumLineCount: 1
                         }
 
                         QQC2.Label {
                             Layout.fillWidth: true
-                            text: settingsPage.translator.i18nc(
-                                "@info",
-                                "Links that match a rule open automatically in the selected browser, optionally using the chosen profile."
-                            )
+                            text: settingsPage.translator.i18nc( "@info", "Links that match a rule open " +
+                                "automatically in the selected browser, optionally using the chosen profile.")
                             opacity: 0.75
                             font: Kirigami.Theme.smallFont
                             textFormat: Text.PlainText
@@ -127,9 +117,7 @@ Kirigami.Page {
             Kirigami.InlineMessage {
                 Layout.fillWidth: true
                 visible: settingsPage.discoveryPending
-                text: settingsPage.translator.i18nc(
-                    "@info:status", "Loading browsers and profiles…"
-                )
+                text: settingsPage.translator.i18nc("@info:status", "Loading browsers and profiles...")
                 type: Kirigami.MessageType.Information
             }
 
@@ -149,45 +137,35 @@ Kirigami.Page {
                 Binding {
                     target: settingsErrorMessage
                     property: "visible"
-                    value:
-                        settingsPage.routingRuleModel.errorMessage.length > 0
+                    value: settingsPage.routingRuleModel.errorMessage.length > 0
                 }
             }
 
             FormCard.FormCard {
-                visible: settingsPage.routingRuleModel.count === 0
-                    && !settingsPage.discoveryPending
+                visible: settingsPage.routingRuleModel.count === 0 && !settingsPage.discoveryPending
 
                 FormCard.FormTextDelegate {
                     text: !settingsPage.routingRuleModel.available
-                        ? settingsPage.translator.i18nc(
-                            "@info:placeholder",
-                            "Automatic browser selection unavailable"
-                        )
-                        : settingsPage.translator.i18nc(
-                            "@info:placeholder",
-                            "No automatic browser selection rules"
-                        )
+                        ? settingsPage.translator.i18nc("@info:placeholder", "Automatic browser selection unavailable")
+                        : settingsPage.translator.i18nc("@info:placeholder", "No automatic browser selection rules")
                     description: !settingsPage.routingRuleModel.available
-                        ? settingsPage.translator.i18nc(
-                            "@info",
-                            "Kruiser settings are unavailable, so automatic browser selection rules cannot be changed."
+                        ? settingsPage.translator.i18nc("@info", "Kruiser settings are unavailable, so automatic " +
+                            "browser selection rules cannot be changed.")
+                        : (
+                            settingsPage.routingRuleModel.browserOptions.length > 0
+                            ? settingsPage.translator.i18nc("@info", "Add a rule to open matching links with a " +
+                                "specific browser and profile.")
+                            : settingsPage.translator.i18nc("@info", "Install or register a compatible browser " +
+                                "before adding rules.")
                         )
-                        : settingsPage.routingRuleModel.browserOptions.length > 0
-                            ? settingsPage.translator.i18nc(
-                                "@info",
-                                "Add a rule to open matching links with a specific browser and profile."
-                            )
-                            : settingsPage.translator.i18nc(
-                                "@info",
-                                "Install or register a compatible browser before adding rules."
-                            )
                     leading: Kirigami.Icon {
                         source: !settingsPage.routingRuleModel.available
                             ? "dialog-warning"
-                            : settingsPage.routingRuleModel.browserOptions.length > 0
-                                ? "view-list-details"
-                                : "internet-web-browser"
+                            : (
+                                settingsPage.routingRuleModel.browserOptions.length > 0
+                                    ? "view-list-details"
+                                    : "internet-web-browser"
+                            )
                         implicitWidth: Kirigami.Units.iconSizes.medium
                         implicitHeight: Kirigami.Units.iconSizes.medium
                         Accessible.ignored: true
@@ -195,12 +173,9 @@ Kirigami.Page {
                 }
 
                 FormCard.FormButtonDelegate {
-                    visible: settingsPage.routingRuleModel.available
-                        && !settingsPage.discoveryPending
-                        && settingsPage.routingRuleModel.browserOptions.length > 0
-                    text: settingsPage.translator.i18nc(
-                        "@action:button", "Add rule…"
-                    )
+                    visible: settingsPage.routingRuleModel.available && !settingsPage.discoveryPending &&
+                        settingsPage.routingRuleModel.browserOptions.length > 0
+                    text: settingsPage.translator.i18nc("@action:button", "Add rule...")
                     icon.name: "list-add"
                     onClicked: ruleEditor.openForAdd()
                 }
@@ -211,10 +186,7 @@ Kirigami.Page {
     ListView {
         id: ruleList
 
-        readonly property real scrollBarReserve:
-            ruleScrollBar.visible
-                ? ruleScrollBar.width
-                : 0
+        readonly property real scrollBarReserve: ruleScrollBar.visible ? ruleScrollBar.width : 0
 
         anchors.fill: parent
         rightMargin: scrollBarReserve
@@ -250,8 +222,7 @@ Kirigami.Page {
             required property string profileSelection
             required property bool ruleEnabled
             required property bool targetAvailable
-            readonly property bool matchesCurrentUrl:
-                index === settingsPage.routingRuleModel.matchingRuleRow
+            readonly property bool matchesCurrentUrl: index === settingsPage.routingRuleModel.matchingRuleRow
             property real inactiveContentOpacity: ruleEnabled ? 1 : 0.5
 
             Behavior on inactiveContentOpacity {
@@ -261,9 +232,7 @@ Kirigami.Page {
                 }
             }
 
-            width: ruleList.width
-                - ruleList.leftMargin
-                - ruleList.rightMargin
+            width: ruleList.width - ruleList.leftMargin - ruleList.rightMargin
             height: draggableRule.height
 
             Item {
@@ -287,52 +256,43 @@ Kirigami.Page {
                         text: ruleDelegate.pattern
                         textItem.textFormat: Text.PlainText
                         textItem.wrapMode: Text.WrapAnywhere
-                        textItem.opacity:
-                            ruleDelegate.inactiveContentOpacity
+                        textItem.opacity: ruleDelegate.inactiveContentOpacity
                         descriptionItem.textFormat: Text.PlainText
-                        descriptionItem.opacity:
-                            ruleDelegate.inactiveContentOpacity
+                        descriptionItem.opacity: ruleDelegate.inactiveContentOpacity
                         description: ruleDelegate.targetAvailable
-                            ? ruleDelegate.profileId.length > 0
-                                ? settingsPage.translator.i18nc(
-                                    "@info",
-                                    "Open with %1 using the %2 profile",
-                                    ruleDelegate.browserName,
-                                    ruleDelegate.profileName
-                                )
-                                : ruleDelegate.profileSelection === "always-ask"
-                                    ? settingsPage.translator.i18nc(
-                                        "@info",
-                                        "Open with %1 and always ask which profile to use",
-                                        ruleDelegate.browserName
-                                    )
-                                    : ruleDelegate.profileSelection === "ask-if-multiple"
-                                        ? settingsPage.translator.i18nc(
-                                            "@info",
+                            ? (
+                                ruleDelegate.profileId.length > 0
+                                ? settingsPage.translator.i18nc("@info", "Open with %1 using the %2 profile",
+                                    ruleDelegate.browserName, ruleDelegate.profileName)
+                                : (
+                                    ruleDelegate.profileSelection === "always-ask"
+                                    ? settingsPage.translator.i18nc("@info",
+                                        "Open with %1 and always ask which profile to use", ruleDelegate.browserName)
+                                    : (
+                                        ruleDelegate.profileSelection === "ask-if-multiple"
+                                        ? settingsPage.translator.i18nc("@info",
                                             "Open with %1 and ask when more than one profile is available",
-                                            ruleDelegate.browserName
-                                        )
-                                        : ruleDelegate.profileSelection === "last-used"
-                                            ? settingsPage.translator.i18nc(
-                                                "@info",
+                                            ruleDelegate.browserName)
+                                        : (
+                                            ruleDelegate.profileSelection === "last-used"
+                                            ? settingsPage.translator.i18nc("@info",
                                                 "Open with %1 using its most recently used profile",
-                                                ruleDelegate.browserName
-                                            )
-                                            : ruleDelegate.profileSelection === "internal-default"
-                                                ? settingsPage.translator.i18nc(
-                                                    "@info",
+                                                ruleDelegate.browserName)
+                                            : (
+                                                ruleDelegate.profileSelection === "internal-default"
+                                                ? settingsPage.translator.i18nc("@info",
                                                     "Open with %1 using the profile set as default in the browser",
-                                                    ruleDelegate.browserName
-                                                )
-                                                : settingsPage.translator.i18nc(
-                                                    "@info",
+                                                    ruleDelegate.browserName)
+                                                : settingsPage.translator.i18nc("@info",
                                                     "Open with %1 using the profile set as default in Kruiser",
-                                                    ruleDelegate.browserName
-                                                )
-                            : settingsPage.translator.i18nc(
-                                "@info",
-                                "The selected browser or profile is no longer available."
+                                                    ruleDelegate.browserName)
+                                            )
+                                        )
+                                    )
+                                )
                             )
+                            : settingsPage.translator.i18nc("@info",
+                                "The selected browser or profile is no longer available.")
 
                         leading: RowLayout {
                             spacing: Kirigami.Units.smallSpacing
@@ -341,24 +301,18 @@ Kirigami.Page {
                             Kirigami.ListItemDragHandle {
                                 listItem: draggableRule
                                 listView: ruleList
-                                enabled: settingsPage.routingRuleModel.available
-                                    && ruleList.count > 1
+                                enabled: settingsPage.routingRuleModel.available && ruleList.count > 1
                                 Accessible.ignored: true
                                 onMoveRequested: (oldIndex, newIndex) => {
-                                    settingsPage.routingRuleModel.moveRule(
-                                        oldIndex, newIndex
-                                    )
+                                    settingsPage.routingRuleModel.moveRule(oldIndex, newIndex)
                                 }
                             }
 
                             QQC2.Label {
-                                Layout.preferredWidth:
-                                    ruleNumberMetrics.advanceWidth
-                                    + Kirigami.Units.smallSpacing * 2
+                                Layout.preferredWidth: ruleNumberMetrics.advanceWidth + Kirigami.Units.smallSpacing * 2
                                 Layout.alignment: Qt.AlignVCenter
                                 text: ruleDelegate.index + 1
-                                font.pixelSize:
-                                    Kirigami.Units.iconSizes.medium / 2
+                                font.pixelSize: Kirigami.Units.iconSizes.medium / 2
                                 font.bold: true
                                 horizontalAlignment: Text.AlignHCenter
                                 color: Kirigami.Theme.textColor
@@ -367,11 +321,8 @@ Kirigami.Page {
                             }
 
                             Kirigami.Icon {
-                                Layout.leftMargin:
-                                    Kirigami.Units.smallSpacing / 2
-                                source: ruleDelegate.targetAvailable
-                                    ? ruleDelegate.browserIconName
-                                    : "dialog-warning"
+                                Layout.leftMargin: Kirigami.Units.smallSpacing / 2
+                                source: ruleDelegate.targetAvailable ? ruleDelegate.browserIconName : "dialog-warning"
                                 implicitWidth: Kirigami.Units.iconSizes.medium
                                 implicitHeight: Kirigami.Units.iconSizes.medium
                                 Accessible.ignored: true
@@ -384,10 +335,8 @@ Kirigami.Page {
                             Item {
                                 visible: ruleDelegate.matchesCurrentUrl
                                 opacity: ruleDelegate.inactiveContentOpacity
-                                Layout.preferredWidth:
-                                    matchingRuleIcon.implicitWidth
-                                Layout.preferredHeight:
-                                    enabledSwitch.implicitHeight
+                                Layout.preferredWidth: matchingRuleIcon.implicitWidth
+                                Layout.preferredHeight: enabledSwitch.implicitHeight
                                 Layout.alignment: Qt.AlignVCenter
 
                                 QQC2.Label {
@@ -398,16 +347,12 @@ Kirigami.Page {
                                     width: parent.width
                                     height: parent.height
                                     text: "🎯"
-                                    font.pixelSize:
-                                        Kirigami.Units.iconSizes.smallMedium
+                                    font.pixelSize: Kirigami.Units.iconSizes.smallMedium
                                     textFormat: Text.PlainText
                                     horizontalAlignment: Text.AlignHCenter
                                     verticalAlignment: Text.AlignVCenter
-                                    Accessible.name:
-                                        settingsPage.translator.i18nc(
-                                            "@info:tooltip",
-                                            "This rule matches the link being opened."
-                                        )
+                                    Accessible.name: settingsPage.translator.i18nc("@info:tooltip",
+                                        "This rule matches the link being opened.")
 
                                     HoverHandler {
                                         id: matchingRuleIconHover
@@ -426,18 +371,13 @@ Kirigami.Page {
                                 id: enabledSwitch
 
                                 enabled: settingsPage.routingRuleModel.available
-                                Accessible.name:
-                                    settingsPage.translator.i18nc(
-                                        "@option:check",
-                                        "Enable rule %1",
-                                        ruleDelegate.pattern
-                                    )
+                                Accessible.name: settingsPage.translator.i18nc("@option:check", "Enable rule %1",
+                                    ruleDelegate.pattern)
                                 onToggled: {
                                     if (checked === ruleDelegate.ruleEnabled) {
                                         return
                                     }
-                                    if (!settingsPage.routingRuleModel.setRuleEnabled(
-                                            ruleDelegate.index, checked)) {
+                                    if (!settingsPage.routingRuleModel.setRuleEnabled(ruleDelegate.index, checked)) {
                                         checked = ruleDelegate.ruleEnabled
                                     }
                                 }
@@ -452,17 +392,11 @@ Kirigami.Page {
                             QQC2.ToolButton {
                                 enabled: settingsPage.routingRuleModel.available
                                 opacity: ruleDelegate.inactiveContentOpacity
-                                text: settingsPage.translator.i18nc(
-                                    "@action:button", "Edit…"
-                                )
+                                text: settingsPage.translator.i18nc("@action:button", "Edit...")
                                 icon.name: "document-edit"
                                 display: QQC2.AbstractButton.IconOnly
-                                Accessible.description:
-                                    settingsPage.translator.i18nc(
-                                        "@info:accessible",
-                                        "Edit rule %1",
-                                        ruleDelegate.pattern
-                                    )
+                                Accessible.description: settingsPage.translator.i18nc("@info:accessible",
+                                    "Edit rule %1", ruleDelegate.pattern)
                                 QQC2.ToolTip.visible: hovered
                                 QQC2.ToolTip.text: text
                                 QQC2.ToolTip.delay:
@@ -480,17 +414,11 @@ Kirigami.Page {
                             QQC2.ToolButton {
                                 enabled: settingsPage.routingRuleModel.available
                                 opacity: ruleDelegate.inactiveContentOpacity
-                                text: settingsPage.translator.i18nc(
-                                    "@action:button", "Remove"
-                                )
+                                text: settingsPage.translator.i18nc("@action:button", "Remove")
                                 icon.name: "edit-delete"
                                 display: QQC2.AbstractButton.IconOnly
-                                Accessible.description:
-                                    settingsPage.translator.i18nc(
-                                        "@info:accessible",
-                                        "Remove rule %1",
-                                        ruleDelegate.pattern
-                                    )
+                                Accessible.description: settingsPage.translator.i18nc("@info:accessible",
+                                    "Remove rule %1", ruleDelegate.pattern)
                                 QQC2.ToolTip.visible: hovered
                                 QQC2.ToolTip.text: text
                                 QQC2.ToolTip.delay:
@@ -520,33 +448,19 @@ Kirigami.Page {
         id: ruleEditor
 
         property int editedRow: -1
-        readonly property real naturalDialogHeight: Math.max(
-            implicitBackgroundHeight + topInset + bottomInset,
-            ruleEditorContent.implicitHeight + topPadding + bottomPadding
-                + (implicitHeaderHeight > 0
-                    ? implicitHeaderHeight + spacing
-                    : 0)
-                + (implicitFooterHeight > 0
-                    ? implicitFooterHeight + spacing
-                    : 0)
+        readonly property real naturalDialogHeight: Math.max(implicitBackgroundHeight + topInset + bottomInset,
+            ruleEditorContent.implicitHeight + topPadding + bottomPadding +
+            (implicitHeaderHeight > 0 ? implicitHeaderHeight + spacing: 0) +
+            (implicitFooterHeight > 0 ? implicitFooterHeight + spacing: 0)
         )
-        implicitWidth: Math.min(
-            parent.width - Kirigami.Units.gridUnit * 2,
-            Math.max(Kirigami.Units.gridUnit * 15, header.implicitWidth)
-        )
-        implicitHeight: Math.min(
-            naturalDialogHeight,
-            Math.max(0, parent.height - Kirigami.Units.gridUnit * 2)
-        )
+        implicitWidth: Math.min(parent.width - Kirigami.Units.gridUnit * 2, Math.max(Kirigami.Units.gridUnit * 15,
+            header.implicitWidth))
+        implicitHeight: Math.min(naturalDialogHeight, Math.max(0, parent.height - Kirigami.Units.gridUnit * 2))
         closePolicy: QQC2.Popup.CloseOnEscape
 
         title: editedRow < 0
-            ? settingsPage.translator.i18nc(
-                "@title:window", "Add automatic browser selection rule"
-            )
-            : settingsPage.translator.i18nc(
-                "@title:window", "Edit automatic browser selection rule"
-            )
+            ? settingsPage.translator.i18nc("@title:window", "Add automatic browser selection rule")
+            : settingsPage.translator.i18nc("@title:window", "Edit automatic browser selection rule")
         standardButtons: QQC2.Dialog.Ok | QQC2.Dialog.Cancel
         onClosed: settingsPage.routingRuleModel.clearError()
         onOpened: {
@@ -570,12 +484,9 @@ Kirigami.Page {
                 topPadding: Kirigami.Units.smallSpacing
                 bottomPadding: Kirigami.Units.largeSpacing * 2
                 spacing: Kirigami.Units.mediumSpacing
-                standardButtons: QQC2.DialogButtonBox.Ok
-                    | QQC2.DialogButtonBox.Cancel
+                standardButtons: QQC2.DialogButtonBox.Ok | QQC2.DialogButtonBox.Cancel
 
-                Component.onCompleted: confirmationButton = standardButton(
-                    QQC2.DialogButtonBox.Ok
-                )
+                Component.onCompleted: confirmationButton = standardButton(QQC2.DialogButtonBox.Ok)
 
                 Binding {
                     target: ruleEditorButtons.confirmationButton
@@ -602,22 +513,14 @@ Kirigami.Page {
 
         function updateProfiles(selectedProfileId, profileSelection) {
             const browserId = browserChooser.currentValue ?? ""
-            const browserIndex = indexOfValue(
-                settingsPage.routingRuleModel.browserOptions,
-                browserId
-            )
-            const browserOption = browserIndex < 0
-                ? null
-                : settingsPage.routingRuleModel.browserOptions[browserIndex]
+            const browserIndex = indexOfValue(settingsPage.routingRuleModel.browserOptions, browserId)
+            const browserOption = browserIndex < 0 ? null : settingsPage.routingRuleModel.browserOptions[browserIndex]
             const browserProfiles = browserOption?.profiles ?? []
 
             profileChoiceModel.clear()
             profileChoiceModel.append({
                 profileId: "",
-                displayName: settingsPage.translator.i18nc(
-                    "@item:inlistbox",
-                    "Profile set as default in Kruiser"
-                ),
+                displayName: settingsPage.translator.i18nc("@item:inlistbox", "Profile set as default in Kruiser"),
                 imageSource: "",
                 iconName: "meeting-organizer",
                 noSpecificProfile: true,
@@ -626,11 +529,8 @@ Kirigami.Page {
             if (Boolean(browserOption?.supportsInternalDefaultProfile)) {
                 profileChoiceModel.append({
                     profileId: "",
-                    displayName: settingsPage.translator.i18nc(
-                        "@item:inlistbox",
-                        "Profile set as default in %1",
-                        String(browserOption?.text ?? "")
-                    ),
+                    displayName: settingsPage.translator.i18nc("@item:inlistbox", "Profile set as default in %1",
+                        String(browserOption?.text ?? "")),
                     imageSource: "",
                     iconName: "user",
                     noSpecificProfile: true,
@@ -640,11 +540,8 @@ Kirigami.Page {
             if (Boolean(browserOption?.hasLastUsedProfile)) {
                 profileChoiceModel.append({
                     profileId: "",
-                    displayName: settingsPage.translator.i18nc(
-                        "@item:inlistbox",
-                        "%1's most recently used profile",
-                        String(browserOption?.text ?? "")
-                    ),
+                    displayName: settingsPage.translator.i18nc("@item:inlistbox", "%1's most recently used profile",
+                        String(browserOption?.text ?? "")),
                     imageSource: "",
                     iconName: "system-user-list",
                     noSpecificProfile: true,
@@ -653,10 +550,7 @@ Kirigami.Page {
             }
             profileChoiceModel.append({
                 profileId: "",
-                displayName: settingsPage.translator.i18nc(
-                    "@item:inlistbox",
-                    "Always ask when opening the link"
-                ),
+                displayName: settingsPage.translator.i18nc("@item:inlistbox", "Always ask when opening the link"),
                 imageSource: "",
                 iconName: "tag-people",
                 noSpecificProfile: true,
@@ -664,10 +558,8 @@ Kirigami.Page {
             })
             profileChoiceModel.append({
                 profileId: "",
-                displayName: settingsPage.translator.i18nc(
-                    "@item:inlistbox",
-                    "Ask when more than one profile is available"
-                ),
+                displayName: settingsPage.translator.i18nc("@item:inlistbox",
+                    "Ask when more than one profile is available"),
                 imageSource: "",
                 iconName: "system-users",
                 noSpecificProfile: true,
@@ -686,30 +578,24 @@ Kirigami.Page {
 
             let profileIndex = -1
             if (selectedProfileId.length > 0) {
-                for (let index = 0;
-                        index < profileChoiceModel.count; ++index) {
-                    if (profileChoiceModel.get(index).profileId
-                            === selectedProfileId) {
+                for (let index = 0; index < profileChoiceModel.count; ++index) {
+                    if (profileChoiceModel.get(index).profileId === selectedProfileId) {
                         profileIndex = index
                         break
                     }
                 }
             } else {
-                for (let index = 0;
-                        index < profileChoiceModel.count; ++index) {
+                for (let index = 0; index < profileChoiceModel.count; ++index) {
                     const choice = profileChoiceModel.get(index)
-                    if (choice.noSpecificProfile
-                            && choice.profileSelection === profileSelection) {
+                    if (choice.noSpecificProfile && choice.profileSelection === profileSelection) {
                         profileIndex = index
                         break
                     }
                 }
             }
             if (profileIndex < 0) {
-                for (let index = 0;
-                        index < profileChoiceModel.count; ++index) {
-                    if (profileChoiceModel.get(index).profileSelection
-                            === "ask-if-multiple") {
+                for (let index = 0; index < profileChoiceModel.count; ++index) {
+                    if (profileChoiceModel.get(index).profileSelection === "ask-if-multiple") {
                         profileIndex = index
                         break
                     }
@@ -728,16 +614,11 @@ Kirigami.Page {
             open()
         }
 
-        function openForEdit(
-                row, pattern, browserId, profileId,
-                profileSelection, enabled) {
+        function openForEdit(row, pattern, browserId, profileId, profileSelection, enabled) {
             settingsPage.routingRuleModel.clearError()
             editedRow = row
             patternField.text = pattern
-            browserChooser.currentIndex = indexOfValue(
-                settingsPage.routingRuleModel.browserOptions,
-                browserId
-            )
+            browserChooser.currentIndex = indexOfValue(settingsPage.routingRuleModel.browserOptions, browserId)
             updateProfiles(profileId, profileSelection)
             enabledChooser.checked = enabled
             open()
@@ -749,25 +630,12 @@ Kirigami.Page {
                 ? profileChoiceModel.get(profileChooser.currentIndex)
                 : null
             const profileId = String(profileChoice?.profileId ?? "")
-            const profileSelection = String(
-                profileChoice?.profileSelection ?? "browser-default"
-            )
+            const profileSelection = String(profileChoice?.profileSelection ?? "browser-default")
             const saved = editedRow < 0
-                ? settingsPage.routingRuleModel.addRule(
-                    patternField.text,
-                    browserId,
-                    profileId,
-                    profileSelection,
-                    enabledChooser.checked
-                )
-                : settingsPage.routingRuleModel.updateRule(
-                    editedRow,
-                    patternField.text,
-                    browserId,
-                    profileId,
-                    profileSelection,
-                    enabledChooser.checked
-                )
+                ? settingsPage.routingRuleModel.addRule(patternField.text, browserId, profileId, profileSelection,
+                    enabledChooser.checked)
+                : settingsPage.routingRuleModel.updateRule(editedRow, patternField.text, browserId, profileId,
+                    profileSelection, enabledChooser.checked)
             if (saved) {
                 close()
             }
@@ -794,8 +662,7 @@ Kirigami.Page {
 
                 Kirigami.InlineMessage {
                     Layout.fillWidth: true
-                    visible:
-                        settingsPage.routingRuleModel.errorMessage.length > 0
+                    visible: settingsPage.routingRuleModel.errorMessage.length > 0
                     text: settingsPage.routingRuleModel.errorMessage
                     type: Kirigami.MessageType.Error
                 }
@@ -803,21 +670,13 @@ Kirigami.Page {
                 FormCard.FormTextFieldDelegate {
                     id: patternField
 
-                    label: settingsPage.translator.i18nc(
-                        "@label:textbox", "URL pattern"
-                    )
-                    description: settingsPage.translator.i18nc(
-                        "@info:whatsthis",
-                        "Use * to match any text. In the host, *. matches zero or more domain levels and *.. matches one or more."
-                    )
-                    placeholderText: settingsPage.translator.i18nc(
-                        "@info:placeholder", "*://*.example.com/*"
-                    )
-                    inputMethodHints: Qt.ImhNoAutoUppercase
-                        | Qt.ImhNoPredictiveText
+                    label: settingsPage.translator.i18nc("@label:textbox", "URL pattern")
+                    description: settingsPage.translator.i18nc("@info:whatsthis", "Use * to match any text. In the " +
+                        "host, *. matches zero or more domain levels and *.. matches one or more.")
+                    placeholderText: settingsPage.translator.i18nc("@info:placeholder", "*://*.example.com/*")
+                    inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
                     onAccepted: ruleEditor.save()
-                    onTextEdited:
-                        settingsPage.routingRuleModel.clearError()
+                    onTextEdited: settingsPage.routingRuleModel.clearError()
                 }
 
                 FormCard.FormDelegateSeparator {}
@@ -825,31 +684,23 @@ Kirigami.Page {
                 FormIconComboBoxDelegate {
                     id: browserChooser
 
-                    text: settingsPage.translator.i18nc(
-                        "@label:listbox", "Browser"
-                    )
+                    text: settingsPage.translator.i18nc("@label:listbox", "Browser")
                     model: settingsPage.routingRuleModel.browserOptions
                     textRole: "text"
                     valueRole: "id"
-                    currentIconName: currentIndex < 0
-                        ? ""
-                        : String(model[currentIndex]?.iconName ?? "")
-                    comboBoxDelegate:
-                        KirigamiAddonsDelegates.RoundedItemDelegate {
+                    currentIconName: currentIndex < 0 ? "" : String(model[currentIndex]?.iconName ?? "")
+                    comboBoxDelegate: KirigamiAddonsDelegates.RoundedItemDelegate {
                         required property int index
                         required property var model
 
                         implicitWidth: ListView.view
                             ? ListView.view.width
                             : Kirigami.Units.gridUnit * 16
-                        text: String(
-                            model[browserChooser.textRole] ?? ""
-                        )
+                        text: String(model[browserChooser.textRole] ?? "")
                         icon.name: String(model.iconName ?? "")
                         icon.width: Kirigami.Units.iconSizes.medium
                         icon.height: Kirigami.Units.iconSizes.medium
-                        highlighted:
-                            browserChooser.highlightedIndex === index
+                        highlighted: browserChooser.highlightedIndex === index
                     }
                     onActivated: {
                         settingsPage.routingRuleModel.clearError()
@@ -862,88 +713,56 @@ Kirigami.Page {
                 FormIconComboBoxDelegate {
                     id: profileChooser
 
-                    readonly property bool currentNoSpecificProfile:
-                        currentIndex < 0
-                        || Boolean(
-                            profileChoiceModel.get(
-                                currentIndex
-                            ).noSpecificProfile
-                        )
+                    readonly property bool currentNoSpecificProfile: currentIndex < 0
+                        || Boolean(profileChoiceModel.get(currentIndex).noSpecificProfile)
 
-                    text: settingsPage.translator.i18nc(
-                        "@label:listbox", "Profile"
-                    )
+                    text: settingsPage.translator.i18nc("@label:listbox", "Profile")
                     model: profileChoiceModel
                     textRole: "displayName"
                     valueRole: "profileId"
-                    currentIsAvatar: currentIndex >= 0
-                        && !currentNoSpecificProfile
-                    currentIconName: currentIndex >= 0
-                        ? String(
-                            profileChoiceModel.get(currentIndex).iconName ?? ""
-                        )
+                    currentIsAvatar: currentIndex >= 0 && !currentNoSpecificProfile
+                    currentIconName: currentIndex >= 0 ? String(profileChoiceModel.get(currentIndex).iconName ?? "") : ""
+                    currentImageSource: currentIndex >= 0 && !currentNoSpecificProfile
+                        ? profileChoiceModel.get(currentIndex).imageSource ?? ""
                         : ""
-                    currentImageSource: currentIndex >= 0
-                            && !currentNoSpecificProfile
-                        ? profileChoiceModel.get(currentIndex).imageSource
-                            ?? ""
-                        : ""
-                    comboBoxDelegate:
-                        KirigamiAddonsDelegates.RoundedItemDelegate {
+                    comboBoxDelegate: KirigamiAddonsDelegates.RoundedItemDelegate {
                         id: profileChoiceDelegate
 
                         required property int index
                         required property var model
 
-                        readonly property string profileDisplayName:
-                            String(model[profileChooser.textRole] ?? "")
-                        readonly property bool noSpecificProfile:
-                            Boolean(model.noSpecificProfile)
-                        readonly property url profileImageSource:
-                            model.imageSource ?? ""
-                        readonly property string profileIconName:
-                            String(model.iconName ?? "")
+                        readonly property string profileDisplayName: String(model[profileChooser.textRole] ?? "")
+                        readonly property bool noSpecificProfile: Boolean(model.noSpecificProfile)
+                        readonly property url profileImageSource: model.imageSource ?? ""
+                        readonly property string profileIconName: String(model.iconName ?? "")
 
-                        implicitWidth: ListView.view
-                            ? ListView.view.width
-                            : Kirigami.Units.gridUnit * 16
+                        implicitWidth: ListView.view ? ListView.view.width : Kirigami.Units.gridUnit * 16
                         text: profileDisplayName
-                        highlighted:
-                            profileChooser.highlightedIndex === index
+                        highlighted: profileChooser.highlightedIndex === index
 
                         contentItem: RowLayout {
                             spacing: Kirigami.Units.smallSpacing
 
                             ProfileAvatar {
-                                Layout.preferredWidth:
-                                    Kirigami.Units.iconSizes.medium
-                                Layout.preferredHeight:
-                                    Kirigami.Units.iconSizes.medium
-                                visible:
-                                    !profileChoiceDelegate.noSpecificProfile
-                                displayName:
-                                    profileChoiceDelegate.profileDisplayName
-                                source:
-                                    profileChoiceDelegate.profileImageSource
+                                Layout.preferredWidth: Kirigami.Units.iconSizes.medium
+                                Layout.preferredHeight: Kirigami.Units.iconSizes.medium
+                                visible: !profileChoiceDelegate.noSpecificProfile
+                                displayName: profileChoiceDelegate.profileDisplayName
+                                source: profileChoiceDelegate.profileImageSource
                                 Accessible.ignored: true
                             }
 
                             Kirigami.Icon {
-                                Layout.preferredWidth:
-                                    Kirigami.Units.iconSizes.medium
-                                Layout.preferredHeight:
-                                    Kirigami.Units.iconSizes.medium
-                                visible:
-                                    profileChoiceDelegate.noSpecificProfile
-                                source:
-                                    profileChoiceDelegate.profileIconName
+                                Layout.preferredWidth: Kirigami.Units.iconSizes.medium
+                                Layout.preferredHeight: Kirigami.Units.iconSizes.medium
+                                visible: profileChoiceDelegate.noSpecificProfile
+                                source: profileChoiceDelegate.profileIconName
                                 Accessible.ignored: true
                             }
 
                             QQC2.Label {
                                 Layout.fillWidth: true
-                                text:
-                                    profileChoiceDelegate.profileDisplayName
+                                text: profileChoiceDelegate.profileDisplayName
                                 color: profileChoiceDelegate.highlighted
                                     ? profileChoiceDelegate.palette.highlightedText
                                     : profileChoiceDelegate.palette.text
@@ -958,9 +777,7 @@ Kirigami.Page {
                 FormCard.FormSwitchDelegate {
                     id: enabledChooser
 
-                    text: settingsPage.translator.i18nc(
-                        "@option:check", "Enabled"
-                    )
+                    text: settingsPage.translator.i18nc("@option:check", "Enabled")
                 }
             }
         }
@@ -971,33 +788,23 @@ Kirigami.Page {
 
         property int ruleRow: -1
 
-        title: settingsPage.translator.i18nc(
-            "@title:window", "Remove automatic browser selection rule?"
-        )
-        subtitle: settingsPage.translator.i18nc(
-            "@info",
-            "This automatic browser selection rule will be permanently removed."
-        )
+        title: settingsPage.translator.i18nc("@title:window", "Remove automatic browser selection rule?")
+        subtitle: settingsPage.translator.i18nc("@info",
+            "This automatic browser selection rule will be permanently removed.")
         dialogType: Kirigami.PromptDialog.Warning
         standardButtons: QQC2.Dialog.NoButton
         customFooterActions: [
             Kirigami.Action {
                 enabled: settingsPage.routingRuleModel.available
-                text: settingsPage.translator.i18nc(
-                    "@action:button", "Remove"
-                )
+                text: settingsPage.translator.i18nc("@action:button", "Remove")
                 icon.name: "edit-delete"
                 onTriggered: {
-                    settingsPage.routingRuleModel.removeRule(
-                        removeDialog.ruleRow
-                    )
+                    settingsPage.routingRuleModel.removeRule(removeDialog.ruleRow)
                     removeDialog.close()
                 }
             },
             Kirigami.Action {
-                text: settingsPage.translator.i18nc(
-                    "@action:button", "Cancel"
-                )
+                text: settingsPage.translator.i18nc("@action:button", "Cancel")
                 icon.name: "dialog-cancel"
                 onTriggered: removeDialog.reject()
             }

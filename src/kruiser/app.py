@@ -42,6 +42,7 @@ from kruiser.domain import (
 )
 from kruiser.domains import DomainResolver
 from kruiser.i18n import _
+from kruiser.icon_provider import ThemedIconImageProvider
 from kruiser.launcher import ProcessLauncher
 from kruiser.models import (
     BrowserListModel,
@@ -85,9 +86,7 @@ def _demo_browser(
         Profile(
             id=f"profile-{index}",
             display_name=profile_name,
-            directory_name=(
-                profile_name if provider_type == "chromium" else None
-            ),
+            directory_name=(profile_name if provider_type == "chromium" else None),
             absolute_path=None,
             is_last_used=index == 0,
         )
@@ -132,19 +131,9 @@ def _seed_demo_defaults(
     preferences: Preferences, browsers: tuple[Browser, ...]
 ) -> None:
     flatpak_browser = browsers[4]
-    preferences.save_defaults(
-        flatpak_browser.id,
-        flatpak_browser.profiles[1].id,
-        save_browser=True,
-        save_profile=True,
-    )
+    preferences.save_defaults(flatpak_browser.id, flatpak_browser.profiles[1].id, save_browser=True, save_profile=True,)
     snap_browser = browsers[6]
-    preferences.save_defaults(
-        snap_browser.id,
-        snap_browser.profiles[2].id,
-        save_browser=False,
-        save_profile=True,
-    )
+    preferences.save_defaults(snap_browser.id, snap_browser.profiles[2].id, save_browser=False, save_profile=True,)
     demo_patterns = (
         "invent.kde.org*",
         "github.com/*",
@@ -167,11 +156,7 @@ def _seed_demo_defaults(
             RoutingRule(
                 pattern=pattern,
                 browser_id=browsers[index].id,
-                profile_id=(
-                    browsers[index].profiles[0].id
-                    if index % 2 == 0
-                    else None
-                ),
+                profile_id=(browsers[index].profiles[0].id if index % 2 == 0 else None),
                 enabled=True,
             )
             for index, pattern in enumerate(demo_patterns)
@@ -188,24 +173,16 @@ def _license_text() -> str:
     else:
         for package_path in package_distribution.files or ():
             if package_path.name == _LICENSE_FILE_NAME:
-                candidates.append(
-                    Path(package_distribution.locate_file(package_path))
-                )
+                candidates.append(Path(package_distribution.locate_file(package_path)))
 
-    candidates.append(
-        Path(__file__).resolve().parents[2]
-        / _LICENSE_FILE_NAME
-    )
+    candidates.append(Path(__file__).resolve().parents[2] / _LICENSE_FILE_NAME)
     for candidate in dict.fromkeys(candidates):
         try:
             return candidate.read_text(encoding="utf-8")
         except (OSError, UnicodeError):
             continue
 
-    return (
-        "GNU General Public License, version 3 only\n"
-        "https://www.gnu.org/licenses/gpl-3.0.html"
-    )
+    return ("GNU General Public License, version 3 only\n" "https://www.gnu.org/licenses/gpl-3.0.html")
 
 
 def _demo_mode_enabled(
@@ -646,6 +623,7 @@ def run(
     )
 
     engine = QQmlApplicationEngine()
+    engine.addImageProvider("kruiser-theme-icon", ThemedIconImageProvider())
     translation_context = _install_qml_translation_context(engine)
     engine.setInitialProperties(
         {

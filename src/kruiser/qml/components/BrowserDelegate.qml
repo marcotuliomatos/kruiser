@@ -21,43 +21,25 @@ Kirigami.AbstractCard {
     required property bool reorderEnabled
     required property var translator
     property bool current: false
-    readonly property string installationLabel:
-        installationKind === "flatpak"
-            ? translator.i18nc("@info", "Flatpak installation")
-            : installationKind === "snap"
-                ? translator.i18nc("@info", "Snap installation")
-                : ""
-    readonly property string profileCountDescription: translator.i18ncp(
-        "@info:accessible",
-        "%1 profile.",
-        "%1 profiles.",
-        profileCount
-    )
+    readonly property string installationLabel: installationKind === "flatpak" ? translator.i18nc("@info",
+        "Flatpak installation") : (installationKind === "snap" ? translator.i18nc("@info", "Snap installation") : "")
+    readonly property string profileCountDescription: translator.i18ncp("@info:accessible", "%1 profile.",
+        "%1 profiles.", profileCount)
 
     signal chosen()
     signal doubleChosen()
     signal moveRequested(int oldIndex, int newIndex)
 
-    implicitHeight: Math.max(
-        implicitBackgroundHeight + topInset + bottomInset,
-        implicitContentHeight + topPadding + bottomPadding
-    )
+    implicitHeight: Math.max(implicitBackgroundHeight + topInset + bottomInset, implicitContentHeight + topPadding
+        + bottomPadding)
     showClickFeedback: true
     highlighted: selected
     activeFocusOnTab: false
 
     Accessible.role: Accessible.ListItem
     Accessible.name: displayName
-    Accessible.description: [
-        profileCountDescription,
-        installationLabel,
-        savedDefaultProfileName.length > 0
-            ? translator.i18nc(
-                "@info:accessible",
-                "Default profile: %1",
-                savedDefaultProfileName
-            )
-            : ""
+    Accessible.description: [profileCountDescription, installationLabel, savedDefaultProfileName.length > 0 ?
+        translator.i18nc("@info:accessible", "Default profile: %1", savedDefaultProfileName) : ""
     ].filter(description => description.length > 0).join(" ")
     Accessible.selected: selected
     Accessible.onPressAction: chosen()
@@ -139,12 +121,7 @@ Kirigami.AbstractCard {
         KirigamiDelegates.TitleSubtitle {
             Layout.fillWidth: true
             title: root.displayName
-            subtitle: root.translator.i18ncp(
-                "@label",
-                "%1 profile",
-                "%1 profiles",
-                root.profileCount
-            )
+            subtitle: root.translator.i18ncp("@label", "%1 profile", "%1 profiles", root.profileCount)
             selected: root.selected
             elide: Text.ElideRight
         }
@@ -152,9 +129,7 @@ Kirigami.AbstractCard {
         Kirigami.Badge {
             Layout.alignment: Qt.AlignVCenter
             visible: root.savedDefault
-            text: root.translator.i18nc(
-                "@label:badge", "Default browser"
-            )
+            text: root.translator.i18nc("@label:badge", "Default browser")
         }
 
         Kirigami.Badge {
