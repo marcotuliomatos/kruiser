@@ -250,6 +250,16 @@ def build_argument_parser() -> argparse.ArgumentParser:
         action="store_true",
         help=_("always show the browser choice"),
     )
+    parser.add_argument(
+        "--register",
+        action="store_true",
+        help="register Kruiser as the per-user HTTP/HTTPS handler",
+    )
+    parser.add_argument(
+        "--unregister",
+        action="store_true",
+        help="remove Kruiser's per-user desktop integration",
+    )
     return parser
 
 
@@ -307,31 +317,17 @@ def _route_decision(
     preferences: Preferences | None,
 ) -> _RouteDecision:
     start_row = 0
-    while url and (
-        match := find_matching_rule_definition(
-            rules, url, start_row=start_row
-        )
-    ) is not None:
+    while url and (match := find_matching_rule_definition(rules, url, start_row=start_row)) is not None:
         row, rule = match
         start_row = row + 1
-        browser = next(
-            (
-                candidate
-                for candidate in browsers
-                if candidate.id == rule.browser_id
-            ),
-            None,
-        )
+        browser = next((candidate for candidate in browsers if candidate.id == rule.browser_id), None,)
+
         if browser is None:
             continue
 
         if rule.profile_id is not None:
             profile = next(
-                (
-                    candidate
-                    for candidate in browser.profiles
-                    if profile_has_id(candidate, rule.profile_id)
-                ),
+                (candidate for candidate in browser.profiles if profile_has_id(candidate, rule.profile_id)),
                 None,
             )
             if profile is None:
@@ -343,9 +339,7 @@ def _route_decision(
 
         if rule.profile_selection is ProfileSelection.ASK_IF_MULTIPLE:
             if len(browser.profiles) == 1:
-                return _RouteDecision(
-                    (browser, browser.profiles[0]), False, row
-                )
+                return _RouteDecision((browser, browser.profiles[0]), False, row)
             return _RouteDecision((browser, None), True, row)
 
         if rule.profile_selection is ProfileSelection.LAST_USED:
@@ -364,10 +358,7 @@ def _route_decision(
         return _RouteDecision((browser, profile), profile is None, row)
 
     route = _default_route(browsers, preferences)
-    return _RouteDecision(
-        route,
-        route is not None and route[1] is None,
-    )
+    return _RouteDecision(route, route is not None and route[1] is None,)
 
 
 def _restore_default_options(
@@ -378,24 +369,14 @@ def _restore_default_options(
     if route is None or preferences is None:
         return
     browser, profile = route
-    controller.makeBrowserDefault = (
-        preferences.default_browser_id() == browser.id
-    )
+    controller.makeBrowserDefault = (preferences.default_browser_id() == browser.id)
     controller.makeProfileDefault = (
-        profile is not None
-        and profile_has_id(
-            profile, preferences.default_profile_id(browser.id)
-        )
+        profile is not None and profile_has_id(profile, preferences.default_profile_id(browser.id))
     )
 
 
-def _align_matching_rule(
-    model: RoutingRuleListModel, rule_row: int
-) -> None:
-    while (
-        (matching := model.matching_rule) is not None
-        and matching[0] != rule_row
-    ):
+def _align_matching_rule(model: RoutingRuleListModel, rule_row: int) -> None:
+    while ((matching := model.matching_rule) is not None and matching[0] != rule_row):
         model.skip_matching_rule(matching[0])
 
 
@@ -405,7 +386,9 @@ def _synchronize_decision(
     routing_rule_model: RoutingRuleListModel,
     preferences: Preferences | None,
 ) -> None:
-    _align_matching_rule(routing_rule_model, decision.rule_row)
+    while ((matching := routing_rule_model.matching_rule) is not None and matching[0] != decision.rule_row):
+        routing_rule_model.skip_matching_rule(matching[0])
+
     controller.synchronize_route_selection(
         decision.route,
         show_profile_choice=decision.show_profiles,
@@ -470,6 +453,8 @@ def run(
 ) -> int:
     parser = build_argument_parser()
     arguments = parser.parse_args(argv)
+    if arguments.register or arguments.unregister:
+        parser.error("--register and --unregister must be used alone")
     demo_mode = _demo_mode_enabled()
 
     os.environ.setdefault("QT_QUICK_CONTROLS_STYLE", "org.kde.desktop")

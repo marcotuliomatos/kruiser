@@ -77,6 +77,7 @@ An installed package provides the usual commands:
 kruiser https://invent.kde.org/
 kruiser invent.kde.org/
 kruiser --choose https://invent.kde.org/
+python -m kruiser --register
 KRUISER_DEMO=1 kruiser
 kruiser --version
 ```
@@ -149,8 +150,9 @@ state directly; a failed check simply uses the normal discovery path.
 
 Kruiser is a PEP 517 package. `pyproject.toml` is the sole build entry point,
 and Hatchling produces a platform-independent Python wheel. Its custom build
-hook compiles the gettext catalogs and renders the KDE desktop and AppStream
-metadata. To build both a source distribution and a wheel:
+hook compiles the gettext catalogs, packages the KDE desktop template and
+renders the AppStream metadata. To build both a source distribution and a
+wheel:
 
 ```bash
 .venv/bin/python -m build
@@ -162,19 +164,23 @@ the source. The Qt, PySide, PyGObject and KDE bindings remain
 distribution-provided system dependencies and are deliberately not fetched
 from PyPI.
 
-Ensure that `~/.local/bin` is in `PATH`. Installation does not change the
-default browser. To register Kruiser as the HTTP and HTTPS handler:
+To install the per-user desktop entry and register Kruiser as the default web
+browser and HTTP/HTTPS handler, run:
 
 ```bash
-xdg-settings set default-web-browser io.github.marcotuliomatos.kruiser.desktop
-xdg-settings set default-url-scheme-handler http io.github.marcotuliomatos.kruiser.desktop
-xdg-settings set default-url-scheme-handler https io.github.marcotuliomatos.kruiser.desktop
+python -m kruiser --register
 ```
 
+The generated desktop entry contains the absolute path of the launcher in the
+environment where Kruiser is installed. It does not depend on the graphical
+session's `PATH`. Running the command again safely updates that path.
+
 To uninstall Kruiser, first choose another default browser if necessary, then
-remove the Python package from the environment where it was installed:
+remove its per-user desktop integration and uninstall the Python package from
+the environment where it was installed:
 
 ```bash
+python -m kruiser --unregister
 .venv/bin/python -m pip uninstall kruiser
 ```
 
@@ -188,8 +194,11 @@ python -m installer --destdir="$pkgdir" dist/*.whl
 
 The distribution package must declare `publicsuffixlist` as a runtime
 dependency rather than vendor it. GNU `msgfmt` is a build dependency because
-the wheel contains the compiled translation catalogs. Uninstalling does not
-pick a replacement default browser.
+the wheel contains the compiled translation catalogs. The wheel deliberately
+does not install an active desktop entry: every user who wants Kruiser as a
+handler runs `python -m kruiser --register`, which creates one with the correct
+launcher for that installation. Uninstalling does not pick a replacement
+default browser.
 
 The project version and all Python package metadata have a single source of
 truth in `pyproject.toml`. The build hook uses that version for AppStream
@@ -306,8 +315,6 @@ sh -n Messages.sh
 local/scripts/check-translations.sh
 /usr/lib/qt6/bin/qmllint -I /usr/lib/qt6/qml -I src/kruiser/qml \
   src/kruiser/qml/Main.qml src/kruiser/qml/components/*.qml
-desktop-file-validate \
-  .venv/share/applications/io.github.marcotuliomatos.kruiser.desktop
 appstreamcli validate --no-net \
   .venv/share/metainfo/io.github.marcotuliomatos.kruiser.metainfo.xml
 KRUISER_DEMO=1 .venv/bin/python -m kruiser

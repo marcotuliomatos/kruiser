@@ -16,6 +16,7 @@ class CustomBuildHook(BuildHookInterface):
     """Build KDE translations and metadata into the wheel data directory."""
 
     _temporary_directory: tempfile.TemporaryDirectory[str] | None = None
+    _desktop_template = "io.github.marcotuliomatos.kruiser.desktop.in"
 
     def initialize(self, version: str, build_data: dict[str, Any]) -> None:
         del version
@@ -37,10 +38,11 @@ class CustomBuildHook(BuildHookInterface):
 
         shared_data = build_data.setdefault("shared_data", {})
         shared_data[str(staging_root / "locale")] = "share/locale"
-        shared_data[str(staging_root / "applications")] = (
-            "share/applications"
-        )
         shared_data[str(staging_root / "metainfo")] = "share/metainfo"
+        force_include = build_data.setdefault("force_include", {})
+        force_include[str(Path(self.root) / self._desktop_template)] = (
+            f"kruiser/{self._desktop_template}"
+        )
 
     def finalize(
         self,
@@ -83,15 +85,6 @@ class CustomBuildHook(BuildHookInterface):
             )
 
     def _render_metadata(self, staging_root: Path) -> None:
-        self._render_template(
-            "io.github.marcotuliomatos.kruiser.desktop.in",
-            staging_root
-            / "applications"
-            / "io.github.marcotuliomatos.kruiser.desktop",
-            "@KRUISER_EXECUTABLE@",
-            "kruiser",
-            expected_occurrences=2,
-        )
         self._render_template(
             "io.github.marcotuliomatos.kruiser.metainfo.xml.in",
             staging_root
