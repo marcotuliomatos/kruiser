@@ -109,6 +109,25 @@ class LinkMatchesTests(unittest.TestCase):
             link_matches("meu.*..dominio.com/*", "https://meu.dominio.com/")
         )
 
+    def test_domain_tokens_cannot_consume_the_path_query_or_fragment(self) -> None:
+        for prefix in ("", "*://"):
+            for token in ("*.", "*.."):
+                pattern = prefix + token + "example.org/*"
+                for delimiter in ("/", "?", "#"):
+                    url = "https://unrelated.test" + delimiter + "a.example.org/page"
+                    with self.subTest(pattern=pattern, url=url):
+                        self.assertFalse(link_matches(pattern, url))
+
+    def test_ordinary_star_after_domain_can_match_the_rest_of_the_url(self) -> None:
+        self.assertTrue(link_matches("*.example.org*", "https://a.example.org/a/b"))
+
+    def test_domain_tokens_with_credentials_port_and_multiple_levels(self) -> None:
+        pattern = "https://user@*.example.*..org:8443/*"
+        self.assertTrue(link_matches(pattern, "https://user@example.co.org:8443/a"))
+        self.assertTrue(link_matches(pattern, "https://user@a.b.example.co.org:8443/a"))
+        self.assertFalse(link_matches(pattern, "https://user@example.org:8443/a"))
+        self.assertFalse(link_matches(pattern, "https://user@example.co.org:8080/a"))
+
     def test_domain_level_tokens_are_special_only_in_host(self) -> None:
         self.assertFalse(
             link_matches(

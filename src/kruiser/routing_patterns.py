@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import re
+
 
 def wildcard_matches(pattern: str, value: str) -> bool:
     pattern_index = 0
@@ -42,53 +44,62 @@ def link_matches(pattern: str, url: str) -> bool:
         if separator:
             value = schemeless_url
 
+    authority_start = scheme_separator + 3 if scheme_is_explicit else 0
+    pattern_host_start, pattern_host_end = _host_span(pattern, authority_start)
+    host_pattern = pattern[pattern_host_start:pattern_host_end]
+    tokens = tuple(_DOMAIN_LEVEL.finditer(host_pattern))
+    if not tokens:
+        return any(
+            wildcard_matches(pattern, variant) for variant in _root_path_variants(value)
+        )
+
+    if scheme_is_explicit and "://" not in value:
+        return False
+    value_start = value.index("://") + 3 if scheme_is_explicit else 0
+    host_start, host_end = _host_span(value, value_start)
+    boundaries = [host_start]
+    boundaries.extend(i + 1 for i in range(host_start, host_end) if value[i] == ".")
+
+    positions = {0}
+    start = 0
+    for token in tokens:
+        # Ordinary globs still match the complete URL. Only the domain tokens
+        # must start at a label boundary and consume complete host labels.
+        glob = pattern[start : pattern_host_start + token.start()]
+        starts = {
+            end
+            for end in boundaries
+            if any(
+                pos <= end and wildcard_matches(glob, value[pos:end])
+                for pos in positions
+            )
+        }
+        positions = set(starts) if token.group() == "*." else set()
+        for pos in starts:
+            while (dot := value.find(".", pos, host_end)) > pos:
+                pos = dot + 1
+                positions.add(pos)
+        if not positions:
+            return False
+        start = pattern_host_start + token.end()
+
     return any(
-        wildcard_matches(pattern_variant, value_variant)
-        for pattern_variant in _host_pattern_variants(
-            pattern,
-            scheme_separator + 3 if scheme_is_explicit else 0,
-        )
-        for value_variant in _root_path_variants(value)
+        wildcard_matches(pattern[start:], variant[pos:])
+        for variant in _root_path_variants(value)
+        for pos in positions
     )
 
 
-def _host_pattern_variants(
-    pattern: str, authority_start: int
-) -> tuple[str, ...]:
-    delimiters = tuple(
-        position
-        for mark in "/?#"
-        if (position := pattern.find(mark, authority_start)) >= 0
-    )
-    authority_end = min(delimiters, default=len(pattern))
-    host_pattern = pattern[authority_start:authority_end]
+# Only a whole label at the start of the host or immediately after a dot
+# introduces a domain-level wildcard. All other stars keep their glob meaning.
+_DOMAIN_LEVEL = re.compile(r"(?<![^.])\*\.\.?")
+_AUTHORITY_HOST = re.compile(r"(?:[^/?#]*@)?(\[[^/?#\]]*\]|[^:/?#]*)")
 
-    variants = [""]
-    index = 0
-    while index < len(host_pattern):
-        at_label_start = index == 0 or host_pattern[index - 1] == "."
-        if at_label_start and host_pattern.startswith("*..", index):
-            variants = [variant + "*." for variant in variants]
-            index += 3
-            continue
-        if at_label_start and host_pattern.startswith("*.", index):
-            variants = [
-                variant + replacement
-                for variant in variants
-                for replacement in ("", "*.")
-            ]
-            index += 2
-            continue
 
-        variants = [variant + host_pattern[index] for variant in variants]
-        index += 1
-
-    return tuple(
-        dict.fromkeys(
-            pattern[:authority_start] + variant + pattern[authority_end:]
-            for variant in variants
-        )
-    )
+def _host_span(value: str, authority_start: int) -> tuple[int, int]:
+    match = _AUTHORITY_HOST.match(value, authority_start)
+    assert match is not None
+    return match.span(1)
 
 
 def _root_path_variants(value: str) -> tuple[str, ...]:
