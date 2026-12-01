@@ -322,7 +322,8 @@ def discover_profiles(
             )
 
         config_home = _environment_path(environment, "CHROME_CONFIG_HOME")
-        if config_home is not None:
+        # Brave resolves its default profile root through XDG directly.
+        if config_home is not None and installation_id != "brave-native":
             environment = {
                 **environment,
                 "XDG_CONFIG_HOME": str(config_home),

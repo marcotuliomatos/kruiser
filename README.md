@@ -8,7 +8,7 @@ showing a window.
 
 ## Install from source
 
-Kruiser requires Python 3.11+, Qt and PySide6 6.8+, PyGObject with GIO,
+Kruiser requires Python 3.11+, Qt and PySide6 6.8+, PyGObject 3.46+ with GIO,
 and KDE Frameworks 6.24+ with Kirigami, Kirigami Addons, KConfig,
 KGuiAddons Python bindings, KI18n QML, and QQC2 Desktop Style. Install
 these from your distribution. Building from source also requires GNU gettext.
@@ -64,8 +64,7 @@ save a browser and profile for the current domain directly from the chooser.
 ## Browser support
 
 Kruiser discovers HTTP and HTTPS handlers through GIO. Other registered
-browsers can open links with their own defaults. Profile selection is
-available for the following recognized installations:
+browsers can open links with their own defaults. Kruiser looks for local profiles in the following recognized installations:
 
 | Browser | Native | Flatpak | Snap |
 | --- | --- | --- | --- |
@@ -78,7 +77,7 @@ available for the following recognized installations:
 | Thorium | Yes | — | — |
 | Yandex Browser | Yes | Yes | — |
 
-Support depends on the package's launcher and profile layout. Kruiser reads
+If the package uses an unfamiliar profile layout, only its default is available. Kruiser reads
 local profile metadata and avatars. Browsing history, cookies, and passwords
 are outside the scope of discovery.
 

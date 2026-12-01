@@ -145,7 +145,7 @@ class RoutingRulePreferencesTests(unittest.TestCase):
                 preferences.refresh_fast_startup_state((browser,))
 
         write.assert_called_once()
-        self.assertEqual(write.call_args.args[0]["version"], 5)
+        self.assertEqual(write.call_args.args[0]["version"], 6)
 
     def test_saving_rules_invalidates_fast_state(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

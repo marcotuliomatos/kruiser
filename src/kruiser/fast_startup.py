@@ -16,7 +16,7 @@ if TYPE_CHECKING:
     from kruiser.domain import Browser, Profile
     from kruiser.routing import RoutingRule
 
-_FAST_STATE_VERSION = 5
+_FAST_STATE_VERSION = 6
 _FAST_STATE_FILE_NAME = "fast-startup.json"
 _DEMO_ENV = "KRUISER_DEMO"
 

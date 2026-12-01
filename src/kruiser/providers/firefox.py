@@ -120,7 +120,10 @@ INSTALLATIONS = {
     ),
     "zen-native": Installation(
         kind="native",
-        profile_roots=(ProfileRoot(Path(".zen")),),
+        profile_roots=(
+            ProfileRoot(Path(".zen")),
+            ProfileRoot(Path("zen"), "xdg_config"),
+        ),
         executable_names=("zen", "zen-bin"),
     ),
     "zen-flatpak": Installation(
@@ -128,6 +131,7 @@ INSTALLATIONS = {
         package_id="app.zen_browser.zen",
         profile_roots=(
             ProfileRoot(Path(".var/app/app.zen_browser.zen/.zen")),
+            ProfileRoot(Path(".var/app/app.zen_browser.zen/config/zen")),
         ),
         resource_paths=(Path("zen/browser/omni.ja"),),
     ),
