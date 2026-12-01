@@ -135,7 +135,7 @@ def merge_metainfo(template, output, pyproject, catalogs):
     if pyproject is not None:
         with pyproject.open("rb") as project_file:
             version = tomllib.load(project_file)["project"]["version"]
-        if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:\.[0-9]+)?", version):
+        if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:\.[0-9]+)?(?:(?:a|b|rc)[0-9]+)?", version):
             raise ValueError(f"{pyproject}: invalid project version {version!r}")
         release.set("version", version)
 

@@ -6,6 +6,17 @@ send particular sites to Firefox, or choose a browser each time. When a rule
 or saved default resolves the destination, Kruiser opens the link without
 showing a window.
 
+## AppImage (x86_64)
+
+Download the AppImage from [GitHub Releases](https://github.com/marcotuliomatos/kruiser/releases), keep it in a permanent location, and mark it executable. For example, after saving it as `~/Applications/Kruiser.AppImage`:
+
+```sh
+chmod +x ~/Applications/Kruiser.AppImage
+~/Applications/Kruiser.AppImage --register
+```
+
+Registration makes Kruiser your default web browser. To try it first, run `KRUISER_DEMO=1 ~/Applications/Kruiser.AppImage`. The AppImage uses the host desktop and its `xdg-settings` and `update-desktop-database` tools for registration.
+
 ## Install from source
 
 Kruiser requires Python 3.11+, Qt and PySide6 6.8+, PyGObject 3.46+ with GIO,

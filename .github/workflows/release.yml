@@ -1,0 +1,106 @@
+name: Release
+
+on:
+  push:
+    tags: ['*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: archlinux:base
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      prerelease: ${{ steps.version.outputs.prerelease }}
+    steps:
+      - name: Install build dependencies
+        run: |
+          pacman -Syu --noconfirm --needed git rsync curl squashfs-tools diffutils licenses \
+            python python-build python-hatchling python-pip python-packaging python-gobject \
+            pyside6 kirigami kirigami-addons kconfig kguiaddons ki18n qqc2-desktop-style \
+            kitemmodels qt6-wayland qt6-svg sonnet breeze-icons tk \
+            gettext itstool appstream desktop-file-utils
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check tag against project metadata
+        id: version
+        shell: python {0}
+        run: |
+          import os, tomllib
+          from packaging.version import Version
+          with open("pyproject.toml", "rb") as project:
+              version = tomllib.load(project)["project"]["version"]
+          if os.environ["GITHUB_REF_NAME"].removeprefix("v") != version:
+              raise SystemExit(f"Expected a tag matching {version}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"version={version}", file=output)
+              print(f"prerelease={str(Version(version).is_prerelease).lower()}", file=output)
+      - name: Build and test
+        shell: bash
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          python -m venv --system-site-packages .venv
+          source .venv/bin/activate
+          python -m build --no-isolation
+          python -m pip install dist/*.whl
+          python -m unittest discover -s tests
+          local/scripts/check-translations.sh
+          packaging/appimage/build.sh dist/*.whl "dist/Kruiser-$VERSION-x86_64.AppImage"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-files
+          path: |
+            dist/*.tar.gz
+            dist/*.AppImage
+          if-no-files-found: error
+          compression-level: 0
+
+  verify:
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-files
+          path: dist
+      - name: Test the packaged application on Ubuntu
+        env:
+          APPIMAGE_EXTRACT_AND_RUN: '1'
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y desktop-file-utils libglib2.0-bin xvfb xauth xdotool
+          chmod +x dist/*.AppImage
+          xvfb-run -a packaging/appimage/smoke-test.sh dist/*.AppImage "$VERSION"
+
+  publish:
+    needs: [build, verify]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-files
+          path: dist
+      - name: Publish verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PRERELEASE: ${{ needs.build.outputs.prerelease }}
+        run: |
+          tag="$GITHUB_REF_NAME"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --verify-tag --draft --title "Kruiser $tag" --generate-notes
+          fi
+          test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
+          gh release upload "$tag" dist/*.tar.gz dist/*.AppImage --clobber
+          gh release edit "$tag" --prerelease="$PRERELEASE" --draft=false
