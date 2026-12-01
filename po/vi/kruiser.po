@@ -37,14 +37,6 @@ msgstr "Trình chọn trình duyệt và hồ sơ gốc KDE để xử lý các 
 msgid "Development"
 msgstr "Phát triển"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Chọn hồ sơ trình duyệt dùng để mở liên kết HTTP hoặc HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL cần mở; mặc định dùng HTTPS khi bỏ qua lược đồ"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "luôn hiển thị lựa chọn trình duyệt"
@@ -134,15 +126,9 @@ msgstr "Không thể lưu lựa chọn mặc định của Kruiser."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Không thể xóa các giá trị mặc định đã lưu của Kruiser."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser cần một liên kết HTTP hoặc HTTPS."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Liên kết không hợp lệ. Kruiser chỉ chấp nhận liên kết HTTP và HTTPS có máy "
-"chủ."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Nhập địa chỉ web hoặc chỉ định một tập tin HTML trên máy."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -348,11 +334,6 @@ msgstr "Không có liên kết để mở"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Cài đặt hoặc đăng ký trình duyệt xử lý liên kết HTTP hoặc HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Khởi chạy Kruiser với một liên kết HTTP hoặc HTTPS."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

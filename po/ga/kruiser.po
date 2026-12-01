@@ -40,14 +40,6 @@ msgstr ""
 msgid "Development"
 msgstr "Forbairt"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Roghnaigh cén phróifíl bhrabhsálaí a osclaíonn nasc HTTP nó HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL le hoscailt; glactar le HTTPS nuair a fhágtar an scéim ar lár"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "taispeáin rogha an bhrabhsálaí i gcónaí"
@@ -138,15 +130,9 @@ msgstr "Níorbh fhéidir rogha réamhshocraithe Kruiser a shábháil."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Níorbh fhéidir réamhshocruithe sábháilte Kruiser a ghlanadh."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Teastaíonn nasc HTTP nó HTTPS ó Kruiser."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Nasc neamhbhailí. Ní ghlacann Kruiser ach le naisc HTTP agus HTTPS a bhfuil "
-"óstach acu."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Iontráil seoladh gréasáin nó comhad HTML áitiúil."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -353,11 +339,6 @@ msgstr "Níl nasc le hoscailt"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Suiteáil nó cláraigh brabhsálaí a láimhseálann naisc HTTP nó HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Tosaigh Kruiser le nasc HTTP nó HTTPS amháin."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

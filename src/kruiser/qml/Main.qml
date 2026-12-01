@@ -1128,6 +1128,7 @@ Kirigami.ApplicationWindow {
                             width: parent.width - Kirigami.Units.largeSpacing * 4
                             visible: browserList.count === 0
                                 && !root.browserModel.loading
+                                && (root.controller.isUrlValid || root.controller.errorMessage.length === 0)
                             icon.name: root.controller.isUrlValid
                                 ? "internet-web-browser"
                                 : "dialog-error"
@@ -1144,10 +1145,7 @@ Kirigami.ApplicationWindow {
                                     "@info",
                                     "Install or register a browser that handles HTTP or HTTPS links."
                                 )
-                                : translations.i18nc(
-                                    "@info",
-                                    "Start Kruiser with one HTTP or HTTPS link."
-                                )
+                                : translations.i18n("Enter a web address or a local HTML file.")
                             Accessible.name: text
                             Accessible.description: explanation
                         }

@@ -234,13 +234,13 @@ def build_argument_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="kruiser",
         description=_(
-            "Choose which browser profile opens an HTTP or HTTPS link."
+            "A KDE-native browser and profile chooser that handles requests to open URLs"
         ),
     )
     parser.add_argument(
         "url",
         nargs="?",
-        help=_("URL to open; HTTPS is assumed when the scheme is omitted"),
+        help=_("Enter a web address or a local HTML file."),
     )
     parser.add_argument(
         "--version", action="version", version=f"%(prog)s {VERSION}"

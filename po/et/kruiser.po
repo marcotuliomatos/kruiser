@@ -38,14 +38,6 @@ msgstr ""
 msgid "Development"
 msgstr "Arendus"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Vali, milline brauseriprofiil avab HTTP- või HTTPS-lingi."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "Avatav URL; skeemi puudumisel eeldatakse HTTPS-i"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "näita alati brauseri valikut"
@@ -135,13 +127,9 @@ msgstr "Kruiseri vaikevalikut ei õnnestunud salvestada."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiseri salvestatud vaikeväärtusi ei õnnestunud kustutada."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser vajab HTTP- või HTTPS-linki."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "Vigane link. Kruiser aktsepteerib ainult hostiga HTTP- ja HTTPS-linke."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Sisesta veebiaadress või kohaliku HTML-faili asukoht."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -348,11 +336,6 @@ msgstr "Avatavat linki pole"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Paigalda või registreeri brauser, mis käsitleb HTTP- või HTTPS-linke."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Käivita Kruiser ühe HTTP- või HTTPS-lingiga."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

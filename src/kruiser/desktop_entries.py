@@ -81,6 +81,23 @@ def command_executable(command: Sequence[str]) -> str:
     return ""
 
 
+def forward_local_file(command: tuple[str, ...]) -> tuple[str, ...]:
+    if not command[-1].startswith("file:"):
+        return command
+    executable = command_executable(command)
+    if Path(executable).name != "flatpak":
+        return command
+    try:
+        run = command.index("run", command.index(executable) + 1)
+    except ValueError:
+        return command
+    # Export the document to the sandbox, keeping profile flags outside the markers.
+    return (
+        *command[:run + 1], "--file-forwarding", *command[run + 1:-1],
+        "@@u", command[-1], "@@",
+    )
+
+
 def uses_shell(command: Sequence[str]) -> bool:
     shell_executables = {
         "bash",

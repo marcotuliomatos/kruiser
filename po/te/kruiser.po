@@ -37,14 +37,6 @@ msgstr "URLలను తెరవాలన్న అభ్యర్థనలన�
 msgid "Development"
 msgstr "అభివృద్ధి"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "HTTP లేదా HTTPS లింకును ఏ బ్రౌజర్ ప్రొఫైల్ తెరవాలో ఎంచుకోండి."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "తెరవాల్సిన URL; స్కీమ్ ఇవ్వకపోతే HTTPSగా పరిగణిస్తారు"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "ఎల్లప్పుడూ బ్రౌజర్ ఎంపికను చూపించు"
@@ -132,13 +124,9 @@ msgstr "Kruiser అప్రమేయ ఎంపికను భద్రపర�
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser భద్రపరచిన అప్రమేయాలను తొలగించలేకపోయింది."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiserకు HTTP లేదా HTTPS లింకు అవసరం."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "చెల్లని లింకు. Kruiser హోస్ట్ ఉన్న HTTP మరియు HTTPS లింకులను మాత్రమే స్వీకరిస్తుంది."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "వెబ్ చిరునామా లేదా స్థానిక HTML దస్త్రాన్ని ఇవ్వండి."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -341,11 +329,6 @@ msgstr "తెరవడానికి లింకు లేదు"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "HTTP లేదా HTTPS లింకులను నిర్వహించే బ్రౌజర్‌ను ఇన్‌స్టాల్ చేయండి లేదా నమోదు చేయండి."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "ఒక HTTP లేదా HTTPS లింకుతో Kruiserను ప్రారంభించండి."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

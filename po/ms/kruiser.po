@@ -39,15 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Pembangunan"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Pilih profil pelayar yang membuka pautan HTTP atau HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr ""
-"URL untuk dibuka; HTTPS dianggap digunakan apabila skema tidak dinyatakan"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "sentiasa paparkan pilihan pelayar"
@@ -135,14 +126,9 @@ msgstr "Tidak dapat menyimpan pilihan lalai Kruiser."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Tidak dapat mengosongkan lalai tersimpan Kruiser."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser memerlukan pautan HTTP atau HTTPS."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Pautan tidak sah. Kruiser hanya menerima pautan HTTP dan HTTPS dengan hos."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Masukkan alamat web atau fail HTML setempat."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -351,11 +337,6 @@ msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Pasang atau daftarkan pelayar yang mengendalikan pautan HTTP atau HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Mulakan Kruiser dengan satu pautan HTTP atau HTTPS."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

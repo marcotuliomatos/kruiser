@@ -1,6 +1,10 @@
 from __future__ import annotations
 
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from kruiser.desktop_entries import forward_local_file
 
 from kruiser.validation import (
     UrlValidationError,
@@ -51,6 +55,33 @@ class ValidateUrlTests(unittest.TestCase):
         self.assertEqual(url.scheme(), "https")
         self.assertEqual(url.host(), "example.com")
         self.assertEqual(encoded_url(url), "https://example.com/path")
+
+    def test_local_html_path_and_file_uri(self) -> None:
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "relatório #1 %20?.HTML"
+            path.touch()
+            for value in (str(path), path.as_uri(), normalize_url(str(path))):
+                with self.subTest(value=value):
+                    self.assertEqual(encoded_url(validate_url(value)), path.as_uri())
+            anchored = path.as_uri() + "?view=1#section"
+            self.assertEqual(encoded_url(validate_url(anchored)), anchored)
+
+    def test_local_file_must_be_an_existing_html_document(self) -> None:
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "missing.html"
+            text = path.with_suffix(".txt")
+            text.touch()
+            for value in (str(path), text.as_uri(), "file://remote/test.html"):
+                with self.subTest(value=value), self.assertRaises(UrlValidationError):
+                    validate_url(value)
+
+    def test_flatpak_receives_local_uri_through_file_forwarding(self) -> None:
+        url = "file:///tmp/report%20one.html"
+        self.assertEqual(
+            forward_local_file(("flatpak", "run", "org.example.Browser", "--profile-directory=Work", url)),
+            ("flatpak", "run", "--file-forwarding", "org.example.Browser",
+             "--profile-directory=Work", "@@u", url, "@@"),
+        )
 
     def test_rejects_unsupported_or_malformed_urls(self) -> None:
         invalid_values = (

@@ -37,14 +37,6 @@ msgstr "URL खोलबाक अनुरोध सभकेँ सम्ह�
 msgid "Development"
 msgstr "विकास"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "चुनू जे कोन ब्राउजर प्रोफाइल HTTP वा HTTPS लिंक खोलत।"
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "खोलबाक URL; स्कीम नहि देल जाए त HTTPS मानल जाएत"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "सदिखन ब्राउजर चयन देखाउ"
@@ -132,13 +124,9 @@ msgstr "Kruiser क डिफॉल्ट चयन सहेजल नहि �
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser क सहेजल डिफॉल्ट साफ नहि कएल जा सकल।"
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser केँ HTTP वा HTTPS लिंक चाही।"
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "अमान्य लिंक। Kruiser केवल होस्ट वाला HTTP आ HTTPS लिंक स्वीकार करैत अछि।"
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "वेब पता अथवा स्थानीय HTML फाइल दिअ।"
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -342,11 +330,6 @@ msgstr "खोलबाक लेल कोनो लिंक नहि"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "HTTP वा HTTPS लिंक सम्हारय वाला ब्राउजर स्थापित वा पंजीकृत करू।"
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "एक HTTP वा HTTPS लिंकक संग Kruiser शुरू करू।"
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

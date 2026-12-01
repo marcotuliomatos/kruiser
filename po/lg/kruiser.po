@@ -39,15 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Enkulaakulana"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Londa puloofaayiro y’ekiseetula eggulawo enkolagana ya HTTP oba HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr ""
-"URL ey’okuggulawo; HTTPS etwalibwa ng’ekoze bwe kiba nti scheme teragiddwa"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "bulijjo laga okulonda ekiseetula"
@@ -138,15 +129,9 @@ msgstr "Tesobodde kutereka okulonda kwa Kruiser okwa bulijjo."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Tesobodde kusangula bya bulijjo Kruiser bye yatereka."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser yeetaaga enkolagana ya HTTP oba HTTPS."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Enkolagana si ntuufu. Kruiser ekkiriza enkolagana za HTTP ne HTTPS ezirina "
-"host zokka."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Yingiza endagiriro y’oku mutimbagano oba fayiro ya HTML eri ku kompyuta eno."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -356,11 +341,6 @@ msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Teekamu oba wandiisa ekiseetula ekikola ku nkolagana za HTTP oba HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Tandika Kruiser n’enkolagana emu eya HTTP oba HTTPS."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

@@ -255,7 +255,7 @@ Terminal=false
 StartupNotify=true
 Categories=Network;WebBrowser;Qt;KDE;
 Actions=Choose;
-MimeType=x-scheme-handler/http;x-scheme-handler/https;
+MimeType=x-scheme-handler/http;x-scheme-handler/https;text/html;application/xhtml+xml;
 
 [Desktop Action Choose]
 Name=Choose a browser or profile

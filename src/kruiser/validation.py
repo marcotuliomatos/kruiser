@@ -1,10 +1,14 @@
 from __future__ import annotations
 
 import urllib.parse
+from pathlib import Path
 
 from PySide6.QtCore import QUrl
 
 from kruiser.i18n import _
+
+
+_HTML_EXTENSIONS = {".htm", ".html", ".xhtml"}
 
 
 class UrlValidationError(ValueError):
@@ -23,6 +27,13 @@ def normalize_url(value: str | None) -> str:
     if candidate.startswith("//"):
         return "https:" + candidate
 
+    if candidate.startswith("/") or candidate.startswith(("./", "../")):
+        return encoded_url(QUrl.fromLocalFile(str(Path(candidate).absolute())))
+    if ":" not in candidate and Path(candidate).suffix.lower() in _HTML_EXTENSIONS:
+        path = Path(candidate)
+        if path.is_file():
+            return encoded_url(QUrl.fromLocalFile(str(path.absolute())))
+
     user_url = QUrl.fromUserInput(candidate)
     has_explicit_http_scheme = candidate.lower().startswith(
         ("http:", "https:")
@@ -38,16 +49,14 @@ def normalize_url(value: str | None) -> str:
 
 def validate_url(value: str | None) -> QUrl:
     candidate = normalize_url(value)
-    if not candidate:
-        raise UrlValidationError(_("Kruiser needs an HTTP or HTTPS link."))
-
     url = QUrl(candidate, QUrl.ParsingMode.StrictMode)
-    if (
-        not url.isValid()
-        or url.scheme().lower() not in {"http", "https"}
-        or not url.host()
-    ):
-        raise UrlValidationError(
-            _("Invalid link. Kruiser accepts only HTTP and HTTPS links with a host.")
-        )
-    return url
+    if url.isValid():
+        if url.scheme() in {"http", "https"} and url.host():
+            return url
+        if url.isLocalFile() and url.authority().lower() in {"", "localhost"}:
+            url.setHost("")
+            path = Path(url.toLocalFile())
+            if path.is_absolute() and path.suffix.lower() in _HTML_EXTENSIONS and path.is_file():
+                return url
+
+    raise UrlValidationError(_("Enter a web address or a local HTML file."))

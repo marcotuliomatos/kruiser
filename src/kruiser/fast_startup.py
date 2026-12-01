@@ -238,7 +238,7 @@ def _load_fast_state(
     return parsed
 
 
-def _normalized_http_url(value: str | None) -> str | None:
+def _normalized_url(value: str | None) -> str | None:
     from kruiser.validation import UrlValidationError, encoded_url, validate_url
 
     try:
@@ -317,8 +317,10 @@ def _launch_target(target: Mapping[str, Any], url: str) -> bool:
     try:
         import subprocess
 
+        from kruiser.desktop_entries import forward_local_file
+
         subprocess.Popen(
-            [program, *arguments, url],
+            forward_local_file((program, *arguments, url)),
             stdin=subprocess.DEVNULL,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
@@ -354,7 +356,7 @@ def try_fast_startup(
     state = _load_fast_state(values)
     if state is None:
         return FastStartupResult()
-    url = _normalized_http_url(arguments[0])
+    url = _normalized_url(arguments[0])
     if url is None:
         return FastStartupResult()
     target = _target_for_url(state, url)

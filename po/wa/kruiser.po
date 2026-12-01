@@ -39,14 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Disvelopmint"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Tchoezixhoz ké profil do foyteu drouve on loyén HTTP ou HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL a drovi; HTTPS est shuvé kwand l’ schéma n’ est nén metou"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "mostrer todi l’ tchoes do foyteu"
@@ -137,15 +129,9 @@ msgstr "Dji n’ a savou schaper l’ tchoes prémetou di Kruiser."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Dji n’ a savou netyî les prémetous schapés di Kruiser."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser a dandjî d’ on loyén HTTP ou HTTPS."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Loyén nén valide. Kruiser n’ acceptêye k’ des loyéns HTTP eyet HTTPS avou on "
-"lodjoe."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Intrez ene adresse waibe ou on fitchî HTML locå."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -351,11 +337,6 @@ msgstr "Nou loyén a drovi"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Astalez ou eredjistrez on foyteu ki s’ ocupe des loyéns HTTP ou HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Enondez Kruiser avou on loyén HTTP ou HTTPS."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

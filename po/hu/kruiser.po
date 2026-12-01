@@ -39,16 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Fejlesztés"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr ""
-"Válassza ki, melyik böngészőprofil nyisson meg egy HTTP- vagy HTTPS-"
-"hivatkozást."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "Megnyitandó URL; a séma kihagyásakor HTTPS lesz feltételezve"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "mindig jelenjen meg a böngészőválasztás"
@@ -139,15 +129,9 @@ msgstr "Nem sikerült menteni a Kruiser alapértelmezett választását."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Nem sikerült törölni a Kruiser mentett alapértelmezéseit."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "A Kruisernek HTTP- vagy HTTPS-hivatkozásra van szüksége."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Érvénytelen hivatkozás. A Kruiser csak gazdagéppel rendelkező HTTP- és HTTPS-"
-"hivatkozásokat fogad el."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Adjon meg egy webcímet vagy egy helyi HTML-fájlt."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -357,11 +341,6 @@ msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Telepítsen vagy regisztráljon HTTP- vagy HTTPS-hivatkozásokat kezelő "
 "böngészőt."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Indítsa el a Kruisert egy HTTP- vagy HTTPS-hivatkozással."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

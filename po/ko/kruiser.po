@@ -37,14 +37,6 @@ msgstr "URL 열기 요청을 처리하는 KDE 네이티브 브라우저 및 프�
 msgid "Development"
 msgstr "개발"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "HTTP 또는 HTTPS 링크를 열 브라우저 프로필을 선택하십시오."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "열 URL. 스킴을 생략하면 HTTPS로 간주합니다"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "항상 브라우저 선택 표시"
@@ -133,14 +125,9 @@ msgstr "Kruiser의 기본 선택을 저장할 수 없습니다."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser의 저장된 기본값을 지울 수 없습니다."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser에는 HTTP 또는 HTTPS 링크가 필요합니다."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"잘못된 링크입니다. Kruiser는 호스트가 있는 HTTP 및 HTTPS 링크만 허용합니다."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "웹 주소나 로컬 HTML 파일을 입력하십시오."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -344,11 +331,6 @@ msgstr "열 링크가 없음"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "HTTP 또는 HTTPS 링크를 처리하는 브라우저를 설치하거나 등록하십시오."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "HTTP 또는 HTTPS 링크 하나로 Kruiser를 시작하십시오."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

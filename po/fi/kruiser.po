@@ -39,14 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Kehitys"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Valitse, millä selainprofiililla HTTP- tai HTTPS-linkki avataan."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "Avattava URL; HTTPS oletetaan, jos skeema puuttuu"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "näytä selainvalinta aina"
@@ -136,15 +128,9 @@ msgstr "Kruiserin oletusvalintaa ei voitu tallentaa."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiserin tallennettuja oletuksia ei voitu tyhjentää."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser tarvitsee HTTP- tai HTTPS-linkin."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Virheellinen linkki. Kruiser hyväksyy vain HTTP- ja HTTPS-linkit, joissa on "
-"palvelin."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Anna verkko-osoite tai paikallinen HTML-tiedosto."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -352,11 +338,6 @@ msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Asenna tai rekisteröi selain, joka käsittelee HTTP- tai HTTPS-linkkejä."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Käynnistä Kruiser yhdellä HTTP- tai HTTPS-linkillä."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

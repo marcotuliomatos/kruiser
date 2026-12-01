@@ -45,6 +45,7 @@ Then run `.venv/bin/kruiser --unregister` and
 ```sh
 kruiser https://invent.kde.org/
 kruiser --choose https://invent.kde.org/
+kruiser ~/Downloads/report.html
 ```
 
 Use `--choose` to show the chooser for one link. Holding **AltGr** as Kruiser

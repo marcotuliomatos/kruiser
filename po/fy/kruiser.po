@@ -39,14 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Untwikkeling"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Kies hokker blêderprofyl in HTTP- of HTTPS-keppeling iepenet."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL om te iepenjen; HTTPS wurdt oannommen as it skema ûntbrekt"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "altyd de blêderkar toane"
@@ -137,15 +129,9 @@ msgstr "De standertkar fan Kruiser koe net bewarre wurde."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "De bewarre standertwearden fan Kruiser koene net wiske wurde."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser hat in HTTP- of HTTPS-keppeling nedich."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Unjildige keppeling. Kruiser akseptearret allinnich HTTP- en HTTPS-"
-"keppelings mei in host."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Fier in webadres of in lokaal HTML-bestân yn."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -354,11 +340,6 @@ msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Ynstallearje of registrearje in blêder dy’t HTTP- of HTTPS-keppelings "
 "behannelet."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Start Kruiser mei ien HTTP- of HTTPS-keppeling."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

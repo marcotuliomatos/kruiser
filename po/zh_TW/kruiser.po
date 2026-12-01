@@ -37,14 +37,6 @@ msgstr "KDE 原生的瀏覽器與設定檔選擇器，用於處理開啟 URL 的
 msgid "Development"
 msgstr "開發"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "選擇用來開啟 HTTP 或 HTTPS 連結的瀏覽器設定檔。"
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "要開啟的 URL；省略協定時預設使用 HTTPS"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "一律顯示瀏覽器選擇"
@@ -132,13 +124,9 @@ msgstr "無法儲存 Kruiser 的預設選擇。"
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "無法清除 Kruiser 已儲存的預設值。"
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser 需要一個 HTTP 或 HTTPS 連結。"
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "連結無效。Kruiser 只接受包含主機的 HTTP 與 HTTPS 連結。"
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "請輸入網址或指定本機 HTML 檔案。"
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -341,11 +329,6 @@ msgstr "沒有可開啟的連結"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "安裝或註冊可處理 HTTP 或 HTTPS 連結的瀏覽器。"
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "使用一個 HTTP 或 HTTPS 連結啟動 Kruiser。"
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

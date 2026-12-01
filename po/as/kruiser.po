@@ -37,14 +37,6 @@ msgstr "URL খোলাৰ অনুৰোধ সামৰা KDE-স্থা�
 msgid "Development"
 msgstr "উন্নয়ন"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "কোন ব্ৰাউজাৰ প্ৰফাইলে HTTP বা HTTPS লিংক খোলিব সেয়া বাছক।"
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "খোলিবলগীয়া URL; স্কীম বাদ দিলে HTTPS ধৰা হয়"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "সদায় ব্ৰাউজাৰ বাছনি দেখুৱাওক"
@@ -132,13 +124,9 @@ msgstr "Kruiser-ৰ ডিফল্ট বাছনি সংৰক্ষণ ক
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser-ৰ সংৰক্ষিত ডিফল্টসমূহ মচিব পৰা নগ’ল।"
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser-ক এটা HTTP বা HTTPS লিংক লাগে।"
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "অবৈধ লিংক। Kruiser-এ কেৱল হ’ষ্ট থকা HTTP আৰু HTTPS লিংক গ্ৰহণ কৰে।"
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "এটা ৱেব ঠিকনা বা স্থানীয় HTML ফাইল দিয়ক।"
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -343,11 +331,6 @@ msgstr "খোলিবলৈ কোনো লিংক নাই"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "HTTP বা HTTPS লিংক সামৰা এটা ব্ৰাউজাৰ ইনষ্টল বা পঞ্জীয়ন কৰক।"
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "এটা HTTP বা HTTPS লিংকৰ সৈতে Kruiser আৰম্ভ কৰক।"
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

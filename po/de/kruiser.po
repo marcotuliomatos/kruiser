@@ -39,14 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Entwicklung"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Wählen Sie, welches Browserprofil einen HTTP- oder HTTPS-Link öffnet."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "Zu öffnende URL; HTTPS wird angenommen, wenn das Schema fehlt"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "Browserauswahl immer anzeigen"
@@ -141,14 +133,9 @@ msgid "Could not clear Kruiser's saved defaults."
 msgstr ""
 "Die gespeicherten Standardwerte von Kruiser konnten nicht gelöscht werden."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser benötigt einen HTTP- oder HTTPS-Link."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Ungültiger Link. Kruiser akzeptiert nur HTTP- und HTTPS-Links mit einem Host."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Geben Sie eine Webadresse oder eine lokale HTML-Datei an."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -356,11 +343,6 @@ msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Installieren oder registrieren Sie einen Browser, der HTTP- oder HTTPS-Links "
 "verarbeitet."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Starten Sie Kruiser mit einem HTTP- oder HTTPS-Link."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

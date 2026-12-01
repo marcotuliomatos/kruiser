@@ -37,15 +37,6 @@ msgstr "URL açma isteklerini işleyen KDE’ye özgü tarayıcı ve profil seç
 msgid "Development"
 msgstr "Geliştirme"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr ""
-"HTTP veya HTTPS bağlantısını hangi tarayıcı profilinin açacağını seçin."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "Açılacak URL; şema belirtilmezse HTTPS varsayılır"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "tarayıcı seçimini her zaman göster"
@@ -134,15 +125,9 @@ msgstr "Kruiser’ın varsayılan seçimi kaydedilemedi."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser’ın kayıtlı varsayılanları temizlenemedi."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser’ın bir HTTP veya HTTPS bağlantısına ihtiyacı var."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Geçersiz bağlantı. Kruiser yalnızca ana bilgisayarı olan HTTP ve HTTPS "
-"bağlantılarını kabul eder."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Bir web adresi veya yerel bir HTML dosyası belirtin."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -350,11 +335,6 @@ msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "HTTP veya HTTPS bağlantılarını işleyen bir tarayıcı kurun veya kaydedin."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Kruiser’ı bir HTTP veya HTTPS bağlantısıyla başlatın."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

@@ -39,14 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Desvolopament"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Causissètz quin perfil de navegador dobrís un ligam HTTP o HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL de dobrir; HTTPS es supausat quand l’esquèma es omés"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "afichar totjorn la causida del navegador"
@@ -139,14 +131,9 @@ msgstr "Impossible d’enregistrar la seleccion per defaut de Kruiser."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Impossible d’escafar los valors per defaut enregistrats de Kruiser."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser necessita un ligam HTTP o HTTPS."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Ligam invalid. Kruiser accèpta sonque los ligams HTTP e HTTPS amb un òste."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Picatz una adreça web o indicatz un fichièr HTML local."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -354,11 +341,6 @@ msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr ""
 "Installatz o enregistratz un navegador que gerís los ligams HTTP o HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Aviatz Kruiser amb un ligam HTTP o HTTPS."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

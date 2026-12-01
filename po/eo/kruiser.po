@@ -39,15 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Evoluigado"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr ""
-"Elektu kiun retfoliumilan profilon uzi por malfermi HTTP- aŭ HTTPS-ligilon."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL malfermenda; HTTPS estas supozata kiam la skemo estas ellasita"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "ĉiam montri la elekton de retfoliumilo"
@@ -138,15 +129,9 @@ msgstr "Ne eblis konservi la defaŭltan elekton de Kruiser."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Ne eblis forviŝi la konservitajn defaŭltojn de Kruiser."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser bezonas HTTP- aŭ HTTPS-ligilon."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Nevalida ligilo. Kruiser akceptas nur HTTP- kaj HTTPS-ligilojn kun "
-"gastiganto."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Enigu retadreson aŭ lokan HTML-dosieron."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -353,11 +338,6 @@ msgstr "Neniu ligilo por malfermi"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Instalu aŭ registru retfoliumilon kiu traktas HTTP- aŭ HTTPS-ligilojn."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Lanĉu Kruiser kun unu HTTP- aŭ HTTPS-ligilo."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

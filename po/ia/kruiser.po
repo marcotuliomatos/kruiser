@@ -39,14 +39,6 @@ msgstr ""
 msgid "Development"
 msgstr "Disveloppamento"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "Selige qual profilo de navigator aperi un ligamine HTTP o HTTPS."
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL a aperir; HTTPS es assumite quando le schema es omittite"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "monstrar sempre le selection de navigator"
@@ -140,15 +132,9 @@ msgstr "Non esseva possibile salvar le selection predefinite de Kruiser."
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Non esseva possibile nettar le valores predefinite salvate de Kruiser."
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser necessita un ligamine HTTP o HTTPS."
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr ""
-"Ligamine invalide. Kruiser accepta solmente ligamines HTTP e HTTPS con un "
-"host."
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "Insere un adresse web o un file HTML local."
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -356,11 +342,6 @@ msgstr "Necun ligamine a aperir"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "Installa o registra un navigator que tracta ligamines HTTP o HTTPS."
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "Initia Kruiser con un ligamine HTTP o HTTPS."
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

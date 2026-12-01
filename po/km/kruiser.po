@@ -37,14 +37,6 @@ msgstr "កម្មវិធីជ្រើសកម្មវិធីរុក
 msgid "Development"
 msgstr "ការអភិវឌ្ឍ"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "ជ្រើសប្រវត្តិរូបកម្មវិធីរុករកដែលត្រូវបើកតំណ HTTP ឬ HTTPS។"
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "URL ដែលត្រូវបើក; ប្រើ HTTPS ជាលំនាំដើមនៅពេលមិនបញ្ជាក់ scheme"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "បង្ហាញជម្រើសកម្មវិធីរុករកជានិច្ច"
@@ -132,13 +124,9 @@ msgstr "មិនអាចរក្សាទុកជម្រើសលំនា
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "មិនអាចសម្អាតលំនាំដើមដែល Kruiser បានរក្សាទុកបានទេ។"
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser ត្រូវការតំណ HTTP ឬ HTTPS។"
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "តំណមិនត្រឹមត្រូវ។ Kruiser ទទួលយកតែតំណ HTTP និង HTTPS ដែលមាន host ប៉ុណ្ណោះ។"
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "បញ្ចូលអាសយដ្ឋានបណ្ដាញ ឬឯកសារ HTML ក្នុងម៉ាស៊ីន។"
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -341,11 +329,6 @@ msgstr "គ្មានតំណសម្រាប់បើក"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "ដំឡើង ឬចុះឈ្មោះកម្មវិធីរុករកដែលអាចដោះស្រាយតំណ HTTP ឬ HTTPS។"
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "ចាប់ផ្ដើម Kruiser ជាមួយតំណ HTTP ឬ HTTPS មួយ។"
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

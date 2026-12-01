@@ -8,7 +8,7 @@ from kruiser.application_registry import (
     ApplicationRegistryError,
     launch_application,
 )
-from kruiser.desktop_entries import ExecParseError
+from kruiser.desktop_entries import ExecParseError, forward_local_file
 from kruiser.domain import (
     ApplicationLaunch,
     Browser,
@@ -47,9 +47,8 @@ class ProcessLauncher:
 
     @staticmethod
     def _launch_process(command: LaunchCommand) -> str | None:
-        started, _process_id = QProcess.startDetached(
-            command.program, list(command.arguments)
-        )
+        argv = forward_local_file((command.program, *command.arguments))
+        started, _process_id = QProcess.startDetached(argv[0], list(argv[1:]))
         return None if started else _("Could not start the selected browser.")
 
 

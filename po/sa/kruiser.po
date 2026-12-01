@@ -37,14 +37,6 @@ msgstr "URL उद्घाटन-अनुरोधान् व्यवहर
 msgid "Development"
 msgstr "विकासः"
 
-#: src/kruiser/app.py:314
-msgid "Choose which browser profile opens an HTTP or HTTPS link."
-msgstr "कः विचरकपरिचयः HTTP अथवा HTTPS सूत्रं उद्घाटयति इति चिनुत।"
-
-#: src/kruiser/app.py:320
-msgid "URL to open; HTTPS is assumed when the scheme is omitted"
-msgstr "उद्घाटनीयः URL; योजना लुप्ता चेत् HTTPS इति मन्यते"
-
 #: src/kruiser/app.py:328
 msgid "always show the browser choice"
 msgstr "सदा विचरकचयनं दर्शय"
@@ -132,13 +124,9 @@ msgstr "Kruiser पूर्वनिर्धारितचयनं रक्
 msgid "Could not clear Kruiser's saved defaults."
 msgstr "Kruiser रक्षितपूर्वनिर्धारितानि मार्जयितुं न शक्यते।"
 
-#: src/kruiser/validation.py:42
-msgid "Kruiser needs an HTTP or HTTPS link."
-msgstr "Kruiser कृते HTTP अथवा HTTPS सूत्रम् आवश्यकम्।"
-
-#: src/kruiser/validation.py:51
-msgid "Invalid link. Kruiser accepts only HTTP and HTTPS links with a host."
-msgstr "अमान्यं सूत्रम्। Kruiser केवलं आतिथेययुक्तानि HTTP तथा HTTPS सूत्राणि स्वीकरोति।"
+#: src/kruiser/validation.py src/kruiser/app.py src/kruiser/qml/Main.qml
+msgid "Enter a web address or a local HTML file."
+msgstr "जालसङ्केतं स्थानीयां HTML सञ्चिकां वा निर्दिशतु।"
 
 #: src/kruiser/qml/Main.qml:25
 msgctxt "@title"
@@ -342,11 +330,6 @@ msgstr "उद्घाटनीयं सूत्रं नास्ति"
 msgctxt "@info"
 msgid "Install or register a browser that handles HTTP or HTTPS links."
 msgstr "HTTP अथवा HTTPS सूत्राणि व्यवहरन्तं विचरकं संस्थापय अथवा पञ्जीकुरु।"
-
-#: src/kruiser/qml/Main.qml:1160
-msgctxt "@info"
-msgid "Start Kruiser with one HTTP or HTTPS link."
-msgstr "एकेन HTTP अथवा HTTPS सूत्रेण Kruiser आरभ।"
 
 #: src/kruiser/qml/Main.qml:1180
 msgctxt "@title"

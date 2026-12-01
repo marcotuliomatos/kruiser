@@ -11,7 +11,7 @@ from kruiser.domain import Browser, Profile
 from kruiser.fast_startup import (
     FastStartupResult,
     _load_fast_state,
-    _normalized_http_url,
+    _normalized_url,
     _target_for_url,
     build_fast_state,
     fast_state_path,
@@ -318,10 +318,10 @@ class FastStartupStateTests(unittest.TestCase):
 
     def test_cached_routes_use_canonical_host_and_path(self) -> None:
         self.assertEqual(
-            _normalized_http_url("HTTP://EXAMPLE.COM/%7Euser"),
+            _normalized_url("HTTP://EXAMPLE.COM/%7Euser"),
             "http://example.com/~user",
         )
-        self.assertIsNone(_normalized_http_url("https://example.com:invalid"))
+        self.assertIsNone(_normalized_url("https://example.com:invalid"))
 
     def test_regular_ascii_urls_are_accepted(self) -> None:
         for value in (
@@ -331,11 +331,11 @@ class FastStartupStateTests(unittest.TestCase):
             "http://example.com:80/",
         ):
             with self.subTest(value=value):
-                self.assertIsNotNone(_normalized_http_url(value))
+                self.assertIsNotNone(_normalized_url(value))
 
     def test_canonical_ascii_url_is_accepted(self) -> None:
         self.assertEqual(
-            _normalized_http_url("example.com/page?q=a b"),
+            _normalized_url("example.com/page?q=a b"),
             "https://example.com/page?q=a%20b",
         )
 
