@@ -375,11 +375,6 @@ def _restore_default_options(
     )
 
 
-def _align_matching_rule(model: RoutingRuleListModel, rule_row: int) -> None:
-    while ((matching := model.matching_rule) is not None and matching[0] != rule_row):
-        model.skip_matching_rule(matching[0])
-
-
 def _synchronize_decision(
     decision: _RouteDecision,
     controller: Controller,

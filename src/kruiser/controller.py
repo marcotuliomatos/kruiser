@@ -50,8 +50,6 @@ class Controller(QObject):
     warningMessageChanged = Signal()
     persistenceOptionsChanged = Signal()
     routeSelectionRequested = Signal(bool, arguments=["showProfiles"])
-    browserPageRequested = Signal()
-    windowShowRequested = Signal()
     urlChanged = Signal()
 
     def __init__(
@@ -276,12 +274,6 @@ class Controller(QObject):
         existing.append(message)
         self._warning_message = "\n".join(existing)
         self.warningMessageChanged.emit()
-
-    def request_browser_page(self) -> None:
-        self.browserPageRequested.emit()
-
-    def request_window_show(self) -> None:
-        self.windowShowRequested.emit()
 
     @Slot(str, result=str)
     def updateUrl(self, value: str) -> str:

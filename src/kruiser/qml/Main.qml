@@ -922,16 +922,6 @@ Kirigami.ApplicationWindow {
                 root.showBrowserPage()
             }
         }
-
-        function onBrowserPageRequested() {
-            Qt.callLater(root.showBrowserPage)
-        }
-
-        function onWindowShowRequested() {
-            if (!root.visible) {
-                root.show()
-            }
-        }
     }
 
     Component {
