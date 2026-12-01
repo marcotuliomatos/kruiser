@@ -316,6 +316,13 @@ class FastStartupStateTests(unittest.TestCase):
             ).exit_code
         )
 
+    def test_cached_routes_use_canonical_host_and_path(self) -> None:
+        self.assertEqual(
+            _normalized_http_url("HTTP://EXAMPLE.COM/%7Euser"),
+            "http://example.com/~user",
+        )
+        self.assertIsNone(_normalized_http_url("https://example.com:invalid"))
+
     def test_regular_ascii_urls_are_accepted(self) -> None:
         for value in (
             "http://EXAMPLE.com",

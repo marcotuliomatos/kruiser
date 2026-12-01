@@ -578,23 +578,29 @@ def run(
         synchronize_resolved_selection
     )
 
-    engine = QQmlApplicationEngine()
-    translation_context = _install_qml_translation_context(engine)
-    engine.setInitialProperties(
-        {
-            "controller": controller,
-            "browserModel": browser_model,
-            "profileModel": profile_model,
-            "routingRuleModel": routing_rule_model,
-            "browserSelection": browser_selection,
-            "profileSelection": profile_selection,
-            "aboutData": _about_data(),
-            "translations": translation_context,
-        }
-    )
-    qml_path = Path(__file__).parent / "qml/Main.qml"
-    engine.load(QUrl.fromLocalFile(str(qml_path)))
-    if not engine.rootObjects():
+    engine: QQmlApplicationEngine | None = None
+
+    def load_selector() -> bool:
+        nonlocal engine
+        engine = QQmlApplicationEngine()
+        translation_context = _install_qml_translation_context(engine)
+        engine.setInitialProperties(
+            {
+                "controller": controller,
+                "browserModel": browser_model,
+                "profileModel": profile_model,
+                "routingRuleModel": routing_rule_model,
+                "browserSelection": browser_selection,
+                "profileSelection": profile_selection,
+                "aboutData": _about_data(),
+                "translations": translation_context,
+            }
+        )
+        qml_path = Path(__file__).parent / "qml/Main.qml"
+        engine.load(QUrl.fromLocalFile(str(qml_path)))
+        return bool(engine.rootObjects())
+
+    if not routing_rule_model.automaticRoutingEnabled and not load_selector():
         return 1
 
     discovery_thread: BrowserDiscoveryThread | None = None
@@ -676,11 +682,13 @@ def run(
             decision.route is not None
             and not decision.show_profiles
         ):
-            controller.select_route(decision.route)
             browser, profile = decision.route
             if controller.launch_route(browser, profile):
                 request_quit()
                 return
+        if not load_selector():
+            application.exit(1)
+            return
         _synchronize_decision(
             decision,
             controller,

@@ -39,6 +39,16 @@ class RoutingRulePreferencesTests(unittest.TestCase):
             desktop_entry_sha256=file_sha256(desktop_path),
         )
 
+    def test_malformed_version_reports_read_error(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "kruiserrc"
+            settings = QSettings(str(path), QSettings.Format.NativeFormat)
+            settings.setValue("RoutingRules/rules", '{"version":[], "rules":[]}')
+            settings.sync()
+            preferences = Preferences(path)
+            self.assertEqual(preferences.routing_rules(), ())
+            self.assertTrue(preferences.read_error)
+
     def test_version_one_rules_are_migrated_in_memory(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "kruiserrc"

@@ -148,7 +148,8 @@ class Preferences:
             return ()
         version = parsed.get("version") if isinstance(parsed, dict) else None
         if (
-            version in {1, _ROUTING_RULES_VERSION}
+            type(version) is int
+            and version in {1, _ROUTING_RULES_VERSION}
             and isinstance(parsed.get("rules"), list)
         ):
             serialized_rules = parsed["rules"]

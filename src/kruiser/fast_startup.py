@@ -4,7 +4,6 @@ import hashlib
 import json
 import os
 import sys
-import urllib.parse
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from pathlib import Path
@@ -240,33 +239,12 @@ def _load_fast_state(
 
 
 def _normalized_http_url(value: str | None) -> str | None:
-    candidate = "" if value is None else value.strip()
-    if not candidate:
-        return None
-    if candidate.startswith("//"):
-        candidate = "https:" + candidate
+    from kruiser.validation import UrlValidationError, encoded_url, validate_url
 
-    if not candidate.isascii():
-        return None
     try:
-        parsed = urllib.parse.urlsplit(candidate)
-        if not parsed.scheme:
-            candidate = "https://" + candidate
-            parsed = urllib.parse.urlsplit(candidate)
-        hostname = parsed.hostname
-    except ValueError:
+        return encoded_url(validate_url(value))
+    except UrlValidationError:
         return None
-    if (
-        parsed.scheme not in {"http", "https"}
-        or not hostname
-        or any(character.isspace() for character in hostname)
-    ):
-        return None
-
-    return urllib.parse.quote(
-        candidate,
-        safe=":/?#[]@!$&'()*+,;=%",
-    )
 
 
 def _target_source_is_current(target: Mapping[str, Any]) -> bool:
@@ -359,8 +337,7 @@ def try_fast_startup(
 ) -> FastStartupResult:
     """Try a cached launch before importing the full Kruiser application.
 
-    State validation is stdlib-only. Qt/KGuiAddons are imported lazily only
-    after a valid target is found, to honor the AltGr override.
+    Read the cache before importing Qt for URL validation.
     """
     values = os.environ if environment is None else environment
     if values.get(_DEMO_ENV, "").strip() == "1":
@@ -374,11 +351,11 @@ def try_fast_startup(
     if len(arguments) != 1:
         return FastStartupResult()
 
-    url = _normalized_http_url(arguments[0])
-    if url is None:
-        return FastStartupResult()
     state = _load_fast_state(values)
     if state is None:
+        return FastStartupResult()
+    url = _normalized_http_url(arguments[0])
+    if url is None:
         return FastStartupResult()
     target = _target_for_url(state, url)
     if target is None or not _target_source_is_current(target):
