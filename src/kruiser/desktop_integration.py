@@ -32,8 +32,19 @@ def _usable_launcher(path: Path) -> bool:
     return path.is_file() and os.access(path, os.X_OK)
 
 
-def resolve_launcher(argv0: str | None = None) -> Path:
-    """Return the installed Kruiser console script without resolving symlinks."""
+def resolve_launcher(
+    argv0: str | None = None, *, environment: Mapping[str, str] | None = None
+) -> Path:
+    """Find the persistent executable to record in the desktop entry."""
+    values = os.environ if environment is None else environment
+    appdir = Path(values.get("APPDIR", ""))
+    # A native Kruiser can inherit APPIMAGE and APPDIR from its caller.
+    if appdir.is_absolute() and Path(__file__).resolve().is_relative_to(appdir.resolve()):
+        image = Path(values.get("APPIMAGE", ""))
+        if image.is_absolute() and _usable_launcher(image):
+            return image
+        raise DesktopIntegrationError("Could not locate the running Kruiser AppImage.")
+
     invoked_as = sys.argv[0] if argv0 is None else argv0
     invoked_path = Path(invoked_as)
     candidate: Path | None = None
@@ -193,7 +204,7 @@ def register_desktop(
     argv0: str | None = None,
     environment: Mapping[str, str] | None = None,
 ) -> Path:
-    launcher = resolve_launcher(argv0)
+    launcher = resolve_launcher(argv0, environment=environment)
     destination = desktop_path(environment)
     update_database = _require_tool("update-desktop-database")
     xdg_settings = _require_tool("xdg-settings")

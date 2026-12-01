@@ -78,6 +78,30 @@ class DesktopRenderingTests(unittest.TestCase):
 
 
 class LauncherResolutionTests(unittest.TestCase):
+    def test_appimage_registration_uses_the_external_image(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            image = root / "Kruiser Portable.AppImage"
+            image.touch(mode=0o755)
+            mount = root / "mount"
+            environment = {"APPDIR": str(mount), "APPIMAGE": str(image)}
+            launcher = mount / "usr/bin/kruiser"
+            with patch("kruiser.desktop_integration.__file__", str(mount / "usr/lib/kruiser/desktop_integration.py")):
+                self.assertEqual(resolve_launcher(str(launcher), environment=environment), image)
+                image.unlink()
+                with self.assertRaises(DesktopIntegrationError):
+                    resolve_launcher(str(launcher), environment=environment)
+
+    def test_native_launcher_ignores_another_appimages_environment(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            launcher = root / "kruiser"
+            launcher.touch(mode=0o755)
+            image = root / "Editor.AppImage"
+            image.touch(mode=0o755)
+            environment = {"APPDIR": str(root / "mount"), "APPIMAGE": str(image)}
+            self.assertEqual(resolve_launcher(str(launcher), environment=environment), launcher)
+
     def test_preserves_an_absolute_launcher_symlink_path(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
