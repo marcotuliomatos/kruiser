@@ -23,7 +23,7 @@ jobs:
             pyside6 kirigami kirigami-addons kconfig kguiaddons ki18n qqc2-desktop-style \
             kitemmodels qt6-wayland qt6-svg sonnet breeze-icons tk \
             gettext itstool appstream desktop-file-utils
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Check tag against project metadata
@@ -52,7 +52,7 @@ jobs:
           python -m unittest discover -s tests
           local/scripts/check-translations.sh
           packaging/appimage/build.sh dist/*.whl "dist/Kruiser-$VERSION-x86_64.AppImage"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release-files
           path: |
@@ -65,10 +65,10 @@ jobs:
     needs: build
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: release-files
           path: dist
@@ -88,7 +88,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: release-files
           path: dist
