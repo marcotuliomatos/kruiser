@@ -273,7 +273,8 @@
   </categories>
   <content_rating type="oars-1.1" />
   <releases>
-    <release version="@PROJECT_VERSION@" date="2026-07-24">
+    <release version="@PROJECT_VERSION@" date="2026-12-01" />
+    <release version="0.1.0" date="2026-07-24">
       <description>
         <p>Initial release.</p>
         <p xml:lang="ar">الإصدار الأولي.</p>

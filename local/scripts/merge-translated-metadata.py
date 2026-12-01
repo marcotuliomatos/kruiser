@@ -128,12 +128,8 @@ def merge_metainfo(template, output, pyproject, catalogs):
     release = component.find("./releases/release")
     if name is None or summary is None or description is None or release is None:
         raise ValueError(f"{template}: expected AppStream translation elements are missing")
-    release_description = release.find("description")
-    if release_description is None:
-        raise ValueError(f"{template}: expected AppStream translation elements are missing")
     description_paragraph = description.find("p")
-    release_paragraph = release_description.find("p")
-    if description_paragraph is None or release_paragraph is None:
+    if description_paragraph is None:
         raise ValueError(f"{template}: expected AppStream description paragraphs are missing")
 
     if pyproject is not None:
@@ -146,7 +142,9 @@ def merge_metainfo(template, output, pyproject, catalogs):
     add_xml_translations(component, name, catalogs)
     add_xml_translations(component, summary, catalogs)
     add_xml_translations(description, description_paragraph, catalogs)
-    add_xml_translations(release_description, release_paragraph, catalogs)
+    for notes in component.findall("./releases/release/description"):
+        for paragraph in notes.findall("p"):
+            add_xml_translations(notes, paragraph, catalogs)
 
     ET.indent(tree, space="  ")
     output.parent.mkdir(parents=True, exist_ok=True)

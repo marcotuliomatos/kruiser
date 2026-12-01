@@ -103,8 +103,7 @@ Kirigami.Page {
 
                         QQC2.Label {
                             Layout.fillWidth: true
-                            text: settingsPage.translator.i18nc( "@info", "Links that match a rule open " +
-                                "automatically in the selected browser, optionally using the chosen profile.")
+                            text: settingsPage.translator.i18nc( "@info", "Links that match a rule open automatically in the selected browser, optionally using the chosen profile.")
                             opacity: 0.75
                             font: Kirigami.Theme.smallFont
                             textFormat: Text.PlainText
@@ -149,14 +148,11 @@ Kirigami.Page {
                         ? settingsPage.translator.i18nc("@info:placeholder", "Automatic browser selection unavailable")
                         : settingsPage.translator.i18nc("@info:placeholder", "No automatic browser selection rules")
                     description: !settingsPage.routingRuleModel.available
-                        ? settingsPage.translator.i18nc("@info", "Kruiser settings are unavailable, so automatic " +
-                            "browser selection rules cannot be changed.")
+                        ? settingsPage.translator.i18nc("@info", "Kruiser settings are unavailable, so automatic browser selection rules cannot be changed.")
                         : (
                             settingsPage.routingRuleModel.browserOptions.length > 0
-                            ? settingsPage.translator.i18nc("@info", "Add a rule to open matching links with a " +
-                                "specific browser and profile.")
-                            : settingsPage.translator.i18nc("@info", "Install or register a compatible browser " +
-                                "before adding rules.")
+                            ? settingsPage.translator.i18nc("@info", "Add a rule to open matching links with a specific browser and profile.")
+                            : settingsPage.translator.i18nc("@info", "Install or register a compatible browser before adding rules.")
                         )
                     leading: Kirigami.Icon {
                         source: !settingsPage.routingRuleModel.available
@@ -671,8 +667,7 @@ Kirigami.Page {
                     id: patternField
 
                     label: settingsPage.translator.i18nc("@label:textbox", "URL pattern")
-                    description: settingsPage.translator.i18nc("@info:whatsthis", "Use * to match any text. In the " +
-                        "host, *. matches zero or more domain levels and *.. matches one or more.")
+                    description: settingsPage.translator.i18nc("@info:whatsthis", "Use * to match any text. In the host, *. matches zero or more domain levels and *.. matches one or more.")
                     placeholderText: settingsPage.translator.i18nc("@info:placeholder", "*://*.example.com/*")
                     inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
                     onAccepted: ruleEditor.save()
